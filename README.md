@@ -1,0 +1,2 @@
+# EduAI
+building first product
