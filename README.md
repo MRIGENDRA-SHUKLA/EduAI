@@ -136,3 +136,10 @@ EduAI/
 ├── Makefile                      # Developer shortcut commands
 └── README.md                     # Full documentation
 ```
+
+
+## Contributors
+
+- Yash Sharma ([@Yasharma608](https://github.com/Yasharma608))
+- Mrigendra Shukla ([@MRIGENDRA-SHUKLA](https://github.com/MRIGENDRA-SHUKLA))
+
