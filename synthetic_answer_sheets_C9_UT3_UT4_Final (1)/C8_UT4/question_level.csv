@@ -1,0 +1,653 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,8,UT-4,English,Q1,5,5,,"(a) Because they did not know how to talk to him, as he could not hear.
+(b) His uncle taught him.
+(c) He could 'speak' through his chess moves.
+(d) He won the district championship.
+(e) Because his opponent had made the effort to learn sign language to talk to him, which showed respect and acceptance.","(a) Because they did not know how to talk to him, as he could not hear.
+(b) His uncle taught him.
+(c) He could 'speak' through his chess moves.
+(d) He won the district championship.
+(e) Because his opponent had made the effort to learn sign language to talk to him, which showed respect and acceptance.",True
+S01,Aarav Sharma,8,UT-4,English,Q2,3,3,,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.",True
+S01,Aarav Sharma,8,UT-4,English,Q3,2,2,,"(a) is
+(b) is","(a) is
+(b) is",True
+S01,Aarav Sharma,8,UT-4,English,Q4,5,5,,"ANNUAL DAY CELEBRATED WITH GRANDEUR
+by Aarav Sharma, VIII A
+Sample Public School celebrated its Annual Day on 15 December 2025 in the school auditorium. The chief guest was Dr. Meena Rao, a well-known scientist. The programme began with the lighting of the lamp and a welcome song by the school choir. The Principal presented the annual report. Students performed a dance drama on the life of Swami Vivekananda, followed by folk dances from different states. Prizes were given to students for excellence in academics and sports. In her speech, the chief guest encouraged students to stay curious. The function ended with the National Anthem.","ANNUAL DAY CELEBRATED WITH GRANDEUR
+by Aarav Sharma, VIII A
+Sample Public School celebrated its Annual Day on 15 December 2025 in the school auditorium. The chief guest was Dr. Meena Rao, a well-known scientist. The programme began with the lighting of the lamp and a welcome song by the school choir. The Principal presented the annual report. Students performed a dance drama on the life of Swami Vivekananda, followed by folk dances from different states. Prizes were given to students for excellence in academics and sports. In her speech, the chief guest encouraged students to stay curious. The function ended with the National Anthem.",True
+S01,Aarav Sharma,8,UT-4,English,Q5,2,2,,"The Professor's daughter had promised to dance with the Student at the ball if he brought her red roses, but there were no red roses in his garden.","The Professor's daughter had promised to dance with the Student at the ball if he brought her red roses, but there were no red roses in his garden.",True
+S01,Aarav Sharma,8,UT-4,English,Q6,3,3,,"The Nightingale pressed her heart against a thorn of the rose tree and sang all night. Her blood coloured the rose red, and she died. But the girl rejected the rose because the Chamberlain's nephew had sent her jewels. The Student threw the rose into the gutter.","The Nightingale pressed her heart against a thorn of the rose tree and sang all night. Her blood coloured the rose red, and she died. But the girl rejected the rose because the Chamberlain's nephew had sent her jewels. The Student threw the rose into the gutter.",True
+S02,Priya Nair,8,UT-4,English,Q1,5,5,,"(a) They didn't know how to talk to him.
+(b) His uncle.
+(c) Through his moves.
+(d) District championship.
+(e) Opponent learnt sign language for him.","(a) They didn't know how to talk to him.
+(b) His uncle.
+(c) Through his moves.
+(d) District championship.
+(e) Opponent learnt sign language for him.",True
+S02,Priya Nair,8,UT-4,English,Q2,2,3,whose vs who's,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl [[who's]] father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl who's father is a doctor.",True
+S02,Priya Nair,8,UT-4,English,Q3,1,2,'bread and butter' is a single idea,"(a) is
+(b) [[are]]","(a) is
+(b) are",True
+S02,Priya Nair,8,UT-4,English,Q4,2.5,5,byline missing; below word limit; few details,"Annual Day
+Our school celebrated Annual Day on 15 December. The chief guest came. There were dances and songs. Prizes were given. It was a nice day.","Annual Day
+Our school celebrated Annual Day on 15 December. The chief guest came. There were dances and songs. Prizes were given. It was a nice day.",True
+S02,Priya Nair,8,UT-4,English,Q5,1.5,2,tense,The girl said she will dance with him if he brings red roses.,The girl said she will dance with him if he brings red roses.,True
+S02,Priya Nair,8,UT-4,English,Q6,2,3,brief,Nightingale died on the thorn singing. The girl did not take the rose and he threw it.,Nightingale died on the thorn singing. The girl did not take the rose and he threw it.,True
+S03,Rohan Verma,8,UT-4,English,Q1,5,5,no capital letters,"(a) because they did not know how to talk to him
+(b) his uncle
+(c) by his moves
+(d) the district championship
+(e) because the opponent learnt sign language for him and it made him happy","(a) because they did not know how to talk to him
+(b) his uncle
+(c) by his moves
+(d) the district championship
+(e) because the opponent learnt sign language for him and it made him happy",True
+S03,Rohan Verma,8,UT-4,English,Q2,2,3,whose,"(a) this is the boy who won the prize
+(b) i have a pen which writes smoothly
+(c) that is the girl [[who]] father is a doctor","(a) this is the boy who won the prize
+(b) i have a pen which writes smoothly
+(c) that is the girl who father is a doctor",True
+S03,Rohan Verma,8,UT-4,English,Q3,1,2,collective noun takes singular verb,"(a) [[are]]
+(b) is","(a) are
+(b) is",True
+S03,Rohan Verma,8,UT-4,English,Q4,3,5,run-on sentences; spelling; no capital letters,"annual day
+by Rohan
+our school had annual day on 15 december and it was very nice and the chief guest was a doctor and there were many dances and songs and a play on [[enviroment]]. the principal read the report and gave prizes to students and my friend got the prize for cricket. at the end everyone sang the national anthem","annual day
+by Rohan
+our school had annual day on 15 december and it was very nice and the chief guest was a doctor and there were many dances and songs and a play on enviroment. the principal read the report and gave prizes to students and my friend got the prize for cricket. at the end everyone sang the national anthem",True
+S03,Rohan Verma,8,UT-4,English,Q5,2,2,,because the girl said she will dance with him if he brings a red rose,because the girl said she will dance with him if he brings a red rose,True
+S03,Rohan Verma,8,UT-4,English,Q6,2.5,3,run-on sentence,the nightingale put a thorn in her heart and sang the whole night and died and the rose became red. but the girl did not like it and the student threw it on the road,the nightingale put a thorn in her heart and sang the whole night and died and the rose became red. but the girl did not like it and the student threw it on the road,True
+S04,Ananya Iyer,8,UT-4,English,Q1,5,5,,"(a) They did not know how to communicate with him.
+(b) His uncle.
+(c) Through his moves on the chessboard.
+(d) The district championship.
+(e) His opponent had learnt sign language that very morning just to speak to him, a gesture of respect and acceptance.","(a) They did not know how to communicate with him.
+(b) His uncle.
+(c) Through his moves on the chessboard.
+(d) The district championship.
+(e) His opponent had learnt sign language that very morning just to speak to him, a gesture of respect and acceptance.",True
+S04,Ananya Iyer,8,UT-4,English,Q2,3,3,,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.",True
+S04,Ananya Iyer,8,UT-4,English,Q3,2,2,,"(a) is
+(b) is","(a) is
+(b) is",True
+S04,Ananya Iyer,8,UT-4,English,Q4,5,5,,"A NIGHT OF COLOUR AND CULTURE
+by Ananya Iyer, VIII A
+The 25th Annual Day of Sample Public School was celebrated on 15 December 2025 in the open-air theatre. Mr. R. Krishnan, District Collector, graced the occasion as chief guest. After the ceremonial lamp-lighting and Saraswati Vandana, the Principal presented the annual report, highlighting the school's achievements. The highlight of the evening was a musical, 'Voices of the River', performed by over a hundred students. Bharatanatyam, Bihu and Garba dances followed. Meritorious students received prizes. The chief guest praised the discipline of the students. The event concluded with the National Anthem.","A NIGHT OF COLOUR AND CULTURE
+by Ananya Iyer, VIII A
+The 25th Annual Day of Sample Public School was celebrated on 15 December 2025 in the open-air theatre. Mr. R. Krishnan, District Collector, graced the occasion as chief guest. After the ceremonial lamp-lighting and Saraswati Vandana, the Principal presented the annual report, highlighting the school's achievements. The highlight of the evening was a musical, 'Voices of the River', performed by over a hundred students. Bharatanatyam, Bihu and Garba dances followed. Meritorious students received prizes. The chief guest praised the discipline of the students. The event concluded with the National Anthem.",True
+S04,Ananya Iyer,8,UT-4,English,Q5,2,2,,"The Professor's daughter had promised to dance with the Student if he brought her red roses, but there were none in his garden.","The Professor's daughter had promised to dance with the Student if he brought her red roses, but there were none in his garden.",True
+S04,Ananya Iyer,8,UT-4,English,Q6,3,3,,"To create a red rose, the Nightingale pressed her breast against a thorn and sang through the night until the thorn pierced her heart and she died. Ironically, the girl rejected the rose in favour of jewels, and the Student flung it into the gutter, where a cart wheel crushed it.","To create a red rose, the Nightingale pressed her breast against a thorn and sang through the night until the thorn pierced her heart and she died. Ironically, the girl rejected the rose in favour of jewels, and the Student flung it into the gutter, where a cart wheel crushed it.",True
+S05,Kabir Singh,8,UT-4,English,Q1,3,5,incomplete; blank,"(a) He [[is not hearing]].
+(b) uncle
+(c) moves
+(d) championship
+(e)","(a) He is not hearing.
+(b) uncle
+(c) moves
+(d) championship
+(e)",True
+S05,Kabir Singh,8,UT-4,English,Q2,1,3,blanks,"(a) This is the boy who won the prize.
+(b)
+(c)","(a) This is the boy who won the prize.
+(b)
+(c)",True
+S05,Kabir Singh,8,UT-4,English,Q3,0,2,subject-verb agreement,"(a) [[are]]
+(b) [[are]]","(a) are
+(b) are",True
+S05,Kabir Singh,8,UT-4,English,Q4,1.5,5,tense; byline missing; below word limit,"Annual Day
+In our school annual day [[is happening]]. Many dances [[are there]]. Chief guest [[is coming]]. It was very nice.","Annual Day
+In our school annual day is happening. Many dances are there. Chief guest is coming. It was very nice.",True
+S05,Kabir Singh,8,UT-4,English,Q5,0.5,2,incomplete,For girl.,For girl.,True
+S05,Kabir Singh,8,UT-4,English,Q6,0,3,not attempted,,,False
+S06,Meera Joshi,8,UT-4,English,Q1,4,5,"(e) copied, not explained","(a) Other children did not know how to talk to him.
+(b) His uncle taught him to play chess.
+(c) He could 'speak' through his moves.
+(d) He won the district championship.
+(e) Arif later said that this was a bigger prize than the trophy.","(a) Other children did not know how to talk to him.
+(b) His uncle taught him to play chess.
+(c) He could 'speak' through his moves.
+(d) He won the district championship.
+(e) Arif later said that this was a bigger prize than the trophy.",True
+S06,Meera Joshi,8,UT-4,English,Q2,3,3,,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.",True
+S06,Meera Joshi,8,UT-4,English,Q3,2,2,,"(a) is
+(b) is","(a) is
+(b) is",True
+S06,Meera Joshi,8,UT-4,English,Q4,2,5,general content; no specific details; below word limit,"ANNUAL DAY CELEBRATION
+by ABC
+[[Annual Day is the most awaited day of the year. It is celebrated in every school with great enthusiasm. Students participate in various activities.]] Our school also celebrated Annual Day. It was a grand success.","ANNUAL DAY CELEBRATION
+by ABC
+Annual Day is the most awaited day of the year. It is celebrated in every school with great enthusiasm. Students participate in various activities. Our school also celebrated Annual Day. It was a grand success.",True
+S06,Meera Joshi,8,UT-4,English,Q5,2,2,,The Student wanted a red rose because the Professor's daughter said that she would dance with him if he brought her red roses.,The Student wanted a red rose because the Professor's daughter said that she would dance with him if he brought her red roses.,True
+S06,Meera Joshi,8,UT-4,English,Q6,1.5,3,ending not described,The Nightingale sang with her breast against the thorn all night. She died.,The Nightingale sang with her breast against the thorn all night. She died.,True
+S07,Arjun Reddy,8,UT-4,English,Q1,5,5,,"(a) didn't know how to talk to him
+(b) uncle
+(c) through moves
+(d) district championship
+(e) opponent learnt sign language = respect","(a) didn't know how to talk to him
+(b) uncle
+(c) through moves
+(d) district championship
+(e) opponent learnt sign language = respect",True
+S07,Arjun Reddy,8,UT-4,English,Q2,2.5,3,full sentences not written,(a) ...boy who won the prize. (b) ...pen which writes smoothly. (c) ...girl whose father is a doctor.,(a) ...boy who won the prize. (b) ...pen which writes smoothly. (c) ...girl whose father is a doctor.,True
+S07,Arjun Reddy,8,UT-4,English,Q3,2,2,,(a) is (b) is,(a) is (b) is,True
+S07,Arjun Reddy,8,UT-4,English,Q4,3,5,note form; below word limit,"ANNUAL DAY 2025
+by Arjun Reddy
+Our Annual Day was held on 15 Dec in the auditorium. Chief guest: ~~Mr~~ Dr. Rao. The show had a ~~play~~ musical, Bihu and Bhangra dances and a band performance by Class 8 (I played drums!). Prizes were given. Ended with National Anthem.","ANNUAL DAY 2025
+by Arjun Reddy
+Our Annual Day was held on 15 Dec in the auditorium. Chief guest: Mr Dr. Rao. The show had a play musical, Bihu and Bhangra dances and a band performance by Class 8 (I played drums!). Prizes were given. Ended with National Anthem.",True
+S07,Arjun Reddy,8,UT-4,English,Q5,2,2,,the girl promised to dance if he got red roses,the girl promised to dance if he got red roses,True
+S07,Arjun Reddy,8,UT-4,English,Q6,1,3,incomplete - ran out of time,"pressed heart on thorn, sang ~~all~~","pressed heart on thorn, sang all",True
+S08,Sneha Patil,8,UT-4,English,Q1,5,5,,"(a) Because they did not know how to talk to him.
+(b) His uncle.
+(c) Through his moves on the chessboard.
+(d) The district championship.
+(e) Because his opponent learnt sign language to talk to him, which showed respect.","(a) Because they did not know how to talk to him.
+(b) His uncle.
+(c) Through his moves on the chessboard.
+(d) The district championship.
+(e) Because his opponent learnt sign language to talk to him, which showed respect.",True
+S08,Sneha Patil,8,UT-4,English,Q2,3,3,,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.",True
+S08,Sneha Patil,8,UT-4,English,Q3,1,2,'bread and butter' is a single idea,"(a) is
+(b) [[are]]","(a) is
+(b) are",True
+S08,Sneha Patil,8,UT-4,English,Q4,5,5,,"ANNUAL DAY CELEBRATION
+by Sneha Patil, VIII A
+Our school celebrated its Annual Day on 15 December 2025 in the school auditorium. The chief guest was Mrs. Sunita Joshi, a famous author. The programme started with lighting of the lamp and a prayer song. The Principal read the annual report. Students presented a Marathi play and dances like Lavani and Koli. The school band also performed. Prizes were given to toppers and sports winners. The chief guest praised the students and asked them to read more books. The function ended with the National Anthem.","ANNUAL DAY CELEBRATION
+by Sneha Patil, VIII A
+Our school celebrated its Annual Day on 15 December 2025 in the school auditorium. The chief guest was Mrs. Sunita Joshi, a famous author. The programme started with lighting of the lamp and a prayer song. The Principal read the annual report. Students presented a Marathi play and dances like Lavani and Koli. The school band also performed. Prizes were given to toppers and sports winners. The chief guest praised the students and asked them to read more books. The function ended with the National Anthem.",True
+S08,Sneha Patil,8,UT-4,English,Q5,2,2,,Because the Professor's daughter said she would dance with him if he brought red roses.,Because the Professor's daughter said she would dance with him if he brought red roses.,True
+S08,Sneha Patil,8,UT-4,English,Q6,2.5,3,tense,The Nightingale pressed her heart against a thorn and sang all night. She died and the rose became red. But the girl [[refuse]] the rose because she got jewels. The Student threw the rose on the road.,The Nightingale pressed her heart against a thorn and sang all night. She died and the rose became red. But the girl refuse the rose because she got jewels. The Student threw the rose on the road.,True
+S09,Vihaan Gupta,8,UT-4,English,Q1,2.5,5,spelling; blanks,"(a) he can't hear
+(b) uncle
+(c)
+(d) [[champyon]]
+(e)","(a) he can't hear
+(b) uncle
+(c)
+(d) champyon
+(e)",True
+S09,Vihaan Gupta,8,UT-4,English,Q2,1,3,blanks,"(a) this is the boy who won the prize
+(b)
+(c)","(a) this is the boy who won the prize
+(b)
+(c)",True
+S09,Vihaan Gupta,8,UT-4,English,Q3,1,2,blank,"(a) is
+(b)","(a) is
+(b)",True
+S09,Vihaan Gupta,8,UT-4,English,Q4,0.5,5,b/d reversal; far below word limit,"annual bay
+we hab annual bay there was bance","annual bay
+we hab annual bay there was bance",True
+S09,Vihaan Gupta,8,UT-4,English,Q5,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,8,UT-4,English,Q1,5,5,,"(a) They did not know how to communicate with him.
+(b) His uncle.
+(c) Through his moves, which his opponent had to 'listen' to.
+(d) The district championship.
+(e) The opponent had learnt sign language that very morning, a heartfelt gesture of respect worth more than any trophy.","(a) They did not know how to communicate with him.
+(b) His uncle.
+(c) Through his moves, which his opponent had to 'listen' to.
+(d) The district championship.
+(e) The opponent had learnt sign language that very morning, a heartfelt gesture of respect worth more than any trophy.",True
+S10,Ishita Banerjee,8,UT-4,English,Q2,3,3,,"(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.","(a) This is the boy who won the prize.
+(b) I have a pen which writes smoothly.
+(c) That is the girl whose father is a doctor.",True
+S10,Ishita Banerjee,8,UT-4,English,Q3,2,2,,"(a) is
+(b) is","(a) is
+(b) is",True
+S10,Ishita Banerjee,8,UT-4,English,Q4,5,5,,"STARS ON STAGE: ANNUAL DAY 2025
+by Ishita Banerjee, VIII A
+Sample Public School celebrated its Annual Day on 15 December 2025 in the auditorium. The chief guest, Ms. Anita Sen, an acclaimed theatre director, lit the ceremonial lamp. The Principal's report highlighted our success in the National Science Olympiad. The audience was spellbound by 'Rabindra Sandhya', a tribute to Tagore with songs and dance. Folk dances from Bengal, Punjab and Assam followed. Prizes were distributed to meritorious students. Ms. Sen urged students to 'dare to dream'. The evening concluded with the National Anthem.","STARS ON STAGE: ANNUAL DAY 2025
+by Ishita Banerjee, VIII A
+Sample Public School celebrated its Annual Day on 15 December 2025 in the auditorium. The chief guest, Ms. Anita Sen, an acclaimed theatre director, lit the ceremonial lamp. The Principal's report highlighted our success in the National Science Olympiad. The audience was spellbound by 'Rabindra Sandhya', a tribute to Tagore with songs and dance. Folk dances from Bengal, Punjab and Assam followed. Prizes were distributed to meritorious students. Ms. Sen urged students to 'dare to dream'. The evening concluded with the National Anthem.",True
+S10,Ishita Banerjee,8,UT-4,English,Q5,2,2,,"The Professor's daughter had declared that she would dance with the Student only if he brought her red roses, and his garden had none.","The Professor's daughter had declared that she would dance with the Student only if he brought her red roses, and his garden had none.",True
+S10,Ishita Banerjee,8,UT-4,English,Q6,3,3,,"The Nightingale pressed her breast against a thorn and sang all night until it pierced her heart, dyeing the rose crimson. Heartbreakingly, the girl spurned the rose for the Chamberlain's nephew's jewels, and the Student tossed it into the gutter. Wilde shows how true love is often unappreciated.","The Nightingale pressed her breast against a thorn and sang all night until it pierced her heart, dyeing the rose crimson. Heartbreakingly, the girl spurned the rose for the Chamberlain's nephew's jewels, and the Student tossed it into the gutter. Wilde shows how true love is often unappreciated.",True
+S01,Aarav Sharma,8,UT-4,Science,Q1,4,4,,"(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force","(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force",True
+S01,Aarav Sharma,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S01,Aarav Sharma,8,UT-4,Science,Q3,2,2,,"Wide straps increase the area of contact with the shoulders. Since pressure = force/area, the pressure on the shoulders is reduced and the bag is easier to carry.","Wide straps increase the area of contact with the shoulders. Since pressure = force/area, the pressure on the shoulders is reduced and the bag is easier to carry.",True
+S01,Aarav Sharma,8,UT-4,Science,Q4,3,3,,"Advantages: 1. Friction helps us walk without slipping. 2. Friction allows brakes to stop vehicles.
+Disadvantage: Friction causes wear and tear of machine parts and shoes.","Advantages: 1. Friction helps us walk without slipping. 2. Friction allows brakes to stop vehicles.
+Disadvantage: Friction causes wear and tear of machine parts and shoes.",True
+S01,Aarav Sharma,8,UT-4,Science,Q5,3,3,,"1. Force can change the speed of an object - kicking a football makes it move faster.
+2. Force can change the direction of motion - a batsman hits a ball in another direction.
+3. Force can change the shape of an object - pressing a ball of dough flattens it.","1. Force can change the speed of an object - kicking a football makes it move faster.
+2. Force can change the direction of motion - a batsman hits a ball in another direction.
+3. Force can change the shape of an object - pressing a ball of dough flattens it.",True
+S01,Aarav Sharma,8,UT-4,Science,Q6,3,3,,"Take a plastic bottle and make three holes at different heights. Fill it with water. Water spurts out of all the holes, showing that liquids exert pressure on the walls of the container. The water from the lowest hole goes the farthest, showing that pressure increases with depth.","Take a plastic bottle and make three holes at different heights. Fill it with water. Water spurts out of all the holes, showing that liquids exert pressure on the walls of the container. The water from the lowest hole goes the farthest, showing that pressure increases with depth.",True
+S01,Aarav Sharma,8,UT-4,Science,Q7,3,3,,"(a) Ball bearings change sliding friction into rolling friction, which is much smaller.
+(b) Treads increase friction with the road, giving a better grip.
+(c) Powder increases friction between hands and the bars, giving a better grip.","(a) Ball bearings change sliding friction into rolling friction, which is much smaller.
+(b) Treads increase friction with the road, giving a better grip.
+(c) Powder increases friction between hands and the bars, giving a better grip.",True
+S02,Priya Nair,8,UT-4,Science,Q1,4,4,,"(a) ii
+(b) ii
+(c) ii
+(d) iii","(a) ii
+(b) ii
+(c) ii
+(d) iii",True
+S02,Priya Nair,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S02,Priya Nair,8,UT-4,Science,Q3,2,2,,"More area, less pressure.","More area, less pressure.",True
+S02,Priya Nair,8,UT-4,Science,Q4,3,3,,"Helps walking, writing. Causes wear and tear.","Helps walking, writing. Causes wear and tear.",True
+S02,Priya Nair,8,UT-4,Science,Q5,1.5,3,examples missing,"Change speed, direction, shape.","Change speed, direction, shape.",True
+S02,Priya Nair,8,UT-4,Science,Q6,2.5,3,conclusion brief,Bottle with holes. Water comes out. Lowest hole goes farthest.,Bottle with holes. Water comes out. Lowest hole goes farthest.,True
+S02,Priya Nair,8,UT-4,Science,Q7,2.5,3,(a) rolling friction not mentioned,"(a) reduce friction
+(b) increase grip
+(c) increase friction","(a) reduce friction
+(b) increase grip
+(c) increase friction",True
+S03,Rohan Verma,8,UT-4,Science,Q1,3,4,muscular force is a contact force,"(a) ii
+(b) ii
+(c) ii
+(d) [[i]]","(a) ii
+(b) ii
+(c) ii
+(d) i",True
+S03,Rohan Verma,8,UT-4,Science,Q2,1,2,opposes,"(a) barometer
+(b) [[stops]]","(a) barometer
+(b) stops",True
+S03,Rohan Verma,8,UT-4,Science,Q3,1.5,2,pressure not mentioned,because wide straps spread the weight and it does not hurt the shoulders,because wide straps spread the weight and it does not hurt the shoulders,True
+S03,Rohan Verma,8,UT-4,Science,Q4,3,3,,friction helps us to walk and hold things and it makes shoes old,friction helps us to walk and hold things and it makes shoes old,True
+S03,Rohan Verma,8,UT-4,Science,Q5,2.5,3,example for direction missing; run-on sentence,force can change speed like kicking a ball and it can change shape like pressing a balloon and it can change direction,force can change speed like kicking a ball and it can change shape like pressing a balloon and it can change direction,True
+S03,Rohan Verma,8,UT-4,Science,Q6,2.5,3,conclusion missing,take a bottle and make holes and put water. water comes out from the holes and from the bottom hole it goes far,take a bottle and make holes and put water. water comes out from the holes and from the bottom hole it goes far,True
+S03,Rohan Verma,8,UT-4,Science,Q7,2.5,3,(a) rolling friction not mentioned,"(a) to reduce friction
+(b) so the car does not slip
+(c) for grip","(a) to reduce friction
+(b) so the car does not slip
+(c) for grip",True
+S04,Ananya Iyer,8,UT-4,Science,Q1,4,4,,"(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force","(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force",True
+S04,Ananya Iyer,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S04,Ananya Iyer,8,UT-4,Science,Q3,2,2,,"Wide straps spread the weight over a larger area of the shoulders, which reduces the pressure and makes the bag comfortable to carry.","Wide straps spread the weight over a larger area of the shoulders, which reduces the pressure and makes the bag comfortable to carry.",True
+S04,Ananya Iyer,8,UT-4,Science,Q4,3,3,,"Friction lets us walk without slipping and allows us to write on paper. However, it causes wear and tear of machine parts and wastes energy as heat.","Friction lets us walk without slipping and allows us to write on paper. However, it causes wear and tear of machine parts and wastes energy as heat.",True
+S04,Ananya Iyer,8,UT-4,Science,Q5,3,3,,"Force can change an object's speed, as when a cyclist pedals harder; its direction, as when a fielder deflects a ball; and its shape, as when we squeeze a sponge.","Force can change an object's speed, as when a cyclist pedals harder; its direction, as when a fielder deflects a ball; and its shape, as when we squeeze a sponge.",True
+S04,Ananya Iyer,8,UT-4,Science,Q6,3,3,,"Make holes at three different heights in a plastic bottle and fill it with water. Water streams out of every hole, proving that liquids exert pressure on the walls of their container. The stream from the lowest hole travels farthest, showing that pressure increases with depth.","Make holes at three different heights in a plastic bottle and fill it with water. Water streams out of every hole, proving that liquids exert pressure on the walls of their container. The stream from the lowest hole travels farthest, showing that pressure increases with depth.",True
+S04,Ananya Iyer,8,UT-4,Science,Q7,3,3,,"(a) They replace sliding friction with rolling friction, which is much smaller.
+(b) Treads increase friction with the road, preventing skidding.
+(c) Powder increases friction, giving a firmer grip on the bars.","(a) They replace sliding friction with rolling friction, which is much smaller.
+(b) Treads increase friction with the road, preventing skidding.
+(c) Powder increases friction, giving a firmer grip on the bars.",True
+S05,Kabir Singh,8,UT-4,Science,Q1,2,4,MCQ errors,"(a) [[i]]
+(b) ii
+(c) [[i]]
+(d) iii","(a) i
+(b) ii
+(c) i
+(d) iii",True
+S05,Kabir Singh,8,UT-4,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S05,Kabir Singh,8,UT-4,Science,Q3,0.5,2,reason missing,Shoulder [[is not paining]].,Shoulder is not paining.,True
+S05,Kabir Singh,8,UT-4,Science,Q4,1,3,incomplete,We can walk.,We can walk.,True
+S05,Kabir Singh,8,UT-4,Science,Q5,1,3,examples missing; incomplete,"Speed, shape.","Speed, shape.",True
+S05,Kabir Singh,8,UT-4,Science,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-4,Science,Q7,1,3,incomplete,(b) For grip.,(b) For grip.,True
+S06,Meera Joshi,8,UT-4,Science,Q1,4,4,,"(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force","(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force",True
+S06,Meera Joshi,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S06,Meera Joshi,8,UT-4,Science,Q3,0.5,2,"definition only, not applied to straps",Force acting on a unit area of a surface is called pressure.,Force acting on a unit area of a surface is called pressure.,True
+S06,Meera Joshi,8,UT-4,Science,Q4,3,3,,"Friction is a necessary evil. Advantages: We can walk because of friction. We can write because of friction.
+Disadvantage: It produces heat.","Friction is a necessary evil. Advantages: We can walk because of friction. We can write because of friction.
+Disadvantage: It produces heat.",True
+S06,Meera Joshi,8,UT-4,Science,Q5,2,3,examples missing,A force may make an object move from rest. A force may change the speed of an object. A force may change the shape of an object.,A force may make an object move from rest. A force may change the speed of an object. A force may change the shape of an object.,True
+S06,Meera Joshi,8,UT-4,Science,Q6,1,3,activity not described,Liquids exert pressure on the walls of the container. Pressure increases with depth.,Liquids exert pressure on the walls of the container. Pressure increases with depth.,True
+S06,Meera Joshi,8,UT-4,Science,Q7,2.5,3,(a) link to ball bearings not explained,"(a) Rolling friction is smaller than sliding friction.
+(b) Treads increase friction.
+(c) Powder increases friction.","(a) Rolling friction is smaller than sliding friction.
+(b) Treads increase friction.
+(c) Powder increases friction.",True
+S07,Arjun Reddy,8,UT-4,Science,Q1,4,4,,(a) ii (b) ii (c) ii (d) iii,(a) ii (b) ii (c) ii (d) iii,True
+S07,Arjun Reddy,8,UT-4,Science,Q2,2,2,,(a) barometer (b) opposes,(a) barometer (b) opposes,True
+S07,Arjun Reddy,8,UT-4,Science,Q3,1.5,2,symbols instead of sentences,↑ area → ↓ pressure on shoulders,↑ area → ↓ pressure on shoulders,True
+S07,Arjun Reddy,8,UT-4,Science,Q4,3,3,,"adv: walking, brakes
+disadv: wear & tear","adv: walking, brakes
+disadv: wear & tear",True
+S07,Arjun Reddy,8,UT-4,Science,Q5,3,3,,"speed - kick ball, direction - bat, shape - clay","speed - kick ball, direction - bat, shape - clay",True
+S07,Arjun Reddy,8,UT-4,Science,Q6,2.5,3,note form,"bottle, 3 holes diff heights, water. all holes spurt = pressure on walls. lowest goes ~~far~~ farthest = pressure ↑ with depth","bottle, 3 holes diff heights, water. all holes spurt = pressure on walls. lowest goes far farthest = pressure ↑ with depth",True
+S07,Arjun Reddy,8,UT-4,Science,Q7,2.5,3,brief,(a) sliding → rolling friction (b) grip (c) ~~reduce~~ increase friction,(a) sliding → rolling friction (b) grip (c) reduce increase friction,True
+S08,Sneha Patil,8,UT-4,Science,Q1,4,4,,"(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force","(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force",True
+S08,Sneha Patil,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S08,Sneha Patil,8,UT-4,Science,Q3,2,2,grammar,"Wide straps increase area on shoulders, so pressure on shoulders [[decrease]].","Wide straps increase area on shoulders, so pressure on shoulders decrease.",True
+S08,Sneha Patil,8,UT-4,Science,Q4,3,3,,"Advantages: 1. We can walk without slipping. 2. Brakes of vehicles work.
+Disadvantage: Wear and tear of shoes and tyres.","Advantages: 1. We can walk without slipping. 2. Brakes of vehicles work.
+Disadvantage: Wear and tear of shoes and tyres.",True
+S08,Sneha Patil,8,UT-4,Science,Q5,3,3,,"1. Change in speed: pushing a cart makes it faster.
+2. Change in direction: hitting a ball with bat.
+3. Change in shape: pressing a rubber ball.","1. Change in speed: pushing a cart makes it faster.
+2. Change in direction: hitting a ball with bat.
+3. Change in shape: pressing a rubber ball.",True
+S08,Sneha Patil,8,UT-4,Science,Q6,3,3,subject-verb agreement,"Take a plastic bottle and make holes at three heights. Fill it with water. Water comes out of all holes, so liquid [[exert]] pressure on walls. Water from lowest hole goes farthest, so pressure increases with depth.","Take a plastic bottle and make holes at three heights. Fill it with water. Water comes out of all holes, so liquid exert pressure on walls. Water from lowest hole goes farthest, so pressure increases with depth.",True
+S08,Sneha Patil,8,UT-4,Science,Q7,3,3,,"(a) They change sliding friction into rolling friction which is less.
+(b) Treads increase friction and give better grip on road.
+(c) Powder increases friction for good grip.","(a) They change sliding friction into rolling friction which is less.
+(b) Treads increase friction and give better grip on road.
+(c) Powder increases friction for good grip.",True
+S09,Vihaan Gupta,8,UT-4,Science,Q1,2,4,MCQ errors,"(a) ii
+(b) [[i]]
+(c) [[iv]]
+(d) iii","(a) ii
+(b) i
+(c) iv
+(d) iii",True
+S09,Vihaan Gupta,8,UT-4,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,8,UT-4,Science,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Science,Q4,1,3,incomplete,we can walk,we can walk,True
+S09,Vihaan Gupta,8,UT-4,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Science,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Science,Q7,0,3,not attempted,,,False
+S10,Ishita Banerjee,8,UT-4,Science,Q1,4,4,,"(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force","(a) (ii) newton
+(b) (ii) force ÷ area
+(c) (ii) using lubricants
+(d) (iii) magnetic force",True
+S10,Ishita Banerjee,8,UT-4,Science,Q2,2,2,,"(a) barometer
+(b) opposes","(a) barometer
+(b) opposes",True
+S10,Ishita Banerjee,8,UT-4,Science,Q3,2,2,,"Since pressure = force/area, wide straps increase the contact area and reduce the pressure on our shoulders.","Since pressure = force/area, wide straps increase the contact area and reduce the pressure on our shoulders.",True
+S10,Ishita Banerjee,8,UT-4,Science,Q4,3,3,,"Advantages: friction lets us walk without slipping and lets brakes stop vehicles. Disadvantage: it causes wear and tear, like the soles of shoes wearing out.","Advantages: friction lets us walk without slipping and lets brakes stop vehicles. Disadvantage: it causes wear and tear, like the soles of shoes wearing out.",True
+S10,Ishita Banerjee,8,UT-4,Science,Q5,3,3,,"Force can change speed (pedalling a cycle faster), direction (a goalkeeper deflecting a ball) and shape (kneading dough).","Force can change speed (pedalling a cycle faster), direction (a goalkeeper deflecting a ball) and shape (kneading dough).",True
+S10,Ishita Banerjee,8,UT-4,Science,Q6,3,3,,"Make three holes at different heights in a plastic bottle and fill it with water. Water spurts from all holes, showing pressure on the walls. The jet from the lowest hole travels farthest, proving pressure increases with depth. That is why dams are thicker at the bottom!","Make three holes at different heights in a plastic bottle and fill it with water. Water spurts from all holes, showing pressure on the walls. The jet from the lowest hole travels farthest, proving pressure increases with depth. That is why dams are thicker at the bottom!",True
+S10,Ishita Banerjee,8,UT-4,Science,Q7,3,3,,"(a) They convert sliding friction into much smaller rolling friction.
+(b) Treads increase friction and grip on the road.
+(c) Powder increases friction, giving a secure grip.","(a) They convert sliding friction into much smaller rolling friction.
+(b) Treads increase friction and grip on the road.
+(c) Powder increases friction, giving a secure grip.",True
+S01,Aarav Sharma,8,UT-4,Maths,Q1,4,4,,"(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²","(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²",True
+S01,Aarav Sharma,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S01,Aarav Sharma,8,UT-4,Maths,Q3,2,2,,(2^-1 + 3^-1)^-1 = (1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,(2^-1 + 3^-1)^-1 = (1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,True
+S01,Aarav Sharma,8,UT-4,Maths,Q4,2,2,,Area = 1/2 x (sum of parallel sides) x height = 1/2 x (10 + 6) x 4 = 32 cm²,Area = 1/2 x (sum of parallel sides) x height = 1/2 x (10 + 6) x 4 = 32 cm²,True
+S01,Aarav Sharma,8,UT-4,Maths,Q5,3,3,,TSA = 2(lb + bh + hl) = 2(8x6 + 6x5 + 5x8) = 2(48 + 30 + 40) = 2 x 118 = 236 cm²,TSA = 2(lb + bh + hl) = 2(8x6 + 6x5 + 5x8) = 2(48 + 30 + 40) = 2 x 118 = 236 cm²,True
+S01,Aarav Sharma,8,UT-4,Maths,Q6,3,3,,"V = πr²h = 22/7 x 7 x 7 x 10 = 1540 cm³
+1000 cm³ = 1 litre, so it can hold 1.54 litres.","V = πr²h = 22/7 x 7 x 7 x 10 = 1540 cm³
+1000 cm³ = 1 litre, so it can hold 1.54 litres.",True
+S01,Aarav Sharma,8,UT-4,Maths,Q7,4,4,,"(a) 5^m ÷ 5^-3 = 5^(m + 3) = 5^5
+m + 3 = 5, m = 2
+(b) (3/4)^-2 = (4/3)² = 16/9","(a) 5^m ÷ 5^-3 = 5^(m + 3) = 5^5
+m + 3 = 5, m = 2
+(b) (3/4)^-2 = (4/3)² = 16/9",True
+S02,Priya Nair,8,UT-4,Maths,Q1,4,4,,"(a) ii
+(b) iii
+(c) i
+(d) ii","(a) ii
+(b) iii
+(c) i
+(d) ii",True
+S02,Priya Nair,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S02,Priya Nair,8,UT-4,Maths,Q3,2,2,,(1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,(1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,True
+S02,Priya Nair,8,UT-4,Maths,Q4,2,2,,1/2 x 16 x 4 = 32 cm²,1/2 x 16 x 4 = 32 cm²,True
+S02,Priya Nair,8,UT-4,Maths,Q5,2.5,3,formula not written,2(48 + 30 + 40) = 236 cm²,2(48 + 30 + 40) = 236 cm²,True
+S02,Priya Nair,8,UT-4,Maths,Q6,3,3,,22/7 x 49 x 10 = 1540 cm³ = 1.54 L,22/7 x 49 x 10 = 1540 cm³ = 1.54 L,True
+S02,Priya Nair,8,UT-4,Maths,Q7,2.5,4,negative exponent: reciprocal not taken,"(a) m + 3 = 5, m = 2
+(b) [[9/16]]","(a) m + 3 = 5, m = 2
+(b) 9/16",True
+S03,Rohan Verma,8,UT-4,Maths,Q1,3,4,negative exponent,"(a) [[i]]
+(b) iii
+(c) i
+(d) ii","(a) i
+(b) iii
+(c) i
+(d) ii",True
+S03,Rohan Verma,8,UT-4,Maths,Q2,1,2,any number to power 0 is 1,"(a) [[8]]
+(b) 1000","(a) 8
+(b) 1000",True
+S03,Rohan Verma,8,UT-4,Maths,Q3,0,2,negative exponent rules,[[(2^-1 + 3^-1)^-1 = 2 + 3 = 5]],(2^-1 + 3^-1)^-1 = 2 + 3 = 5,True
+S03,Rohan Verma,8,UT-4,Maths,Q4,2,2,,1/2 x (10 + 6) x 4 = 32 cm²,1/2 x (10 + 6) x 4 = 32 cm²,True
+S03,Rohan Verma,8,UT-4,Maths,Q5,3,3,,2(8 x 6 + 6 x 5 + 5 x 8) = 2(48 + 30 + 40) = 236 cm²,2(8 x 6 + 6 x 5 + 5 x 8) = 2(48 + 30 + 40) = 236 cm²,True
+S03,Rohan Verma,8,UT-4,Maths,Q6,3,3,,"22/7 x 7 x 7 x 10 = 1540 cm³
+= 1.54 litres","22/7 x 7 x 7 x 10 = 1540 cm³
+= 1.54 litres",True
+S03,Rohan Verma,8,UT-4,Maths,Q7,2,4,dividing powers: subtract exponents (m - (-3)),"(a) m [[- 3]] = 5, m = 8
+(b) 16/9","(a) m - 3 = 5, m = 8
+(b) 16/9",True
+S04,Ananya Iyer,8,UT-4,Maths,Q1,3,4,negative exponent is not a negative number,"(a) [[(i) -8]]
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²","(a) (i) -8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²",True
+S04,Ananya Iyer,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S04,Ananya Iyer,8,UT-4,Maths,Q3,0.5,2,cannot distribute exponent over addition,"(2^-1 + 3^-1)^-1
+= [[2^1 + 3^1]] = 5","(2^-1 + 3^-1)^-1
+= 2^1 + 3^1 = 5",True
+S04,Ananya Iyer,8,UT-4,Maths,Q4,2,2,,Area of trapezium = 1/2 x (a + b) x h = 1/2 x (10 + 6) x 4 = 32 cm²,Area of trapezium = 1/2 x (a + b) x h = 1/2 x (10 + 6) x 4 = 32 cm²,True
+S04,Ananya Iyer,8,UT-4,Maths,Q5,3,3,,"TSA of cuboid = 2(lb + bh + hl)
+= 2(8 x 6 + 6 x 5 + 5 x 8)
+= 2(48 + 30 + 40) = 236 cm²","TSA of cuboid = 2(lb + bh + hl)
+= 2(8 x 6 + 6 x 5 + 5 x 8)
+= 2(48 + 30 + 40) = 236 cm²",True
+S04,Ananya Iyer,8,UT-4,Maths,Q6,3,3,,"Volume = πr²h = 22/7 x 7 x 7 x 10 = 1540 cm³
+Since 1000 cm³ = 1 L, capacity = 1.54 L","Volume = πr²h = 22/7 x 7 x 7 x 10 = 1540 cm³
+Since 1000 cm³ = 1 L, capacity = 1.54 L",True
+S04,Ananya Iyer,8,UT-4,Maths,Q7,2,4,m - (-3) = m + 3,"(a) 5^m ÷ 5^-3 = 5^5
+[[5^(m - 3)]] = 5^5
+m = 8
+(b) (3/4)^-2 = (4/3)² = 16/9","(a) 5^m ÷ 5^-3 = 5^5
+5^(m - 3) = 5^5
+m = 8
+(b) (3/4)^-2 = (4/3)² = 16/9",True
+S05,Kabir Singh,8,UT-4,Maths,Q1,1,4,MCQ errors,"(a) [[i]]
+(b) [[i]]
+(c) i
+(d) [[i]]","(a) i
+(b) i
+(c) i
+(d) i",True
+S05,Kabir Singh,8,UT-4,Maths,Q2,1,2,a^0 = 1,"(a) [[0]]
+(b) 1000","(a) 0
+(b) 1000",True
+S05,Kabir Singh,8,UT-4,Maths,Q3,0,2,not attempted,,,False
+S05,Kabir Singh,8,UT-4,Maths,Q4,1,2,1/2 missing,"10 + 6 = 16
+16 x 4 = [[64]]","10 + 6 = 16
+16 x 4 = 64",True
+S05,Kabir Singh,8,UT-4,Maths,Q5,0.5,3,"found volume, not surface area",[[8 x 6 x 5 = 240]],8 x 6 x 5 = 240,True
+S05,Kabir Singh,8,UT-4,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-4,Maths,Q7,0,4,not attempted,,,False
+S06,Meera Joshi,8,UT-4,Maths,Q1,4,4,,"(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²","(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²",True
+S06,Meera Joshi,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S06,Meera Joshi,8,UT-4,Maths,Q3,2,2,,"(2^-1 + 3^-1)^-1
+= (1/2 + 1/3)^-1
+= (3/6 + 2/6)^-1
+= (5/6)^-1
+= 6/5","(2^-1 + 3^-1)^-1
+= (1/2 + 1/3)^-1
+= (3/6 + 2/6)^-1
+= (5/6)^-1
+= 6/5",True
+S06,Meera Joshi,8,UT-4,Maths,Q4,2,2,,"Area of trapezium = 1/2 x (sum of parallel sides) x height
+= 1/2 x 16 x 4 = 32 cm²","Area of trapezium = 1/2 x (sum of parallel sides) x height
+= 1/2 x 16 x 4 = 32 cm²",True
+S06,Meera Joshi,8,UT-4,Maths,Q5,3,3,,"TSA = 2(lb + bh + hl)
+= 2(48 + 30 + 40)
+= 236 cm²","TSA = 2(lb + bh + hl)
+= 2(48 + 30 + 40)
+= 236 cm²",True
+S06,Meera Joshi,8,UT-4,Maths,Q6,2,3,litres not found,"Volume of cylinder = πr²h
+= 22/7 x 7 x 7 x 10
+= 1540 cm³","Volume of cylinder = πr²h
+= 22/7 x 7 x 7 x 10
+= 1540 cm³",True
+S06,Meera Joshi,8,UT-4,Maths,Q7,4,4,,"(a) a^m ÷ a^n = a^(m - n)
+5^(m + 3) = 5^5
+m = 2
+(b) (3/4)^-2 = (4/3)² = 16/9","(a) a^m ÷ a^n = a^(m - n)
+5^(m + 3) = 5^5
+m = 2
+(b) (3/4)^-2 = (4/3)² = 16/9",True
+S07,Arjun Reddy,8,UT-4,Maths,Q1,4,4,,"ii, iii, i, ii","ii, iii, i, ii",True
+S07,Arjun Reddy,8,UT-4,Maths,Q2,2,2,,"2, 1000","2, 1000",True
+S07,Arjun Reddy,8,UT-4,Maths,Q3,1,2,no working,6/5,6/5,True
+S07,Arjun Reddy,8,UT-4,Maths,Q4,1,2,no working,32 cm²,32 cm²,True
+S07,Arjun Reddy,8,UT-4,Maths,Q5,1.5,3,no working,236 cm²,236 cm²,True
+S07,Arjun Reddy,8,UT-4,Maths,Q6,2,3,formula not shown,1540 cm³ = 1.54 L,1540 cm³ = 1.54 L,True
+S07,Arjun Reddy,8,UT-4,Maths,Q7,2.5,4,steps skipped,(a) m = 2 (b) ~~9/16~~ 16/9,(a) m = 2 (b) 9/16 16/9,True
+S08,Sneha Patil,8,UT-4,Maths,Q1,4,4,,"(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²","(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²",True
+S08,Sneha Patil,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S08,Sneha Patil,8,UT-4,Maths,Q3,2,2,,"2^-1 = 1/2, 3^-1 = 1/3
+1/2 + 1/3 = 3/6 + 2/6 = 5/6
+(5/6)^-1 = 6/5","2^-1 = 1/2, 3^-1 = 1/3
+1/2 + 1/3 = 3/6 + 2/6 = 5/6
+(5/6)^-1 = 6/5",True
+S08,Sneha Patil,8,UT-4,Maths,Q4,2,2,,"Parallel sides = 10 cm, 6 cm, height = 4 cm
+Area = 1/2 x (10 + 6) x 4
+= 1/2 x 16 x 4
+= 32 cm²","Parallel sides = 10 cm, 6 cm, height = 4 cm
+Area = 1/2 x (10 + 6) x 4
+= 1/2 x 16 x 4
+= 32 cm²",True
+S08,Sneha Patil,8,UT-4,Maths,Q5,3,3,,"l = 8 cm, b = 6 cm, h = 5 cm
+TSA = 2(lb + bh + hl)
+= 2(8 x 6 + 6 x 5 + 5 x 8)
+= 2(48 + 30 + 40)
+= 2 x 118
+= 236 cm²","l = 8 cm, b = 6 cm, h = 5 cm
+TSA = 2(lb + bh + hl)
+= 2(8 x 6 + 6 x 5 + 5 x 8)
+= 2(48 + 30 + 40)
+= 2 x 118
+= 236 cm²",True
+S08,Sneha Patil,8,UT-4,Maths,Q6,3,3,,"r = 7 cm, h = 10 cm
+Volume = πr²h
+= 22/7 x 7 x 7 x 10
+= 22 x 7 x 10
+= 1540 cm³
+1000 cm³ = 1 litre
+Capacity = 1540/1000 = 1.54 litres","r = 7 cm, h = 10 cm
+Volume = πr²h
+= 22/7 x 7 x 7 x 10
+= 22 x 7 x 10
+= 1540 cm³
+1000 cm³ = 1 litre
+Capacity = 1540/1000 = 1.54 litres",True
+S08,Sneha Patil,8,UT-4,Maths,Q7,4,4,,"(a) 5^m ÷ 5^-3 = 5^5
+5^(m - (-3)) = 5^5
+m + 3 = 5
+m = 2
+(b) (3/4)^-2 = (4/3)²
+= 16/9","(a) 5^m ÷ 5^-3 = 5^5
+5^(m - (-3)) = 5^5
+m + 3 = 5
+m = 2
+(b) (3/4)^-2 = (4/3)²
+= 16/9",True
+S09,Vihaan Gupta,8,UT-4,Maths,Q1,1,4,MCQ errors,"(a) [[iv]]
+(b) [[i]]
+(c) i
+(d) [[i]]","(a) iv
+(b) i
+(c) i
+(d) i",True
+S09,Vihaan Gupta,8,UT-4,Maths,Q2,0,2,a^0 = 1; blank,"(a) [[8]]
+(b)","(a) 8
+(b)",True
+S09,Vihaan Gupta,8,UT-4,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Maths,Q4,0,2,formula not known,10 + 6 + 4 = [[20]],10 + 6 + 4 = 20,True
+S09,Vihaan Gupta,8,UT-4,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-4,Maths,Q7,0,4,not attempted,,,False
+S10,Ishita Banerjee,8,UT-4,Maths,Q1,4,4,,"(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²","(a) (ii) 1/8
+(b) (iii) 64 cm³
+(c) (i) 3.5 x 10^-5
+(d) (ii) 6a²",True
+S10,Ishita Banerjee,8,UT-4,Maths,Q2,2,2,,"(a) 2
+(b) 1000","(a) 2
+(b) 1000",True
+S10,Ishita Banerjee,8,UT-4,Maths,Q3,2,2,,A negative exponent means reciprocal: (1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,A negative exponent means reciprocal: (1/2 + 1/3)^-1 = (5/6)^-1 = 6/5,True
+S10,Ishita Banerjee,8,UT-4,Maths,Q4,2,2,,Area = 1/2 x (10 + 6) x 4 = 32 cm²,Area = 1/2 x (10 + 6) x 4 = 32 cm²,True
+S10,Ishita Banerjee,8,UT-4,Maths,Q5,3,3,,TSA = 2(lb + bh + hl) = 2(48 + 30 + 40) = 236 cm². That's the amount of paper needed to wrap it!,TSA = 2(lb + bh + hl) = 2(48 + 30 + 40) = 236 cm². That's the amount of paper needed to wrap it!,True
+S10,Ishita Banerjee,8,UT-4,Maths,Q6,3,3,,"V = πr²h = 22/7 x 49 x 10 = 1540 cm³ = 1.54 L, a little more than a big water bottle.","V = πr²h = 22/7 x 49 x 10 = 1540 cm³ = 1.54 L, a little more than a big water bottle.",True
+S10,Ishita Banerjee,8,UT-4,Maths,Q7,4,4,,"(a) Dividing powers with the same base: 5^(m - (-3)) = 5^(m + 3) = 5^5, so m = 2.
+(b) (3/4)^-2 = (4/3)² = 16/9","(a) Dividing powers with the same base: 5^(m - (-3)) = 5^(m + 3) = 5^5, so m = 2.
+(b) (3/4)^-2 = (4/3)² = 16/9",True

@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,8,UT-4,English,20,20,2,"Excellent report, well structured."
+S02,Priya Nair,8,UT-4,English,14.0,20,1,Good. A report needs more details.
+S03,Rohan Verma,8,UT-4,English,15.5,20,2,"Good report, Rohan. Watch long sentences."
+S04,Ananya Iyer,8,UT-4,English,20,20,2,"A polished, magazine-ready report."
+S05,Kabir Singh,8,UT-4,English,6.0,20,1,"Learn the format of a report, Kabir."
+S06,Meera Joshi,8,UT-4,English,14.5,20,2,Good grammar. Write the report with real details.
+S07,Arjun Reddy,8,UT-4,English,15.5,20,1,Good report! But finish Q6.
+S08,Sneha Patil,8,UT-4,English,18.5,20,2,"Very good report, Sneha!"
+S09,Vihaan Gupta,8,UT-4,English,5.0,20,1,"Good try, Vihaan."
+S10,Ishita Banerjee,8,UT-4,English,20,20,2,"Lovely report, and nearly within the word limit. Improving!"
+S01,Aarav Sharma,8,UT-4,Science,20,20,2,Excellent!
+S02,Priya Nair,8,UT-4,Science,17.5,20,1,Good. Explain answers fully.
+S03,Rohan Verma,8,UT-4,Science,16.0,20,1,"Good, Rohan."
+S04,Ananya Iyer,8,UT-4,Science,20,20,2,"Very good, Ananya."
+S05,Kabir Singh,8,UT-4,Science,5.5,20,1,Good attempt at MCQs. Learn the reasons.
+S06,Meera Joshi,8,UT-4,Science,15.0,20,1,Good definitions. Apply your knowledge in Q3 and Q7.
+S07,Arjun Reddy,8,UT-4,Science,18.5,20,1,"Good knowledge, Arjun. You finished this time, well done!"
+S08,Sneha Patil,8,UT-4,Science,20,20,2,Excellent work!
+S09,Vihaan Gupta,8,UT-4,Science,3,20,1,"Learn key terms, Vihaan."
+S10,Ishita Banerjee,8,UT-4,Science,20,20,2,"Excellent and concise, Ishita!"
+S01,Aarav Sharma,8,UT-4,Maths,20,20,1,Excellent!
+S02,Priya Nair,8,UT-4,Maths,18.0,20,1,Very good. Write units in every answer.
+S03,Rohan Verma,8,UT-4,Maths,14,20,1,Good! Learn the rules of negative exponents.
+S04,Ananya Iyer,8,UT-4,Maths,15.5,20,1,Mensuration is excellent! Exponents need more practice.
+S05,Kabir Singh,8,UT-4,Maths,3.5,20,1,"Learn formulas of volume and area, Kabir."
+S06,Meera Joshi,8,UT-4,Maths,19,20,2,"Very good, Meera!"
+S07,Arjun Reddy,8,UT-4,Maths,14.0,20,1,Correct answers; show the formula.
+S08,Sneha Patil,8,UT-4,Maths,20,20,2,"Excellent, neat working."
+S09,Vihaan Gupta,8,UT-4,Maths,1,20,1,"Good try, Vihaan."
+S10,Ishita Banerjee,8,UT-4,Maths,20,20,1,"Excellent, Ishita!"

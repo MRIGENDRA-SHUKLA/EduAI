@@ -1,0 +1,1397 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,7,Final,English,Q1,6,6,,"(a) The birds that visited it every winter stopped coming.
+(b) People had dumped garbage and construction waste into it, blocking the channels that brought rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers were joining.
+(e) She counted thirty-two kinds of birds.
+(f) She meant that the lake could come back to life if people cared for it.","(a) The birds that visited it every winter stopped coming.
+(b) People had dumped garbage and construction waste into it, blocking the channels that brought rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers were joining.
+(e) She counted thirty-two kinds of birds.
+(f) She meant that the lake could come back to life if people cared for it.",True
+S01,Aarav Sharma,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S01,Aarav Sharma,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S01,Aarav Sharma,7,Final,English,Q4,4,4,,"(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly",True
+S01,Aarav Sharma,7,Final,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL
+NOTICE
+10 March 2025
+FOUND: A WRISTWATCH
+A black wristwatch with a leather strap was found in the school playground on 9th March during the lunch break. The owner may collect it from the undersigned after giving proper identification.
+ABC
+Class VII A","SAMPLE PUBLIC SCHOOL
+NOTICE
+10 March 2025
+FOUND: A WRISTWATCH
+A black wristwatch with a leather strap was found in the school playground on 9th March during the lunch break. The owner may collect it from the undersigned after giving proper identification.
+ABC
+Class VII A",True
+S01,Aarav Sharma,7,Final,English,Q6,5.5,6,slightly over word limit,"12, Lake View Road
+New Delhi
+10 March 2025
+
+The Editor
+The Daily Times
+New Delhi
+
+Subject: Garbage on the streets of our area
+
+Sir,
+Through the columns of your newspaper, I wish to draw the attention of the authorities to the heaps of garbage lying on the streets of Lake View Road. The garbage is not collected for days. It smells terrible, attracts flies and stray animals, and blocks the drains during rain. This can spread diseases like dengue and cholera.
+I request the municipal authorities to collect garbage daily and place separate dustbins for wet and dry waste. Residents should also be made aware not to litter.
+
+Yours truly,
+ABC","12, Lake View Road
+New Delhi
+10 March 2025
+
+The Editor
+The Daily Times
+New Delhi
+
+Subject: Garbage on the streets of our area
+
+Sir,
+Through the columns of your newspaper, I wish to draw the attention of the authorities to the heaps of garbage lying on the streets of Lake View Road. The garbage is not collected for days. It smells terrible, attracts flies and stray animals, and blocks the drains during rain. This can spread diseases like dengue and cholera.
+I request the municipal authorities to collect garbage daily and place separate dustbins for wet and dry waste. Residents should also be made aware not to litter.
+
+Yours truly,
+ABC",True
+S01,Aarav Sharma,7,Final,English,Q7,3,3,,"Della was worried and nervous. Her head was covered with tiny curls and she looked like a schoolboy. She was afraid that Jim would not like her any more, and she prayed, 'Please God, make him think I am still pretty.'","Della was worried and nervous. Her head was covered with tiny curls and she looked like a schoolboy. She was afraid that Jim would not like her any more, and she prayed, 'Please God, make him think I am still pretty.'",True
+S01,Aarav Sharma,7,Final,English,Q8,3,3,,"When Rahmun showed the paper with the handprint of his own little daughter, Mini's father realised that Rahmun was also a father who missed his child. So he gave him money to go back to his daughter in Afghanistan, even though it meant cutting down some of the wedding expenses.","When Rahmun showed the paper with the handprint of his own little daughter, Mini's father realised that Rahmun was also a father who missed his child. So he gave him money to go back to his daughter in Afghanistan, even though it meant cutting down some of the wedding expenses.",True
+S01,Aarav Sharma,7,Final,English,Q9,3,3,,"The Mayor and Town Councillors found the statue shabby, so it was pulled down and melted in a furnace. But the broken lead heart would not melt, so it was thrown on a dust heap where the dead Swallow was also lying. God asked an angel to bring the two most precious things in the city, and the angel brought the lead heart and the dead bird.","The Mayor and Town Councillors found the statue shabby, so it was pulled down and melted in a furnace. But the broken lead heart would not melt, so it was thrown on a dust heap where the dead Swallow was also lying. God asked an angel to bring the two most precious things in the city, and the angel brought the lead heart and the dead bird.",True
+S01,Aarav Sharma,7,Final,English,Q10,4.5,5,slightly over word limit,"The character I liked the most is the Swallow from 'The Happy Prince'. At first he only wanted to fly to Egypt, but he stayed back to help the Prince. He carried the ruby, the sapphires and the gold leaf to the poor, even though it was getting colder every day. When the Prince became blind, the Swallow decided to stay with him forever. He gave up his own life for others. He teaches us that true kindness means helping others without expecting anything in return.","The character I liked the most is the Swallow from 'The Happy Prince'. At first he only wanted to fly to Egypt, but he stayed back to help the Prince. He carried the ruby, the sapphires and the gold leaf to the poor, even though it was getting colder every day. When the Prince became blind, the Swallow decided to stay with him forever. He gave up his own life for others. He teaches us that true kindness means helping others without expecting anything in return.",True
+S02,Priya Nair,7,Final,English,Q1,5.5,6,(b) incomplete,"(a) Birds stopped coming.
+(b) Garbage was dumped.
+(c) Wrote letters and did clean-up drives.
+(d) More than 200
+(e) 32
+(f) Lake will come back if we clean it.","(a) Birds stopped coming.
+(b) Garbage was dumped.
+(c) Wrote letters and did clean-up drives.
+(d) More than 200
+(e) 32
+(f) Lake will come back if we clean it.",True
+S02,Priya Nair,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S02,Priya Nair,7,Final,English,Q3,3,4,contrast needs 'but',"(a) in
+(b) on
+(c) because
+(d) [[and]]","(a) in
+(b) on
+(c) because
+(d) and",True
+S02,Priya Nair,7,Final,English,Q4,3,4,'neither' takes singular verb,"(a) She wrote a letter.
+(b) [[are]]
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) are
+(c) best
+(d) quickly",True
+S02,Priya Nair,7,Final,English,Q5,3,4,school name missing; description of watch missing,"NOTICE
+10/3/25
+Watch Found
+A watch was found in playground. Owner can take it from me.
+Priya, VII A","NOTICE
+10/3/25
+Watch Found
+A watch was found in playground. Owner can take it from me.
+Priya, VII A",True
+S02,Priya Nair,7,Final,English,Q6,3.5,6,sender's address missing; below word limit; suggestions limited,"The Editor
+The Hindu
+Kochi
+
+10 March 2025
+
+Subject: Garbage problem
+
+Sir,
+I want to tell you about garbage on our streets. It is not collected daily and it smells bad. Dogs spread it everywhere. Please ask the municipality to clean it.
+
+Yours truly,
+Priya","The Editor
+The Hindu
+Kochi
+
+10 March 2025
+
+Subject: Garbage problem
+
+Sir,
+I want to tell you about garbage on our streets. It is not collected daily and it smells bad. Dogs spread it everywhere. Please ask the municipality to clean it.
+
+Yours truly,
+Priya",True
+S02,Priya Nair,7,Final,English,Q7,2,3,tense; brief,She was worried Jim won't like her. She prayed he still thinks she is pretty.,She was worried Jim won't like her. She prayed he still thinks she is pretty.,True
+S02,Priya Nair,7,Final,English,Q8,2.5,3,brief,Rahmun had a daughter too. So father gave money to go to her.,Rahmun had a daughter too. So father gave money to go to her.,True
+S02,Priya Nair,7,Final,English,Q9,3,3,,Statue was melted. Heart and swallow went to dust heap. Angel took them to God.,Statue was melted. Heart and swallow went to dust heap. Angel took them to God.,True
+S02,Priya Nair,7,Final,English,Q10,2.5,5,below word limit; reasons not developed,I liked Della from 'The Gift of the Magi'. She sold her hair for Jim. She loved him very much. She was not selfish.,I liked Della from 'The Gift of the Magi'. She sold her hair for Jim. She loved him very much. She was not selfish.,True
+S03,Rohan Verma,7,Final,English,Q1,5.5,6,no capital letters,"(a) the birds stopped coming to the lake
+(b) because people threw garbage and waste and the channels got blocked
+(c) she wrote letters and did clean up drives on sunday
+(d) more than two hundred
+(e) thirty two
+(f) it means the lake was not dead and it will become alive if people clean it","(a) the birds stopped coming to the lake
+(b) because people threw garbage and waste and the channels got blocked
+(c) she wrote letters and did clean up drives on sunday
+(d) more than two hundred
+(e) thirty two
+(f) it means the lake was not dead and it will become alive if people clean it",True
+S03,Rohan Verma,7,Final,English,Q2,1.5,2,spelling,"(a) dumping
+(b) [[volunteres]]","(a) dumping
+(b) volunteres",True
+S03,Rohan Verma,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S03,Rohan Verma,7,Final,English,Q4,2,4,'neither' takes singular verb; superlative of good,"(a) she wrote a letter
+(b) [[are]]
+(c) [[most good]]
+(d) quickly","(a) she wrote a letter
+(b) are
+(c) most good
+(d) quickly",True
+S03,Rohan Verma,7,Final,English,Q5,2.5,4,no capital letters; description missing,"sample public school
+notice
+10 march
+watch found
+i found a watch in the playground. if it is yours come and take it from me
+Rohan 7A","sample public school
+notice
+10 march
+watch found
+i found a watch in the playground. if it is yours come and take it from me
+Rohan 7A",True
+S03,Rohan Verma,7,Final,English,Q6,3,6,sender's address and date missing; run-on sentence; spelling; no capital letters,"To
+The Editor
+Times of India
+Lucknow
+
+subject - garbage on streets
+
+sir
+i want to tell you that there is a lot of garbage on the streets in our area and nobody cleans it and it smells very bad and cows and dogs eat it and mosquitoes come and people get sick. please tell the municipality to send the garbage van every day and keep dustbins.
+
+yours [[truely]]
+Rohan","To
+The Editor
+Times of India
+Lucknow
+
+subject - garbage on streets
+
+sir
+i want to tell you that there is a lot of garbage on the streets in our area and nobody cleans it and it smells very bad and cows and dogs eat it and mosquitoes come and people get sick. please tell the municipality to send the garbage van every day and keep dustbins.
+
+yours truely
+Rohan",True
+S03,Rohan Verma,7,Final,English,Q7,2.5,3,run-on sentence,she was scared that jim will not like her short hair and she looked like a school boy and she prayed to god that he still thinks she is pretty,she was scared that jim will not like her short hair and she looked like a school boy and she prayed to god that he still thinks she is pretty,True
+S03,Rohan Verma,7,Final,English,Q8,2.5,3,no capital letters,because rahmun also had a daughter and he missed her so mini's father gave him money to go home,because rahmun also had a daughter and he missed her so mini's father gave him money to go home,True
+S03,Rohan Verma,7,Final,English,Q9,3,3,,the statue was melted but the heart did not melt and it was thrown with the dead swallow and an angel took them to god,the statue was melted but the heart did not melt and it was thrown with the dead swallow and an angel took them to god,True
+S03,Rohan Verma,7,Final,English,Q10,3.5,5,no capital letters; below word limit,i liked the happy prince the most because he was very kind and he gave his ruby and his eyes and his gold to the poor people even though he became ugly and blind. he cared about others more than himself. i want to be like him and help poor people.,i liked the happy prince the most because he was very kind and he gave his ruby and his eyes and his gold to the poor people even though he became ugly and blind. he cared about others more than himself. i want to be like him and help poor people.,True
+S04,Ananya Iyer,7,Final,English,Q1,6,6,,"(a) The birds that had visited it every winter stopped coming.
+(b) Garbage and construction waste dumped over the years had blocked the channels that brought rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred.
+(e) Thirty-two.
+(f) She meant that nature had not given up; the lake only needed people to care for it to recover.","(a) The birds that had visited it every winter stopped coming.
+(b) Garbage and construction waste dumped over the years had blocked the channels that brought rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred.
+(e) Thirty-two.
+(f) She meant that nature had not given up; the lake only needed people to care for it to recover.",True
+S04,Ananya Iyer,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S04,Ananya Iyer,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S04,Ananya Iyer,7,Final,English,Q4,4,4,,"(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly",True
+S04,Ananya Iyer,7,Final,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+10 March 2025
+FOUND
+A silver wristwatch with a blue dial was found near the basketball court on 9 March 2025. The owner may collect it from the undersigned in Class VII A after describing it correctly.
+ABC
+Class Monitor, VII A","SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+10 March 2025
+FOUND
+A silver wristwatch with a blue dial was found near the basketball court on 9 March 2025. The owner may collect it from the undersigned in Class VII A after describing it correctly.
+ABC
+Class Monitor, VII A",True
+S04,Ananya Iyer,7,Final,English,Q6,6,6,,"14, Gandhi Nagar
+Adyar, Chennai
+10 March 2025
+
+The Editor
+The Hindu
+Chennai
+
+Subject: Uncollected garbage in Gandhi Nagar
+
+Sir,
+I wish to draw the attention of the civic authorities to the alarming amount of garbage piling up on the streets of Gandhi Nagar. For the past two weeks, garbage has not been collected regularly. The overflowing bins attract stray dogs and flies, and the stench has made it difficult to walk to school. With the monsoon approaching, the risk of disease is serious.
+I urge the Corporation to ensure daily collection, provide separate bins for wet and dry waste, and fine those who litter. Residents too must cooperate.
+
+Yours faithfully,
+ABC","14, Gandhi Nagar
+Adyar, Chennai
+10 March 2025
+
+The Editor
+The Hindu
+Chennai
+
+Subject: Uncollected garbage in Gandhi Nagar
+
+Sir,
+I wish to draw the attention of the civic authorities to the alarming amount of garbage piling up on the streets of Gandhi Nagar. For the past two weeks, garbage has not been collected regularly. The overflowing bins attract stray dogs and flies, and the stench has made it difficult to walk to school. With the monsoon approaching, the risk of disease is serious.
+I urge the Corporation to ensure daily collection, provide separate bins for wet and dry waste, and fine those who litter. Residents too must cooperate.
+
+Yours faithfully,
+ABC",True
+S04,Ananya Iyer,7,Final,English,Q7,3,3,,"When Della saw her reflection, she was anxious. Her head was covered with tiny curls, making her look like a truant schoolboy. She feared Jim would be shocked and would not find her pretty any longer, so she whispered a little prayer that he would still think her beautiful.","When Della saw her reflection, she was anxious. Her head was covered with tiny curls, making her look like a truant schoolboy. She feared Jim would be shocked and would not find her pretty any longer, so she whispered a little prayer that he would still think her beautiful.",True
+S04,Ananya Iyer,7,Final,English,Q8,3,3,,"Rahmun showed Mini's father a crumpled paper bearing the handprint of his own little daughter, whom he had not seen for years. The father realised that Rahmun was a father just like him. Moved, he gave Rahmun money to return to Afghanistan, cutting down the wedding lights and band.","Rahmun showed Mini's father a crumpled paper bearing the handprint of his own little daughter, whom he had not seen for years. The father realised that Rahmun was a father just like him. Moved, he gave Rahmun money to return to Afghanistan, cutting down the wedding lights and band.",True
+S04,Ananya Iyer,7,Final,English,Q9,3,3,,"Seeing the shabby statue, the Mayor ordered it to be pulled down and melted in a furnace. However, the broken lead heart refused to melt and was thrown on a dust heap beside the dead Swallow. When God asked for the two most precious things in the city, the angel brought these two.","Seeing the shabby statue, the Mayor ordered it to be pulled down and melted in a furnace. However, the broken lead heart refused to melt and was thrown on a dust heap beside the dead Swallow. When God asked for the two most precious things in the city, the angel brought these two.",True
+S04,Ananya Iyer,7,Final,English,Q10,4.5,5,over word limit,"The character I admired most is Rahmun, the Kabuliwala. Although he looked fierce, he had the gentlest heart. He adored little Mini because she reminded him of his own daughter far away in Afghanistan. He never asked for money for the raisins he gave her. Even after years in prison, the first thing he did was bring gifts for Mini. His crumpled paper with his daughter's handprint showed me that love can cross every border. Rahmun taught me not to judge people by their appearance.","The character I admired most is Rahmun, the Kabuliwala. Although he looked fierce, he had the gentlest heart. He adored little Mini because she reminded him of his own daughter far away in Afghanistan. He never asked for money for the raisins he gave her. Even after years in prison, the first thing he did was bring gifts for Mini. His crumpled paper with his daughter's handprint showed me that love can cross every border. Rahmun taught me not to judge people by their appearance.",True
+S05,Kabir Singh,7,Final,English,Q1,3.5,6,grammar; incomplete; blank,"(a) Birds [[is not coming]].
+(b) Garbage
+(c) letters
+(d) 200
+(e) 32
+(f)","(a) Birds is not coming.
+(b) Garbage
+(c) letters
+(d) 200
+(e) 32
+(f)",True
+S05,Kabir Singh,7,Final,English,Q2,1,2,blank,"(a) dumping
+(b)","(a) dumping
+(b)",True
+S05,Kabir Singh,7,Final,English,Q3,3,4,contrast needs 'but',"(a) in
+(b) on
+(c) because
+(d) [[and]]","(a) in
+(b) on
+(c) because
+(d) and",True
+S05,Kabir Singh,7,Final,English,Q4,1,4,irregular verb; subject-verb agreement; superlative,"(a) She [[writed]] a letter.
+(b) [[are]]
+(c) [[more good]]
+(d) quickly","(a) She writed a letter.
+(b) are
+(c) more good
+(d) quickly",True
+S05,Kabir Singh,7,Final,English,Q5,1.5,4,format incomplete; tense,"NOTICE
+I [[am finding]] watch in ground. Come and take.
+Kabir","NOTICE
+I am finding watch in ground. Come and take.
+Kabir",True
+S05,Kabir Singh,7,Final,English,Q6,1.5,6,format incomplete; Hindi-influenced structure; far below word limit,"To Editor
+Sir
+In our area garbage [[is there]] on road. It is smelling. Please [[do one thing]] clean it.
+Kabir","To Editor
+Sir
+In our area garbage is there on road. It is smelling. Please do one thing clean it.
+Kabir",True
+S05,Kabir Singh,7,Final,English,Q7,0.5,3,incomplete,Della [[is worried]].,Della is worried.,True
+S05,Kabir Singh,7,Final,English,Q8,1,3,incomplete,Rahmun [[is having]] daughter.,Rahmun is having daughter.,True
+S05,Kabir Singh,7,Final,English,Q9,0,3,not attempted,,,False
+S05,Kabir Singh,7,Final,English,Q10,1.5,5,below word limit; tense,I like Kabuliwala. He [[is giving]] dry fruits to Mini. He is good man.,I like Kabuliwala. He is giving dry fruits to Mini. He is good man.,True
+S06,Meera Joshi,7,Final,English,Q1,5,6,"(f) copied, not explained","(a) The birds that had visited it every winter stopped coming.
+(b) People had been dumping garbage and construction waste into the lake for years.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers.
+(e) Thirty-two kinds of birds.
+(f) 'The lake was never dead. It was only waiting for us.'","(a) The birds that had visited it every winter stopped coming.
+(b) People had been dumping garbage and construction waste into the lake for years.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers.
+(e) Thirty-two kinds of birds.
+(f) 'The lake was never dead. It was only waiting for us.'",True
+S06,Meera Joshi,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S06,Meera Joshi,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S06,Meera Joshi,7,Final,English,Q4,4,4,,"(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly",True
+S06,Meera Joshi,7,Final,English,Q5,3.5,4,description and date found missing,"SAMPLE PUBLIC SCHOOL
+NOTICE
+10th March, 2025
+FOUND
+This is to inform all the students that a wristwatch has been found in the school playground. The owner may collect it from the undersigned.
+ABC
+Class VII A","SAMPLE PUBLIC SCHOOL
+NOTICE
+10th March, 2025
+FOUND
+This is to inform all the students that a wristwatch has been found in the school playground. The owner may collect it from the undersigned.
+ABC
+Class VII A",True
+S06,Meera Joshi,7,Final,English,Q6,3.5,6,memorised general content; effects and suggestions missing,"Examination Hall
+ABC City
+10th March, 2025
+
+The Editor
+The Times of India
+New Delhi
+
+Subject: Garbage on the streets
+
+Sir,
+Through the esteemed columns of your newspaper, I wish to draw the attention of the concerned authorities towards the problem of garbage in our locality. [[Cleanliness is next to godliness. A clean environment is essential for a healthy life. Mahatma Gandhi said that sanitation is more important than independence.]] I hope the authorities will take necessary action.
+
+Yours faithfully,
+ABC","Examination Hall
+ABC City
+10th March, 2025
+
+The Editor
+The Times of India
+New Delhi
+
+Subject: Garbage on the streets
+
+Sir,
+Through the esteemed columns of your newspaper, I wish to draw the attention of the concerned authorities towards the problem of garbage in our locality. Cleanliness is next to godliness. A clean environment is essential for a healthy life. Mahatma Gandhi said that sanitation is more important than independence. I hope the authorities will take necessary action.
+
+Yours faithfully,
+ABC",True
+S06,Meera Joshi,7,Final,English,Q7,0.5,3,"retold story, did not describe feelings",[[Della had only one dollar and eighty-seven cents. She wanted to buy a present for Jim. She went to Madame Sofronie and sold her hair for twenty dollars.]],Della had only one dollar and eighty-seven cents. She wanted to buy a present for Jim. She went to Madame Sofronie and sold her hair for twenty dollars.,True
+S06,Meera Joshi,7,Final,English,Q8,2,3,realisation not explained,Mini's father gave money to Rahmun so that he could go back to his daughter in Afghanistan.,Mini's father gave money to Rahmun so that he could go back to his daughter in Afghanistan.,True
+S06,Meera Joshi,7,Final,English,Q9,3,3,,The statue was melted in a furnace. The lead heart did not melt. It was thrown on a dust heap where the dead Swallow was lying. God's angel brought them to Paradise.,The statue was melted in a furnace. The lead heart did not melt. It was thrown on a dust heap where the dead Swallow was lying. God's angel brought them to Paradise.,True
+S06,Meera Joshi,7,Final,English,Q10,2.5,5,reasons for liking not given; summary instead,"I liked the character of the king in 'Three Questions'. He wanted to know the answers to three questions. He went to the hermit. The answers to the three questions were that the most important time is now, the most important person is the one with you and the most important thing is to do good to him.","I liked the character of the king in 'Three Questions'. He wanted to know the answers to three questions. He went to the hermit. The answers to the three questions were that the most important time is now, the most important person is the one with you and the most important thing is to do good to him.",True
+S07,Arjun Reddy,7,Final,English,Q1,5.5,6,not in sentences,"(a) birds stopped coming
+(b) garbage + construction waste blocked channels
+(c) letters to municipality, clean-up drives
+(d) 200+
+(e) 32
+(f) lake can recover if we help","(a) birds stopped coming
+(b) garbage + construction waste blocked channels
+(c) letters to municipality, clean-up drives
+(d) 200+
+(e) 32
+(f) lake can recover if we help",True
+S07,Arjun Reddy,7,Final,English,Q2,2,2,,(a) dumping (b) volunteers,(a) dumping (b) volunteers,True
+S07,Arjun Reddy,7,Final,English,Q3,4,4,,(a) in (b) on (c) because (d) but,(a) in (b) on (c) because (d) but,True
+S07,Arjun Reddy,7,Final,English,Q4,4,4,,(a) She wrote a letter. (b) is (c) best (d) quickly,(a) She wrote a letter. (b) is (c) best (d) quickly,True
+S07,Arjun Reddy,7,Final,English,Q5,2.5,4,date missing; abbreviations,"SPS
+NOTICE
+FOUND - WATCH
+Black ~~Titan~~ watch found in ~~ground~~ playground on 9 Mar. Contact me.
+Arjun, VII A","SPS
+NOTICE
+FOUND - WATCH
+Black Titan watch found in ground playground on 9 Mar. Contact me.
+Arjun, VII A",True
+S07,Arjun Reddy,7,Final,English,Q6,3.5,6,abbreviations; below word limit; crossings-out,"45, MG Road
+Hyd
+10.3.25
+
+The Editor
+Deccan ~~Chron~~ Chronicle
+
+Sub: Garbage
+
+Sir,
+Garbage on our streets is not ~~colle~~ collected for days. It smells, dogs spread it, ~~mos~~ mosquitoes breed. Please ask GHMC to collect it daily and keep bins.
+
+Yours truly
+ABC","45, MG Road
+Hyd
+10.3.25
+
+The Editor
+Deccan Chron Chronicle
+
+Sub: Garbage
+
+Sir,
+Garbage on our streets is not colle collected for days. It smells, dogs spread it, mos mosquitoes breed. Please ask GHMC to collect it daily and keep bins.
+
+Yours truly
+ABC",True
+S07,Arjun Reddy,7,Final,English,Q7,2,3,not in sentences,"worried Jim won't like her, looked like schoolboy, prayed","worried Jim won't like her, looked like schoolboy, prayed",True
+S07,Arjun Reddy,7,Final,English,Q8,2.5,3,not in full sentences,"Rahmun showed his daughter's ~~hand~~ handprint. father understood, gave money to go","Rahmun showed his daughter's hand handprint. father understood, gave money to go",True
+S07,Arjun Reddy,7,Final,English,Q9,1,3,incomplete - ran out of time,"statue melted, heart didn't","statue melted, heart didn't",True
+S07,Arjun Reddy,7,Final,English,Q10,0,5,not attempted - ran out of time,,,False
+S08,Sneha Patil,7,Final,English,Q1,5.5,6,missing articles,"(a) Birds that came every winter stopped coming.
+(b) People dumped garbage and construction waste which blocked channels.
+(c) She wrote letters to municipal office and organised clean-up drives.
+(d) More than two hundred.
+(e) Thirty-two.
+(f) It means lake was not dead, it can become alive again if people take care.","(a) Birds that came every winter stopped coming.
+(b) People dumped garbage and construction waste which blocked channels.
+(c) She wrote letters to municipal office and organised clean-up drives.
+(d) More than two hundred.
+(e) Thirty-two.
+(f) It means lake was not dead, it can become alive again if people take care.",True
+S08,Sneha Patil,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S08,Sneha Patil,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S08,Sneha Patil,7,Final,English,Q4,4,4,,"(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly",True
+S08,Sneha Patil,7,Final,English,Q5,3.5,4,missing articles,"SAMPLE PUBLIC SCHOOL
+NOTICE
+10 March 2025
+WRISTWATCH FOUND
+A golden wristwatch was found in school playground on 9 March. Owner can collect it from undersigned after telling its brand.
+ABC
+Class VII A","SAMPLE PUBLIC SCHOOL
+NOTICE
+10 March 2025
+WRISTWATCH FOUND
+A golden wristwatch was found in school playground on 9 March. Owner can collect it from undersigned after telling its brand.
+ABC
+Class VII A",True
+S08,Sneha Patil,7,Final,English,Q6,4.5,6,subject-verb agreement; tense; missing articles,"22, Shivaji Nagar
+Pune
+10 March 2025
+
+The Editor
+Pune Mirror
+Pune
+
+Subject: Garbage problem in Shivaji Nagar
+
+Sir,
+I want to draw attention of authorities to garbage lying on streets of our area. Garbage van [[don't]] come regularly. Garbage [[smell]] bad and stray dogs spread it. In rainy season it [[block]] drains and mosquitoes breed. Many people [[fell]] ill last year.
+I request the municipal corporation to collect garbage daily and put separate bins for wet and dry waste.
+
+Yours truly,
+ABC","22, Shivaji Nagar
+Pune
+10 March 2025
+
+The Editor
+Pune Mirror
+Pune
+
+Subject: Garbage problem in Shivaji Nagar
+
+Sir,
+I want to draw attention of authorities to garbage lying on streets of our area. Garbage van don't come regularly. Garbage smell bad and stray dogs spread it. In rainy season it block drains and mosquitoes breed. Many people fell ill last year.
+I request the municipal corporation to collect garbage daily and put separate bins for wet and dry waste.
+
+Yours truly,
+ABC",True
+S08,Sneha Patil,7,Final,English,Q7,2.5,3,tense,Della was nervous. She [[look]] like a schoolboy with short curls. She was afraid Jim will not like her and prayed to God.,Della was nervous. She look like a schoolboy with short curls. She was afraid Jim will not like her and prayed to God.,True
+S08,Sneha Patil,7,Final,English,Q8,2.5,3,tense,Rahmun showed paper with his daughter's handprint. Mini's father understood that Rahmun also [[miss]] his daughter. So he gave money for him to go home.,Rahmun showed paper with his daughter's handprint. Mini's father understood that Rahmun also miss his daughter. So he gave money for him to go home.,True
+S08,Sneha Patil,7,Final,English,Q9,3,3,,Statue was pulled down and melted. Heart did not melt and it was thrown on dust heap with dead Swallow. Angel took both to God.,Statue was pulled down and melted. Heart did not melt and it was thrown on dust heap with dead Swallow. Angel took both to God.,True
+S08,Sneha Patil,7,Final,English,Q10,3.5,5,tense; slightly below word limit,"I liked Della from 'The Gift of the Magi'. She loved her husband Jim very much. She [[sell]] her beautiful hair, which was her most precious thing, to buy him a chain for his watch. She did not think about herself. Even when she was poor, she wanted to give the best gift. She teaches us that love is about sacrifice.","I liked Della from 'The Gift of the Magi'. She loved her husband Jim very much. She sell her beautiful hair, which was her most precious thing, to buy him a chain for his watch. She did not think about herself. Even when she was poor, she wanted to give the best gift. She teaches us that love is about sacrifice.",True
+S09,Vihaan Gupta,7,Final,English,Q1,2.5,6,b/d reversal; spelling; blanks,"(a) [[birbs]] not come
+(b) [[garbaje]]
+(c)
+(d) 200
+(e) 32
+(f)","(a) birbs not come
+(b) garbaje
+(c)
+(d) 200
+(e) 32
+(f)",True
+S09,Vihaan Gupta,7,Final,English,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,7,Final,English,Q3,2,4,blanks,"(a) in
+(b) on
+(c)
+(d)","(a) in
+(b) on
+(c)
+(d)",True
+S09,Vihaan Gupta,7,Final,English,Q4,1,4,verb form; blanks,"(a) she [[writ]]
+(b)
+(c)
+(d) quickly","(a) she writ
+(b)
+(c)
+(d) quickly",True
+S09,Vihaan Gupta,7,Final,English,Q5,0.5,4,b/d reversal; spelling; no format,"[[notis]]
+wach [[founb]]","notis
+wach founb",True
+S09,Vihaan Gupta,7,Final,English,Q6,0,6,not attempted,,,False
+S09,Vihaan Gupta,7,Final,English,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,English,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,English,Q9,0.5,3,b/d reversal; incomplete,statue [[meltib]],statue meltib,True
+S09,Vihaan Gupta,7,Final,English,Q10,1,5,b/d reversal; far below word limit,i like happy prince he is goob,i like happy prince he is goob,True
+S10,Ishita Banerjee,7,Final,English,Q1,6,6,,"(a) The migratory birds that graced the lake every winter stopped coming.
+(b) For years people had dumped garbage and construction debris into it, choking the channels that fed it rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers, even grandparents!
+(e) Thirty-two kinds of birds.
+(f) She meant that the lake had only been dormant; it needed human care to revive.","(a) The migratory birds that graced the lake every winter stopped coming.
+(b) For years people had dumped garbage and construction debris into it, choking the channels that fed it rainwater.
+(c) She wrote letters to the municipal office and organised Sunday clean-up drives.
+(d) More than two hundred volunteers, even grandparents!
+(e) Thirty-two kinds of birds.
+(f) She meant that the lake had only been dormant; it needed human care to revive.",True
+S10,Ishita Banerjee,7,Final,English,Q2,2,2,,"(a) dumping
+(b) volunteers","(a) dumping
+(b) volunteers",True
+S10,Ishita Banerjee,7,Final,English,Q3,4,4,,"(a) in
+(b) on
+(c) because
+(d) but","(a) in
+(b) on
+(c) because
+(d) but",True
+S10,Ishita Banerjee,7,Final,English,Q4,4,4,,"(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly","(a) She wrote a letter.
+(b) is
+(c) best
+(d) quickly",True
+S10,Ishita Banerjee,7,Final,English,Q5,3.5,4,unnecessary comment,"SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+10 March 2025
+FOUND: A WRISTWATCH
+A rose-gold wristwatch with a pearl dial was found near the swings in the playground on 9 March 2025. [[It seems quite expensive and may have sentimental value, so the owner must be very worried.]] The owner may collect it from the undersigned after identifying it.
+ABC
+Class VII A","SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+10 March 2025
+FOUND: A WRISTWATCH
+A rose-gold wristwatch with a pearl dial was found near the swings in the playground on 9 March 2025. It seems quite expensive and may have sentimental value, so the owner must be very worried. The owner may collect it from the undersigned after identifying it.
+ABC
+Class VII A",True
+S10,Ishita Banerjee,7,Final,English,Q6,4.5,6,off-topic; over word limit,"7B, Lake Gardens
+Kolkata
+10 March 2025
+
+The Editor
+The Telegraph
+Kolkata
+
+Subject: Mounting garbage in Lake Gardens
+
+Sir,
+Through your esteemed daily, I wish to highlight the deplorable state of the streets in Lake Gardens, which are buried under heaps of uncollected garbage. The stench is unbearable, stray dogs tear open the bags, and plastic clogs the drains. [[Kolkata was once called the City of Joy, and it pains me to see it like this. My grandfather says that in his childhood the streets were washed every morning with water from the Hooghly.]] I request the Municipal Corporation to ensure daily collection, install segregated bins and fine litterers.
+
+Yours faithfully,
+ABC","7B, Lake Gardens
+Kolkata
+10 March 2025
+
+The Editor
+The Telegraph
+Kolkata
+
+Subject: Mounting garbage in Lake Gardens
+
+Sir,
+Through your esteemed daily, I wish to highlight the deplorable state of the streets in Lake Gardens, which are buried under heaps of uncollected garbage. The stench is unbearable, stray dogs tear open the bags, and plastic clogs the drains. Kolkata was once called the City of Joy, and it pains me to see it like this. My grandfather says that in his childhood the streets were washed every morning with water from the Hooghly. I request the Municipal Corporation to ensure daily collection, install segregated bins and fine litterers.
+
+Yours faithfully,
+ABC",True
+S10,Ishita Banerjee,7,Final,English,Q7,3,3,,"Della felt a wave of panic as she gazed at her cropped curls in the mirror. She looked like a truant schoolboy, and she feared Jim would be shocked. Her heart pounded, and she whispered a prayer: 'Please God, make him think I am still pretty.'","Della felt a wave of panic as she gazed at her cropped curls in the mirror. She looked like a truant schoolboy, and she feared Jim would be shocked. Her heart pounded, and she whispered a prayer: 'Please God, make him think I am still pretty.'",True
+S10,Ishita Banerjee,7,Final,English,Q8,3,3,,"When Rahmun unfolded the crumpled paper bearing the sooty handprint of his own daughter, Mini's father realised that this fierce-looking man was, after all, a father like him. He gave Rahmun a banknote so that he could go home, sacrificing the electric lights and the military band at the wedding.","When Rahmun unfolded the crumpled paper bearing the sooty handprint of his own daughter, Mini's father realised that this fierce-looking man was, after all, a father like him. He gave Rahmun a banknote so that he could go home, sacrificing the electric lights and the military band at the wedding.",True
+S10,Ishita Banerjee,7,Final,English,Q9,3,3,,"The pompous Mayor declared the statue shabby, so it was melted in a furnace. Miraculously, the lead heart would not melt and was flung on a dust heap beside the dead Swallow. When God asked for the two most precious things in the city, the angel brought them, and they were placed forever in Paradise.","The pompous Mayor declared the statue shabby, so it was melted in a furnace. Miraculously, the lead heart would not melt and was flung on a dust heap beside the dead Swallow. When God asked for the two most precious things in the city, the angel brought them, and they were placed forever in Paradise.",True
+S10,Ishita Banerjee,7,Final,English,Q10,3.5,5,off-topic; over word limit,"Without a shadow of doubt, my favourite character is the Swallow from 'The Happy Prince'. Initially he seems frivolous, flirting with a Reed and dreaming of Egypt's pyramids. Yet he transforms completely. He delays his journey again and again, delivering the ruby, the sapphires and the gold leaf to the suffering poor. When the Prince becomes blind, he chooses to stay forever, knowing he will freeze. His sacrifice moved me to tears. [[Interestingly, swallows really do migrate to Africa every winter, travelling thousands of kilometres. Some are even ringed by scientists to track their journeys.]]","Without a shadow of doubt, my favourite character is the Swallow from 'The Happy Prince'. Initially he seems frivolous, flirting with a Reed and dreaming of Egypt's pyramids. Yet he transforms completely. He delays his journey again and again, delivering the ruby, the sapphires and the gold leaf to the suffering poor. When the Prince becomes blind, he chooses to stay forever, knowing he will freeze. His sacrifice moved me to tears. Interestingly, swallows really do migrate to Africa every winter, travelling thousands of kilometres. Some are even ringed by scientists to track their journeys.",True
+S01,Aarav Sharma,7,Final,Science,Q1,6,6,,"(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second","(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second",True
+S01,Aarav Sharma,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S01,Aarav Sharma,7,Final,Science,Q3,3,3,,"Speed is the distance covered by an object in unit time.
+Speed = distance/time = 120 km / 2 h = 60 km/h","Speed is the distance covered by an object in unit time.
+Speed = distance/time = 120 km / 2 h = 60 km/h",True
+S01,Aarav Sharma,7,Final,Science,Q4,3,3,,"Forests are called green lungs because plants take in carbon dioxide and release oxygen during photosynthesis, keeping the air fresh.
+We must protect forests because:
+1. They are the home of many animals.
+2. They prevent soil erosion and help bring rain.","Forests are called green lungs because plants take in carbon dioxide and release oxygen during photosynthesis, keeping the air fresh.
+We must protect forests because:
+1. They are the home of many animals.
+2. They prevent soil erosion and help bring rain.",True
+S01,Aarav Sharma,7,Final,Science,Q5,3,3,,"Sewage is the liquid waste from homes, industries, hospitals and offices that flows through drains.
+Cooking oil should not be thrown down the drain because it hardens and blocks the pipes. In an open drain it blocks the pores of the soil and reduces its ability to filter water.","Sewage is the liquid waste from homes, industries, hospitals and offices that flows through drains.
+Cooking oil should not be thrown down the drain because it hardens and blocks the pipes. In an open drain it blocks the pores of the soil and reduces its ability to filter water.",True
+S01,Aarav Sharma,7,Final,Science,Q6,3,3,,"When electric current passes through a wire, the wire becomes hot. This is called the heating effect of current.
+Examples: electric iron, room heater.","When electric current passes through a wire, the wire becomes hot. This is called the heating effect of current.
+Examples: electric iron, room heater.",True
+S01,Aarav Sharma,7,Final,Science,Q7,3,3,,"In asexual reproduction, new plants are produced without seeds, from parts like stems, roots or leaves. Example: potato.
+In sexual reproduction, male and female gametes fuse to form seeds that grow into new plants. Example: mustard.","In asexual reproduction, new plants are produced without seeds, from parts like stems, roots or leaves. Example: potato.
+In sexual reproduction, male and female gametes fuse to form seeds that grow into new plants. Example: mustard.",True
+S01,Aarav Sharma,7,Final,Science,Q8,3,3,,"Excretion is the removal of waste products produced in the body.
+Organs of the human excretory system: a pair of kidneys, two ureters, the urinary bladder and the urethra.","Excretion is the removal of waste products produced in the body.
+Organs of the human excretory system: a pair of kidneys, two ureters, the urinary bladder and the urethra.",True
+S01,Aarav Sharma,7,Final,Science,Q9,6,6,,"Plants absorb water and minerals from the soil through root hairs. The roots have special vessels called xylem which form a continuous channel from the roots to the stem, branches and leaves. Water and minerals travel up through the xylem.
+Transpiration is the loss of water vapour through the stomata of leaves. As water evaporates from the leaves, it creates a suction pull, which draws water up from the roots like a straw, even in tall trees.","Plants absorb water and minerals from the soil through root hairs. The roots have special vessels called xylem which form a continuous channel from the roots to the stem, branches and leaves. Water and minerals travel up through the xylem.
+Transpiration is the loss of water vapour through the stomata of leaves. As water evaporates from the leaves, it creates a suction pull, which draws water up from the roots like a straw, even in tall trees.",True
+S01,Aarav Sharma,7,Final,Science,Q10,6,6,,"Dispersion is the splitting of white light into its seven colours.
+A rainbow is formed after rain when the sun is behind us. The tiny raindrops in the air act like prisms and split sunlight into seven colours.
+Newton's disc is a circular disc divided into seven sectors painted with the seven colours of the rainbow. When it is rotated fast, it appears white. This shows that white light is made of seven colours.","Dispersion is the splitting of white light into its seven colours.
+A rainbow is formed after rain when the sun is behind us. The tiny raindrops in the air act like prisms and split sunlight into seven colours.
+Newton's disc is a circular disc divided into seven sectors painted with the seven colours of the rainbow. When it is rotated fast, it appears white. This shows that white light is made of seven colours.",True
+S02,Priya Nair,7,Final,Science,Q1,6,6,,"(a) i
+(b) ii
+(c) iii
+(d) iii
+(e) ii
+(f) ii","(a) i
+(b) ii
+(c) iii
+(d) iii
+(e) ii
+(f) ii",True
+S02,Priya Nair,7,Final,Science,Q2,3,4,haemoglobin is in RBCs,"(a) time
+(b) stomata
+(c) humus
+(d) [[white]]","(a) time
+(b) stomata
+(c) humus
+(d) white",True
+S02,Priya Nair,7,Final,Science,Q3,2,3,unit missing; definition incomplete,"Distance/time
+120/2 = [[60]]","Distance/time
+120/2 = 60",True
+S02,Priya Nair,7,Final,Science,Q4,3,3,,They give oxygen. Homes of animals and prevent soil erosion.,They give oxygen. Homes of animals and prevent soil erosion.,True
+S02,Priya Nair,7,Final,Science,Q5,2,3,brief; second reason missing,Waste water. Oil blocks pipes.,Waste water. Oil blocks pipes.,True
+S02,Priya Nair,7,Final,Science,Q6,3,3,,"Wire gets hot when current flows. Iron, heater.","Wire gets hot when current flows. Iron, heater.",True
+S02,Priya Nair,7,Final,Science,Q7,2.5,3,gametes not mentioned,"Asexual - no seeds, e.g. potato. Sexual - seeds, e.g. mustard.","Asexual - no seeds, e.g. potato. Sexual - seeds, e.g. mustard.",True
+S02,Priya Nair,7,Final,Science,Q8,2,3,ureters and urethra missing,"Removal of waste. Kidneys, bladder.","Removal of waste. Kidneys, bladder.",True
+S02,Priya Nair,7,Final,Science,Q9,3.5,6,not explained in detail,Roots absorb water. Xylem carries water up. Transpiration makes a pull.,Roots absorb water. Xylem carries water up. Transpiration makes a pull.,True
+S02,Priya Nair,7,Final,Science,Q10,3.5,6,not explained in detail,Splitting of white light. Raindrops act as prism. Newton's disc spins and looks white.,Splitting of white light. Raindrops act as prism. Newton's disc spins and looks white.,True
+S03,Rohan Verma,7,Final,Science,Q1,5,6,rear-view mirror is convex,"(a) i
+(b) ii
+(c) iii
+(d) [[ii]]
+(e) ii
+(f) ii","(a) i
+(b) ii
+(c) iii
+(d) ii
+(e) ii
+(f) ii",True
+S03,Rohan Verma,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S03,Rohan Verma,7,Final,Science,Q3,2.5,3,definition: unit time,"speed is how much distance is covered in one hour
+speed = 120 / 2 = 60 km/h","speed is how much distance is covered in one hour
+speed = 120 / 2 = 60 km/h",True
+S03,Rohan Verma,7,Final,Science,Q4,3,3,,because trees give oxygen and take carbon dioxide. we should save forests because animals live there and they stop soil erosion,because trees give oxygen and take carbon dioxide. we should save forests because animals live there and they stop soil erosion,True
+S03,Rohan Verma,7,Final,Science,Q5,2,3,second reason missing,sewage is dirty water from houses. oil makes the pipes block,sewage is dirty water from houses. oil makes the pipes block,True
+S03,Rohan Verma,7,Final,Science,Q6,3,3,,when current goes in a wire it becomes hot. example heater and iron,when current goes in a wire it becomes hot. example heater and iron,True
+S03,Rohan Verma,7,Final,Science,Q7,2,3,gametes not mentioned,asexual is without seeds like potato and sexual is with seeds like [[mango]],asexual is without seeds like potato and sexual is with seeds like mango,True
+S03,Rohan Verma,7,Final,Science,Q8,2,3,spelling; urethra missing,excretion is removing waste from body. organs are kidneys and bladder and [[uriters]],excretion is removing waste from body. organs are kidneys and bladder and uriters,True
+S03,Rohan Verma,7,Final,Science,Q9,4,6,spelling; run-on sentence; root hairs and minerals not mentioned,roots take water from soil and it goes up through [[zylem]] to the leaves and when water goes out from leaves by transpiration it pulls more water up like a straw,roots take water from soil and it goes up through zylem to the leaves and when water goes out from leaves by transpiration it pulls more water up like a straw,True
+S03,Rohan Verma,7,Final,Science,Q10,4.5,6,sun behind observer not mentioned,"dispersion is when white light breaks into seven colours. rainbow is made when sun light goes in rain drops and they break the light. newtons disc has seven colours and when we spin it, it becomes white","dispersion is when white light breaks into seven colours. rainbow is made when sun light goes in rain drops and they break the light. newtons disc has seven colours and when we spin it, it becomes white",True
+S04,Ananya Iyer,7,Final,Science,Q1,6,6,,"(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second","(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second",True
+S04,Ananya Iyer,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S04,Ananya Iyer,7,Final,Science,Q3,3,3,,"Speed is the distance travelled by an object per unit time.
+Speed = 120 km ÷ 2 h = 60 km/h","Speed is the distance travelled by an object per unit time.
+Speed = 120 km ÷ 2 h = 60 km/h",True
+S04,Ananya Iyer,7,Final,Science,Q4,3,3,,"Forests are called green lungs because they absorb carbon dioxide and release oxygen, purifying the air we breathe. We must protect them because they provide shelter to wildlife and their roots hold the soil together.","Forests are called green lungs because they absorb carbon dioxide and release oxygen, purifying the air we breathe. We must protect them because they provide shelter to wildlife and their roots hold the soil together.",True
+S04,Ananya Iyer,7,Final,Science,Q5,3,3,,"Sewage is wastewater released from homes, industries and hospitals, containing dissolved and suspended impurities. Cooking oil solidifies in drainpipes and blocks them; in open drains it clogs soil pores.","Sewage is wastewater released from homes, industries and hospitals, containing dissolved and suspended impurities. Cooking oil solidifies in drainpipes and blocks them; in open drains it clogs soil pores.",True
+S04,Ananya Iyer,7,Final,Science,Q6,3,3,,"When an electric current flows through a wire, the wire gets heated. This is known as the heating effect of current. It is used in electric kettles and toasters.","When an electric current flows through a wire, the wire gets heated. This is known as the heating effect of current. It is used in electric kettles and toasters.",True
+S04,Ananya Iyer,7,Final,Science,Q7,3,3,,"Asexual reproduction does not involve seeds; a new plant grows from a vegetative part, e.g. rose from stem cuttings. Sexual reproduction involves the fusion of male and female gametes to form seeds, e.g. sunflower.","Asexual reproduction does not involve seeds; a new plant grows from a vegetative part, e.g. rose from stem cuttings. Sexual reproduction involves the fusion of male and female gametes to form seeds, e.g. sunflower.",True
+S04,Ananya Iyer,7,Final,Science,Q8,3,3,,"Excretion is the process of removing harmful waste products from the body. The excretory system consists of two kidneys, two ureters, a urinary bladder and a urethra.","Excretion is the process of removing harmful waste products from the body. The excretory system consists of two kidneys, two ureters, a urinary bladder and a urethra.",True
+S04,Ananya Iyer,7,Final,Science,Q9,4,6,concept: water travels in xylem,"Water and minerals are absorbed from the soil by the root hairs. They are carried upward through the [[phloem]], which forms a continuous network from root to leaf. Transpiration, the evaporation of water through stomata, creates a pulling force that helps water rise to great heights.","Water and minerals are absorbed from the soil by the root hairs. They are carried upward through the phloem, which forms a continuous network from root to leaf. Transpiration, the evaporation of water through stomata, creates a pulling force that helps water rise to great heights.",True
+S04,Ananya Iyer,7,Final,Science,Q10,6,6,,"Dispersion is the splitting of white light into seven colours, VIBGYOR. A rainbow forms when sunlight passes through raindrops, which act like tiny prisms and disperse the light; it is seen when the sun is behind us. Newton's disc is a disc painted in the seven colours; when spun fast, it appears white, proving that white light is a mixture of seven colours.","Dispersion is the splitting of white light into seven colours, VIBGYOR. A rainbow forms when sunlight passes through raindrops, which act like tiny prisms and disperse the light; it is seen when the sun is behind us. Newton's disc is a disc painted in the seven colours; when spun fast, it appears white, proving that white light is a mixture of seven colours.",True
+S05,Kabir Singh,7,Final,Science,Q1,4,6,MCQ errors,"(a) [[ii]]
+(b) ii
+(c) iii
+(d) [[i]]
+(e) ii
+(f) ii","(a) ii
+(b) ii
+(c) iii
+(d) i
+(e) ii
+(f) ii",True
+S05,Kabir Singh,7,Final,Science,Q2,2,4,blanks,"(a) time
+(b)
+(c)
+(d) red","(a) time
+(b)
+(c)
+(d) red",True
+S05,Kabir Singh,7,Final,Science,Q3,1.5,3,definition missing; unit missing,120 ÷ 2 = 60,120 ÷ 2 = 60,True
+S05,Kabir Singh,7,Final,Science,Q4,1,3,reasons missing; grammar,Trees [[is giving]] oxygen.,Trees is giving oxygen.,True
+S05,Kabir Singh,7,Final,Science,Q5,1,3,oil question not answered,Sewage is dirty water.,Sewage is dirty water.,True
+S05,Kabir Singh,7,Final,Science,Q6,2,3,heating effect not defined,"Iron, heater.","Iron, heater.",True
+S05,Kabir Singh,7,Final,Science,Q7,0,3,not attempted,,,False
+S05,Kabir Singh,7,Final,Science,Q8,0.5,3,incomplete,Kidney,Kidney,True
+S05,Kabir Singh,7,Final,Science,Q9,1,6,incomplete,Roots [[is taking]] water.,Roots is taking water.,True
+S05,Kabir Singh,7,Final,Science,Q10,1,6,incomplete,Rainbow [[is coming]] after rain.,Rainbow is coming after rain.,True
+S06,Meera Joshi,7,Final,Science,Q1,6,6,,"(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second","(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second",True
+S06,Meera Joshi,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S06,Meera Joshi,7,Final,Science,Q3,3,3,,"The distance covered by an object in a unit time is called its speed.
+Speed = Total distance covered / Total time taken = 120/2 = 60 km/h","The distance covered by an object in a unit time is called its speed.
+Speed = Total distance covered / Total time taken = 120/2 = 60 km/h",True
+S06,Meera Joshi,7,Final,Science,Q4,1,3,reasons to protect forests not given,Forests are called green lungs because plants release oxygen through the process of photosynthesis.,Forests are called green lungs because plants release oxygen through the process of photosynthesis.,True
+S06,Meera Joshi,7,Final,Science,Q5,1,3,cooking oil part not answered,"Wastewater released by homes, industries, hospitals, offices and other users is called sewage. Sewage is a liquid waste.","Wastewater released by homes, industries, hospitals, offices and other users is called sewage. Sewage is a liquid waste.",True
+S06,Meera Joshi,7,Final,Science,Q6,3,3,,"When an electric current flows through a wire, the wire gets heated. This is called the heating effect of electric current. Examples: electric heater, electric iron.","When an electric current flows through a wire, the wire gets heated. This is called the heating effect of electric current. Examples: electric heater, electric iron.",True
+S06,Meera Joshi,7,Final,Science,Q7,2.5,3,gametes not mentioned,"Asexual reproduction: Plants can produce their offspring without seeds. Example: potato.
+Sexual reproduction: Plants give rise to new plants from seeds. Example: mustard.","Asexual reproduction: Plants can produce their offspring without seeds. Example: potato.
+Sexual reproduction: Plants give rise to new plants from seeds. Example: mustard.",True
+S06,Meera Joshi,7,Final,Science,Q8,3,3,,"The process of removal of wastes produced in the cells of the living organisms is called excretion. The excretory system consists of kidneys, ureters, urinary bladder and urethra.","The process of removal of wastes produced in the cells of the living organisms is called excretion. The excretory system consists of kidneys, ureters, urinary bladder and urethra.",True
+S06,Meera Joshi,7,Final,Science,Q9,1.5,6,wrote about humans; xylem and transpiration not explained,[[The heart pumps blood to all parts of the body through arteries. Veins carry blood back to the heart.]] Plants absorb water and minerals by the roots. The roots have root hairs.,The heart pumps blood to all parts of the body through arteries. Veins carry blood back to the heart. Plants absorb water and minerals by the roots. The roots have root hairs.,True
+S06,Meera Joshi,7,Final,Science,Q10,5,6,how raindrops form a rainbow not explained,The splitting of white light into its seven colours is called dispersion of light. Rainbow is a natural phenomenon showing dispersion. Newton's disc: Take a cardboard disc and divide it into seven segments. Paint the seven rainbow colours on these segments. Rotate the disc fast. The disc appears whitish.,The splitting of white light into its seven colours is called dispersion of light. Rainbow is a natural phenomenon showing dispersion. Newton's disc: Take a cardboard disc and divide it into seven segments. Paint the seven rainbow colours on these segments. Rotate the disc fast. The disc appears whitish.,True
+S07,Arjun Reddy,7,Final,Science,Q1,6,6,,(a) i (b) ii (c) iii (d) iii (e) ii (f) ii,(a) i (b) ii (c) iii (d) iii (e) ii (f) ii,True
+S07,Arjun Reddy,7,Final,Science,Q2,4,4,,(a) time (b) stomata (c) humus (d) red,(a) time (b) stomata (c) humus (d) red,True
+S07,Arjun Reddy,7,Final,Science,Q3,2.5,3,short forms,dist/time. 120/2 = 60 km/h,dist/time. 120/2 = 60 km/h,True
+S07,Arjun Reddy,7,Final,Science,Q4,2.5,3,not in sentences,"give O2. animals' homes, stop soil erosion","give O2. animals' homes, stop soil erosion",True
+S07,Arjun Reddy,7,Final,Science,Q5,2.5,3,not in sentences,"waste water. oil ~~blo~~ blocks pipes, soil pores","waste water. oil blo blocks pipes, soil pores",True
+S07,Arjun Reddy,7,Final,Science,Q6,3,3,,"wire hot when current flows. iron, geyser","wire hot when current flows. iron, geyser",True
+S07,Arjun Reddy,7,Final,Science,Q7,3,3,,"asexual - no seeds, potato
+sexual - gametes fuse, seeds, mustard","asexual - no seeds, potato
+sexual - gametes fuse, seeds, mustard",True
+S07,Arjun Reddy,7,Final,Science,Q8,3,3,,"removing waste. kidneys, ureters, bladder, urethra","removing waste. kidneys, ureters, bladder, urethra",True
+S07,Arjun Reddy,7,Final,Science,Q9,3,6,incomplete - ran out of time,root hairs absorb water + minerals -> xylem -> leaves. transpiration ~~cre~~,root hairs absorb water + minerals -> xylem -> leaves. transpiration cre,True
+S07,Arjun Reddy,7,Final,Science,Q10,0,6,not attempted - ran out of time,,,False
+S08,Sneha Patil,7,Final,Science,Q1,6,6,,"(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second","(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second",True
+S08,Sneha Patil,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S08,Sneha Patil,7,Final,Science,Q3,3,3,,"Distance covered in unit time is called speed.
+Speed = 120 ÷ 2 = 60 km/h","Distance covered in unit time is called speed.
+Speed = 120 ÷ 2 = 60 km/h",True
+S08,Sneha Patil,7,Final,Science,Q4,3,3,subject-verb agreement,"Forests [[gives]] oxygen and [[takes]] carbon dioxide, so they are green lungs. We should protect forests because they are home for animals and they prevent floods and soil erosion.","Forests gives oxygen and takes carbon dioxide, so they are green lungs. We should protect forests because they are home for animals and they prevent floods and soil erosion.",True
+S08,Sneha Patil,7,Final,Science,Q5,2.5,3,grammar; second reason missing,"Waste water from houses, industries and hospitals is called sewage. Cooking oil [[harden]] in pipes and [[block]] them.","Waste water from houses, industries and hospitals is called sewage. Cooking oil harden in pipes and block them.",True
+S08,Sneha Patil,7,Final,Science,Q6,3,3,grammar,"When current flows in wire, wire [[become]] hot. This is heating effect. Examples: electric iron and toaster.","When current flows in wire, wire become hot. This is heating effect. Examples: electric iron and toaster.",True
+S08,Sneha Patil,7,Final,Science,Q7,3,3,,"Asexual: new plant from parts like stem, no seeds. Example: potato.
+Sexual: male and female gametes fuse and seeds form. Example: mustard.","Asexual: new plant from parts like stem, no seeds. Example: potato.
+Sexual: male and female gametes fuse and seeds form. Example: mustard.",True
+S08,Sneha Patil,7,Final,Science,Q8,3,3,,"Removal of waste from body is called excretion. Organs are kidneys, ureters, urinary bladder and urethra.","Removal of waste from body is called excretion. Organs are kidneys, ureters, urinary bladder and urethra.",True
+S08,Sneha Patil,7,Final,Science,Q9,5.5,6,grammar,"Root hairs absorb water and minerals from soil. Xylem vessels [[carries]] them to stem and leaves. Water evaporates from stomata of leaves, this is transpiration. It [[create]] a suction pull which pulls water up.","Root hairs absorb water and minerals from soil. Xylem vessels carries them to stem and leaves. Water evaporates from stomata of leaves, this is transpiration. It create a suction pull which pulls water up.",True
+S08,Sneha Patil,7,Final,Science,Q10,3.5,6,incomplete - ran out of time,"Splitting of white light into seven colours is dispersion. After rain, small drops of water in air act like prism and [[splits]] sunlight into seven colours, forming rainbow. Newton's disc has seven colours. When we","Splitting of white light into seven colours is dispersion. After rain, small drops of water in air act like prism and splits sunlight into seven colours, forming rainbow. Newton's disc has seven colours. When we",True
+S09,Vihaan Gupta,7,Final,Science,Q1,3,6,MCQ errors,"(a) i
+(b) [[i]]
+(c) iii
+(d) [[ii]]
+(e) ii
+(f) [[i]]","(a) i
+(b) i
+(c) iii
+(d) ii
+(e) ii
+(f) i",True
+S09,Vihaan Gupta,7,Final,Science,Q2,1.5,4,b/d reversal; blanks,"(a) time
+(b)
+(c)
+(d) [[reb]]","(a) time
+(b)
+(c)
+(d) reb",True
+S09,Vihaan Gupta,7,Final,Science,Q3,0,3,wrong operation,120 + 2 = [[122]],120 + 2 = 122,True
+S09,Vihaan Gupta,7,Final,Science,Q4,1,3,spelling; incomplete,trees give [[oxyjen]],trees give oxyjen,True
+S09,Vihaan Gupta,7,Final,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Science,Q6,0.5,3,incomplete,iron,iron,True
+S09,Vihaan Gupta,7,Final,Science,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Science,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Science,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Science,Q10,0.5,6,incomplete,rainbow 7 colours,rainbow 7 colours,True
+S10,Ishita Banerjee,7,Final,Science,Q1,6,6,,"(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second","(a) (i) bar screens
+(b) (ii) carbon dioxide
+(c) (iii) ovary
+(d) (iii) convex
+(e) (ii) release oxygen
+(f) (ii) second",True
+S10,Ishita Banerjee,7,Final,Science,Q2,4,4,,"(a) time
+(b) stomata
+(c) humus
+(d) red","(a) time
+(b) stomata
+(c) humus
+(d) red",True
+S10,Ishita Banerjee,7,Final,Science,Q3,3,3,,"Speed is the distance covered per unit time. Speed = 120 km ÷ 2 h = 60 km/h, which is the speed limit on many city highways!","Speed is the distance covered per unit time. Speed = 120 km ÷ 2 h = 60 km/h, which is the speed limit on many city highways!",True
+S10,Ishita Banerjee,7,Final,Science,Q4,3,3,,"Forests are the green lungs of the Earth because their trees absorb carbon dioxide and release life-giving oxygen. We must protect them because they shelter countless species like the Royal Bengal tiger in the Sundarbans, and their roots prevent soil erosion and floods.","Forests are the green lungs of the Earth because their trees absorb carbon dioxide and release life-giving oxygen. We must protect them because they shelter countless species like the Royal Bengal tiger in the Sundarbans, and their roots prevent soil erosion and floods.",True
+S10,Ishita Banerjee,7,Final,Science,Q5,3,3,,"Sewage is the wastewater from homes, industries and hospitals. Cooking oil should never be poured down the drain because it congeals and clogs pipes, and in open drains it blocks the pores of the soil. [[My grandmother instead stores used oil in a jar and gives it for making soap.]]","Sewage is the wastewater from homes, industries and hospitals. Cooking oil should never be poured down the drain because it congeals and clogs pipes, and in open drains it blocks the pores of the soil. My grandmother instead stores used oil in a jar and gives it for making soap.",True
+S10,Ishita Banerjee,7,Final,Science,Q6,3,3,,"When current passes through a wire, the wire heats up. This is the heating effect of electric current, discovered by James Prescott Joule. It is used in electric irons and immersion rods.","When current passes through a wire, the wire heats up. This is the heating effect of electric current, discovered by James Prescott Joule. It is used in electric irons and immersion rods.",True
+S10,Ishita Banerjee,7,Final,Science,Q7,3,3,,"Asexual reproduction produces new plants without seeds, from vegetative parts, for example, potato eyes. Sexual reproduction needs the fusion of male and female gametes to form seeds, for example, in mustard.","Asexual reproduction produces new plants without seeds, from vegetative parts, for example, potato eyes. Sexual reproduction needs the fusion of male and female gametes to form seeds, for example, in mustard.",True
+S10,Ishita Banerjee,7,Final,Science,Q8,3,3,,"Excretion is the removal of metabolic wastes from the body. The human excretory system has two bean-shaped kidneys, two ureters, a urinary bladder and a urethra. The kidneys filter about 180 litres of blood daily!","Excretion is the removal of metabolic wastes from the body. The human excretory system has two bean-shaped kidneys, two ureters, a urinary bladder and a urethra. The kidneys filter about 180 litres of blood daily!",True
+S10,Ishita Banerjee,7,Final,Science,Q9,5.5,6,off-topic,"Root hairs absorb water and dissolved minerals from the soil. These travel up through xylem vessels, a continuous pipeline from root to leaf. Transpiration is the evaporation of water through the stomata. As water escapes, it creates a suction pull, like sipping through a straw, which draws more water up. [[This is how giant redwood trees in California, over 100 metres tall, get water to their topmost leaves, which is truly fascinating.]]","Root hairs absorb water and dissolved minerals from the soil. These travel up through xylem vessels, a continuous pipeline from root to leaf. Transpiration is the evaporation of water through the stomata. As water escapes, it creates a suction pull, like sipping through a straw, which draws more water up. This is how giant redwood trees in California, over 100 metres tall, get water to their topmost leaves, which is truly fascinating.",True
+S10,Ishita Banerjee,7,Final,Science,Q10,3,6,incomplete - ran out of time,"Dispersion is the splitting of white light into its seven constituent colours, VIBGYOR. A rainbow forms when sunlight enters raindrops, which act as tiny prisms; we see it when the sun is behind us. Newton's disc is","Dispersion is the splitting of white light into its seven constituent colours, VIBGYOR. A rainbow forms when sunlight enters raindrops, which act as tiny prisms; we see it when the sun is behind us. Newton's disc is",True
+S01,Aarav Sharma,7,Final,Maths,Q1,6,6,,"(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1","(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1",True
+S01,Aarav Sharma,7,Final,Maths,Q2,4,4,,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3",True
+S01,Aarav Sharma,7,Final,Maths,Q3,3,3,,"(2a + 3b) + (5a - 7b) - (a - b)
+= 2a + 3b + 5a - 7b - a + b
+= (2a + 5a - a) + (3b - 7b + b)
+= 6a - 3b","(2a + 3b) + (5a - 7b) - (a - b)
+= 2a + 3b + 5a - 7b - a + b
+= (2a + 5a - a) + (3b - 7b + b)
+= 6a - 3b",True
+S01,Aarav Sharma,7,Final,Maths,Q4,3,3,,"3x² - 2x + 1 at x = -2
+= 3(-2)² - 2(-2) + 1
+= 3(4) + 4 + 1
+= 12 + 4 + 1 = 17","3x² - 2x + 1 at x = -2
+= 3(-2)² - 2(-2) + 1
+= 3(4) + 4 + 1
+= 12 + 4 + 1 = 17",True
+S01,Aarav Sharma,7,Final,Maths,Q5,3,3,,"(a) 3,84,00,000 = 3.84 x 10^7
+(b) 5,600 = 5.6 x 10^3","(a) 3,84,00,000 = 3.84 x 10^7
+(b) 5,600 = 5.6 x 10^3",True
+S01,Aarav Sharma,7,Final,Maths,Q6,3,3,,"Loss = 10%, so SP = 90% of CP
+90/100 x CP = 1350
+CP = 1350 x 100/90 = Rs 1500","Loss = 10%, so SP = 90% of CP
+90/100 x CP = 1350
+CP = 1350 x 100/90 = Rs 1500",True
+S01,Aarav Sharma,7,Final,Maths,Q7,3,3,,"Perimeter = 2(l + b) = 40
+l + b = 20
+12 + b = 20, b = 8 cm
+Area = 12 x 8 = 96 cm²","Perimeter = 2(l + b) = 40
+l + b = 20
+12 + b = 20, b = 8 cm
+Area = 12 x 8 = 96 cm²",True
+S01,Aarav Sharma,7,Final,Maths,Q8,3,3,,(3^5 x 3^2) ÷ 3^4 = 3^(5+2) ÷ 3^4 = 3^7 ÷ 3^4 = 3^3 = 27,(3^5 x 3^2) ÷ 3^4 = 3^(5+2) ÷ 3^4 = 3^7 ÷ 3^4 = 3^3 = 27,True
+S01,Aarav Sharma,7,Final,Maths,Q9,6,6,,"Income = Rs 24,000
+Rent = 20% of 24000 = Rs 4800
+Food = 35% of 24000 = Rs 8400
+Total spent = 4800 + 8400 = Rs 13,200
+Savings = 24000 - 13200 = Rs 10,800
+Percentage saved = 100% - 55% = 45%","Income = Rs 24,000
+Rent = 20% of 24000 = Rs 4800
+Food = 35% of 24000 = Rs 8400
+Total spent = 4800 + 8400 = Rs 13,200
+Savings = 24000 - 13200 = Rs 10,800
+Percentage saved = 100% - 55% = 45%",True
+S01,Aarav Sharma,7,Final,Maths,Q10,6,6,,"Inner radius r = 21 m
+Outer radius R = 21 + 3.5 = 24.5 m
+Area of path = πR² - πr² = π(R² - r²)
+= 22/7 x (24.5² - 21²)
+= 22/7 x (600.25 - 441)
+= 22/7 x 159.25
+= 500.5 m²","Inner radius r = 21 m
+Outer radius R = 21 + 3.5 = 24.5 m
+Area of path = πR² - πr² = π(R² - r²)
+= 22/7 x (24.5² - 21²)
+= 22/7 x (600.25 - 441)
+= 22/7 x 159.25
+= 500.5 m²",True
+S02,Priya Nair,7,Final,Maths,Q1,5,6,sign of coefficient,"(a) ii
+(b) [[ii]]
+(c) ii
+(d) ii
+(e) ii
+(f) iii","(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) ii
+(f) iii",True
+S02,Priya Nair,7,Final,Maths,Q2,3.5,4,unit missing,"(a) 10000
+(b) [[36]]
+(c) 8x
+(d) 3","(a) 10000
+(b) 36
+(c) 8x
+(d) 3",True
+S02,Priya Nair,7,Final,Maths,Q3,1.5,3,sign when removing brackets,"2a + 3b + 5a - 7b - a [[- b]]
+= 6a - 5b","2a + 3b + 5a - 7b - a - b
+= 6a - 5b",True
+S02,Priya Nair,7,Final,Maths,Q4,3,3,,3(4) - 2(-2) + 1 = 12 + 4 + 1 = 17,3(4) - 2(-2) + 1 = 12 + 4 + 1 = 17,True
+S02,Priya Nair,7,Final,Maths,Q5,3,3,,"(a) 3.84 x 10^7
+(b) 5.6 x 10^3","(a) 3.84 x 10^7
+(b) 5.6 x 10^3",True
+S02,Priya Nair,7,Final,Maths,Q6,2.5,3,Rs missing,CP = 1350 x 100/90 = 1500,CP = 1350 x 100/90 = 1500,True
+S02,Priya Nair,7,Final,Maths,Q7,2,3,working and units missing,"b = 8
+Area = 96","b = 8
+Area = 96",True
+S02,Priya Nair,7,Final,Maths,Q8,3,3,,3^7 ÷ 3^4 = 3^3 = 27,3^7 ÷ 3^4 = 3^3 = 27,True
+S02,Priya Nair,7,Final,Maths,Q9,5.5,6,Rs missing,"Rent = 4800
+Food = 8400
+Savings = 24000 - 13200 = 10800
+% = 10800/24000 x 100 = 45%","Rent = 4800
+Food = 8400
+Savings = 24000 - 13200 = 10800
+% = 10800/24000 x 100 = 45%",True
+S02,Priya Nair,7,Final,Maths,Q10,4,6,calculation slip; unit missing,"R = 24.5
+Area of path = 22/7 x (24.5 x 24.5 - 21 x 21)
+= 22/7 x [[159.75]]
+= 502.07","R = 24.5
+Area of path = 22/7 x (24.5 x 24.5 - 21 x 21)
+= 22/7 x 159.75
+= 502.07",True
+S03,Rohan Verma,7,Final,Maths,Q1,4,6,sign of coefficient; odd power of -1,"(a) ii
+(b) [[ii]]
+(c) ii
+(d) ii
+(e) ii
+(f) [[i]]","(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) ii
+(f) i",True
+S03,Rohan Verma,7,Final,Maths,Q2,3,4,rotational symmetry,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) [[1]]","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 1",True
+S03,Rohan Verma,7,Final,Maths,Q3,3,3,,"2a + 3b + 5a - 7b - a + b
+= 6a - 3b","2a + 3b + 5a - 7b - a + b
+= 6a - 3b",True
+S03,Rohan Verma,7,Final,Maths,Q4,1,3,sign: -2 x -2 = +4,"3 x [[-2 x -2]] = 12
+- 2 x -2 = [[-4]]
+12 - 4 + 1 = 9","3 x -2 x -2 = 12
+- 2 x -2 = -4
+12 - 4 + 1 = 9",True
+S03,Rohan Verma,7,Final,Maths,Q5,1.5,3,standard form needs one digit before decimal,"(a) 3.84 x 10^7
+(b) [[56 x 10^2]]","(a) 3.84 x 10^7
+(b) 56 x 10^2",True
+S03,Rohan Verma,7,Final,Maths,Q6,1,3,"10% of CP, not SP",loss 10% so [[CP = 1350 + 135 = 1485]],loss 10% so CP = 1350 + 135 = 1485,True
+S03,Rohan Verma,7,Final,Maths,Q7,3,3,,"2(12 + b) = 40
+24 + 2b = 40
+2b = 16
+b = 8
+area = 12 x 8 = 96 cm²","2(12 + b) = 40
+24 + 2b = 40
+2b = 16
+b = 8
+area = 12 x 8 = 96 cm²",True
+S03,Rohan Verma,7,Final,Maths,Q8,3,3,,"3^5 x 3^2 = 3^7
+3^7 ÷ 3^4 = 3^3 = 27","3^5 x 3^2 = 3^7
+3^7 ÷ 3^4 = 3^3 = 27",True
+S03,Rohan Verma,7,Final,Maths,Q9,6,6,,"rent = 20/100 x 24000 = 4800
+food = 35/100 x 24000 = 8400
+savings = 24000 - 4800 - 8400 = 10800 rupees
+savings % = 10800 / 24000 x 100 = 45%","rent = 20/100 x 24000 = 4800
+food = 35/100 x 24000 = 8400
+savings = 24000 - 4800 - 8400 = 10800 rupees
+savings % = 10800 / 24000 x 100 = 45%",True
+S03,Rohan Verma,7,Final,Maths,Q10,5.5,6,unit missing,"outer radius = 21 + 3.5 = 24.5
+area of big circle = 22/7 x 24.5 x 24.5 = 1886.5
+area of small circle = 22/7 x 21 x 21 = 1386
+path = 1886.5 - 1386 = 500.5","outer radius = 21 + 3.5 = 24.5
+area of big circle = 22/7 x 24.5 x 24.5 = 1886.5
+area of small circle = 22/7 x 21 x 21 = 1386
+path = 1886.5 - 1386 = 500.5",True
+S04,Ananya Iyer,7,Final,Maths,Q1,3,6,sign of coefficient; sign of product; odd power of -1,"(a) (ii) 2^5
+(b) [[(ii) 3]]
+(c) (ii) 4
+(d) (ii) 50
+(e) [[(i) 1/2]]
+(f) [[(i) 1]]","(a) (ii) 2^5
+(b) (ii) 3
+(c) (ii) 4
+(d) (ii) 50
+(e) (i) 1/2
+(f) (i) 1",True
+S04,Ananya Iyer,7,Final,Maths,Q2,4,4,,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3",True
+S04,Ananya Iyer,7,Final,Maths,Q3,1.5,3,sign when removing brackets,"= 2a + 3b + 5a - 7b - a [[- b]]
+= 6a - 5b","= 2a + 3b + 5a - 7b - a - b
+= 6a - 5b",True
+S04,Ananya Iyer,7,Final,Maths,Q4,1.5,3,sign: -2 x -2 = +4,"3(-2)² - 2(-2) + 1
+= 3(4) [[- 4]] + 1
+= 9","3(-2)² - 2(-2) + 1
+= 3(4) - 4 + 1
+= 9",True
+S04,Ananya Iyer,7,Final,Maths,Q5,3,3,,"(a) 3.84 x 10^7
+(b) 5.6 x 10^3","(a) 3.84 x 10^7
+(b) 5.6 x 10^3",True
+S04,Ananya Iyer,7,Final,Maths,Q6,3,3,,"SP = 90% of CP
+CP = 1350 x 100/90 = Rs 1500","SP = 90% of CP
+CP = 1350 x 100/90 = Rs 1500",True
+S04,Ananya Iyer,7,Final,Maths,Q7,3,3,,"2(l + b) = 40
+l + b = 20
+b = 20 - 12 = 8 cm
+Area = l x b = 12 x 8 = 96 cm²","2(l + b) = 40
+l + b = 20
+b = 20 - 12 = 8 cm
+Area = l x b = 12 x 8 = 96 cm²",True
+S04,Ananya Iyer,7,Final,Maths,Q8,1,3,multiplied powers instead of adding,(3^5 x 3^2) ÷ 3^4 = [[3^10 ÷ 3^4 = 3^6]] = 729,(3^5 x 3^2) ÷ 3^4 = 3^10 ÷ 3^4 = 3^6 = 729,True
+S04,Ananya Iyer,7,Final,Maths,Q9,6,6,,"Rent = 20% of Rs 24,000 = Rs 4,800
+Food = 35% of Rs 24,000 = Rs 8,400
+Savings = Rs 24,000 - (Rs 4,800 + Rs 8,400) = Rs 10,800
+Percentage saved = 10,800/24,000 x 100 = 45%","Rent = 20% of Rs 24,000 = Rs 4,800
+Food = 35% of Rs 24,000 = Rs 8,400
+Savings = Rs 24,000 - (Rs 4,800 + Rs 8,400) = Rs 10,800
+Percentage saved = 10,800/24,000 x 100 = 45%",True
+S04,Ananya Iyer,7,Final,Maths,Q10,6,6,,"Outer radius = 21 + 3.5 = 24.5 m
+Area of path = Outer area - Inner area
+= 22/7 x 24.5 x 24.5 - 22/7 x 21 x 21
+= 1886.5 - 1386
+= 500.5 m²","Outer radius = 21 + 3.5 = 24.5 m
+Area of path = Outer area - Inner area
+= 22/7 x 24.5 x 24.5 - 22/7 x 21 x 21
+= 1886.5 - 1386
+= 500.5 m²",True
+S05,Kabir Singh,7,Final,Maths,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) [[ii]]
+(c) ii
+(d) ii
+(e) [[i]]
+(f) [[i]]","(a) i
+(b) ii
+(c) ii
+(d) ii
+(e) i
+(f) i",True
+S05,Kabir Singh,7,Final,Maths,Q2,2,4,perimeter instead of area; blank,"(a) 10000
+(b) [[24]]
+(c) 8x
+(d)","(a) 10000
+(b) 24
+(c) 8x
+(d)",True
+S05,Kabir Singh,7,Final,Maths,Q3,0.5,3,signs; incomplete,[[2a + 3b + 5a - 7b + a - b]],2a + 3b + 5a - 7b + a - b,True
+S05,Kabir Singh,7,Final,Maths,Q4,0,3,not attempted,,,False
+S05,Kabir Singh,7,Final,Maths,Q5,0.5,3,standard form; (b) not attempted,(a) [[384 x 10^5]],(a) 384 x 10^5,True
+S05,Kabir Singh,7,Final,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,7,Final,Maths,Q7,0,3,treated as square,40 ÷ 4 = [[10]],40 ÷ 4 = 10,True
+S05,Kabir Singh,7,Final,Maths,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,7,Final,Maths,Q9,2,6,savings not found,"20% of 24000 = 4800
+35% of 24000 = 8400","20% of 24000 = 4800
+35% of 24000 = 8400",True
+S05,Kabir Singh,7,Final,Maths,Q10,0,6,not attempted,,,False
+S06,Meera Joshi,7,Final,Maths,Q1,6,6,,"(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1","(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1",True
+S06,Meera Joshi,7,Final,Maths,Q2,4,4,,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3",True
+S06,Meera Joshi,7,Final,Maths,Q3,3,3,,"= 2a + 3b + 5a - 7b - a + b
+= 2a + 5a - a + 3b - 7b + b
+= 6a - 3b","= 2a + 3b + 5a - 7b - a + b
+= 2a + 5a - a + 3b - 7b + b
+= 6a - 3b",True
+S06,Meera Joshi,7,Final,Maths,Q4,3,3,,"= 3(-2)² - 2(-2) + 1
+= 12 + 4 + 1
+= 17","= 3(-2)² - 2(-2) + 1
+= 12 + 4 + 1
+= 17",True
+S06,Meera Joshi,7,Final,Maths,Q5,3,3,,"(a) 3.84 x 10^7
+(b) 5.6 x 10^3","(a) 3.84 x 10^7
+(b) 5.6 x 10^3",True
+S06,Meera Joshi,7,Final,Maths,Q6,1,3,loss % is on CP,"Loss = 10% of 1350 = 135
+[[CP = 1350 + 135 = Rs 1485]]","Loss = 10% of 1350 = 135
+CP = 1350 + 135 = Rs 1485",True
+S06,Meera Joshi,7,Final,Maths,Q7,0,3,perimeter is not a side,[[Area = 40 x 12 = 480 cm²]],Area = 40 x 12 = 480 cm²,True
+S06,Meera Joshi,7,Final,Maths,Q8,3,3,,= 3^(5+2-4) = 3^3 = 27,= 3^(5+2-4) = 3^3 = 27,True
+S06,Meera Joshi,7,Final,Maths,Q9,2,6,"found expenses, not savings","Rent = 20/100 x 24000 = 4800
+Food = 35/100 x 24000 = 8400
+[[Savings = 4800 + 8400 = 13200]]","Rent = 20/100 x 24000 = 4800
+Food = 35/100 x 24000 = 8400
+Savings = 4800 + 8400 = 13200",True
+S06,Meera Joshi,7,Final,Maths,Q10,0,6,path is a ring; outer area - inner area,[[Area of path = 22/7 x 3.5 x 3.5 = 38.5 m²]],Area of path = 22/7 x 3.5 x 3.5 = 38.5 m²,True
+S07,Arjun Reddy,7,Final,Maths,Q1,6,6,,"ii, iii, ii, ii, ii, iii","ii, iii, ii, ii, ii, iii",True
+S07,Arjun Reddy,7,Final,Maths,Q2,4,4,,"10000, 36 cm², 8x, 3","10000, 36 cm², 8x, 3",True
+S07,Arjun Reddy,7,Final,Maths,Q3,1.5,3,no working,= 6a - 3b,= 6a - 3b,True
+S07,Arjun Reddy,7,Final,Maths,Q4,2.5,3,substitution step skipped,12 + 4 + 1 = 17,12 + 4 + 1 = 17,True
+S07,Arjun Reddy,7,Final,Maths,Q5,3,3,,"3.84 x 10^7, 5.6 x 10^3","3.84 x 10^7, 5.6 x 10^3",True
+S07,Arjun Reddy,7,Final,Maths,Q6,2.5,3,Rs missing,CP = 1350 x 100/90 = 1500,CP = 1350 x 100/90 = 1500,True
+S07,Arjun Reddy,7,Final,Maths,Q7,2,3,no working,"b = 8, A = 96 cm²","b = 8, A = 96 cm²",True
+S07,Arjun Reddy,7,Final,Maths,Q8,2,3,no working,3^3 = 27,3^3 = 27,True
+S07,Arjun Reddy,7,Final,Maths,Q9,4,6,steps skipped,"spent 55%, saved 45% = ~~10,080~~ 10,800","spent 55%, saved 45% = 10,080 10,800",True
+S07,Arjun Reddy,7,Final,Maths,Q10,0,6,not attempted - ran out of time,,,False
+S08,Sneha Patil,7,Final,Maths,Q1,6,6,,"(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1","(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1",True
+S08,Sneha Patil,7,Final,Maths,Q2,4,4,,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3",True
+S08,Sneha Patil,7,Final,Maths,Q3,3,3,,"(2a + 3b) + (5a - 7b) - (a - b)
+= 2a + 3b + 5a - 7b - a + b
+= 2a + 5a - a + 3b - 7b + b
+= 6a - 3b","(2a + 3b) + (5a - 7b) - (a - b)
+= 2a + 3b + 5a - 7b - a + b
+= 2a + 5a - a + 3b - 7b + b
+= 6a - 3b",True
+S08,Sneha Patil,7,Final,Maths,Q4,3,3,,"Put x = -2
+3x² - 2x + 1
+= 3 x (-2) x (-2) - 2 x (-2) + 1
+= 12 + 4 + 1
+= 17","Put x = -2
+3x² - 2x + 1
+= 3 x (-2) x (-2) - 2 x (-2) + 1
+= 12 + 4 + 1
+= 17",True
+S08,Sneha Patil,7,Final,Maths,Q5,3,3,,"(a) 3,84,00,000 = 3.84 x 10^7
+(b) 5,600 = 5.6 x 10^3","(a) 3,84,00,000 = 3.84 x 10^7
+(b) 5,600 = 5.6 x 10^3",True
+S08,Sneha Patil,7,Final,Maths,Q6,3,3,,"Let CP = Rs 100
+Loss = 10, SP = Rs 90
+If SP is 90, CP = 100
+If SP is 1350, CP = 100/90 x 1350 = Rs 1500","Let CP = Rs 100
+Loss = 10, SP = Rs 90
+If SP is 90, CP = 100
+If SP is 1350, CP = 100/90 x 1350 = Rs 1500",True
+S08,Sneha Patil,7,Final,Maths,Q7,3,3,,"Perimeter = 2(l + b)
+40 = 2(12 + b)
+20 = 12 + b
+b = 8 cm
+Area = l x b = 12 x 8 = 96 cm²","Perimeter = 2(l + b)
+40 = 2(12 + b)
+20 = 12 + b
+b = 8 cm
+Area = l x b = 12 x 8 = 96 cm²",True
+S08,Sneha Patil,7,Final,Maths,Q8,3,3,,"3^5 x 3^2 = 3^7
+3^7 ÷ 3^4 = 3^3
+= 3 x 3 x 3 = 27","3^5 x 3^2 = 3^7
+3^7 ÷ 3^4 = 3^3
+= 3 x 3 x 3 = 27",True
+S08,Sneha Patil,7,Final,Maths,Q9,6,6,,"Monthly income = Rs 24,000
+Rent = 20/100 x 24000 = Rs 4,800
+Food = 35/100 x 24000 = Rs 8,400
+Total expenditure = 4800 + 8400 = Rs 13,200
+Savings = 24000 - 13200 = Rs 10,800
+Percentage saved = 10800/24000 x 100 = 45%","Monthly income = Rs 24,000
+Rent = 20/100 x 24000 = Rs 4,800
+Food = 35/100 x 24000 = Rs 8,400
+Total expenditure = 4800 + 8400 = Rs 13,200
+Savings = 24000 - 13200 = Rs 10,800
+Percentage saved = 10800/24000 x 100 = 45%",True
+S08,Sneha Patil,7,Final,Maths,Q10,2,6,multiplication slip; incomplete - ran out of time,"Radius of garden = 21 m
+Radius with path = 21 + 3.5 = 24.5 m
+Area of outer circle = 22/7 x 24.5 x 24.5
+= 22 x 3.5 x 24.5
+= [[1876.5]] m²","Radius of garden = 21 m
+Radius with path = 21 + 3.5 = 24.5 m
+Area of outer circle = 22/7 x 24.5 x 24.5
+= 22 x 3.5 x 24.5
+= 1876.5 m²",True
+S09,Vihaan Gupta,7,Final,Maths,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) [[i]]
+(c) ii
+(d) ii
+(e) [[iv]]
+(f) [[i]]","(a) i
+(b) i
+(c) ii
+(d) ii
+(e) iv
+(f) i",True
+S09,Vihaan Gupta,7,Final,Maths,Q2,1,4,10 x 4 instead of 10^4; blanks,"(a) [[40]]
+(b)
+(c) 8x
+(d)","(a) 40
+(b)
+(c) 8x
+(d)",True
+S09,Vihaan Gupta,7,Final,Maths,Q3,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Maths,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Maths,Q6,0,3,wrong operation,1350 - 10 = [[1340]],1350 - 10 = 1340,True
+S09,Vihaan Gupta,7,Final,Maths,Q7,0,3,wrong operation,40 + 12 = [[52]],40 + 12 = 52,True
+S09,Vihaan Gupta,7,Final,Maths,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Final,Maths,Q9,0,6,percentage not understood,24000 - 20 - 35 = [[23945]],24000 - 20 - 35 = 23945,True
+S09,Vihaan Gupta,7,Final,Maths,Q10,0,6,not attempted,,,False
+S10,Ishita Banerjee,7,Final,Maths,Q1,6,6,,"(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1","(a) (ii) 2^5
+(b) (iii) -3
+(c) (ii) 4
+(d) (ii) 50
+(e) (ii) -1/2
+(f) (iii) -1",True
+S10,Ishita Banerjee,7,Final,Maths,Q2,4,4,,"(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3","(a) 10000
+(b) 36 cm²
+(c) 8x
+(d) 3",True
+S10,Ishita Banerjee,7,Final,Maths,Q3,1.5,3,sign: -(-b) = +b,"When a minus sign is before a bracket, every sign inside changes:
+2a + 3b + 5a - 7b - a [[- b]]
+= 6a - 5b","When a minus sign is before a bracket, every sign inside changes:
+2a + 3b + 5a - 7b - a - b
+= 6a - 5b",True
+S10,Ishita Banerjee,7,Final,Maths,Q4,3,3,,"Substituting x = -2:
+3(-2)² - 2(-2) + 1 = 3(4) + 4 + 1 = 17
+Note that (-2)² is positive!","Substituting x = -2:
+3(-2)² - 2(-2) + 1 = 3(4) + 4 + 1 = 17
+Note that (-2)² is positive!",True
+S10,Ishita Banerjee,7,Final,Maths,Q5,3,3,,"(a) 3.84 x 10^7 (about the population of a large state!)
+(b) 5.6 x 10^3","(a) 3.84 x 10^7 (about the population of a large state!)
+(b) 5.6 x 10^3",True
+S10,Ishita Banerjee,7,Final,Maths,Q6,3,3,,"A 10% loss means the selling price is 90% of the cost price.
+So 90% of CP = 1350
+CP = 1350 x 100 ÷ 90 = Rs 1500","A 10% loss means the selling price is 90% of the cost price.
+So 90% of CP = 1350
+CP = 1350 x 100 ÷ 90 = Rs 1500",True
+S10,Ishita Banerjee,7,Final,Maths,Q7,3,3,,"Since perimeter = 2(l + b), we get l + b = 20, so breadth = 8 cm.
+Area = 12 x 8 = 96 cm²","Since perimeter = 2(l + b), we get l + b = 20, so breadth = 8 cm.
+Area = 12 x 8 = 96 cm²",True
+S10,Ishita Banerjee,7,Final,Maths,Q8,3,3,,Using the laws of exponents: 3^(5 + 2 - 4) = 3^3 = 27,Using the laws of exponents: 3^(5 + 2 - 4) = 3^3 = 27,True
+S10,Ishita Banerjee,7,Final,Maths,Q9,6,6,,"Mr. Verma spends 20% + 35% = 55% of his income, so he saves 45%.
+Savings = 45% of Rs 24,000 = Rs 10,800
+Check: Rent Rs 4,800 + Food Rs 8,400 + Savings Rs 10,800 = Rs 24,000
+That is a very sensible saving habit!","Mr. Verma spends 20% + 35% = 55% of his income, so he saves 45%.
+Savings = 45% of Rs 24,000 = Rs 10,800
+Check: Rent Rs 4,800 + Food Rs 8,400 + Savings Rs 10,800 = Rs 24,000
+That is a very sensible saving habit!",True
+S10,Ishita Banerjee,7,Final,Maths,Q10,6,6,,"The path forms a ring, so its area = area of outer circle - area of inner circle.
+Outer radius = 21 + 3.5 = 24.5 m
+Area = 22/7 x (24.5² - 21²)
+= 22/7 x (24.5 + 21)(24.5 - 21) (using a² - b² = (a+b)(a-b))
+= 22/7 x 45.5 x 3.5
+= 22 x 45.5 x 0.5
+= 500.5 m²","The path forms a ring, so its area = area of outer circle - area of inner circle.
+Outer radius = 21 + 3.5 = 24.5 m
+Area = 22/7 x (24.5² - 21²)
+= 22/7 x (24.5 + 21)(24.5 - 21) (using a² - b² = (a+b)(a-b))
+= 22/7 x 45.5 x 3.5
+= 22 x 45.5 x 0.5
+= 500.5 m²",True

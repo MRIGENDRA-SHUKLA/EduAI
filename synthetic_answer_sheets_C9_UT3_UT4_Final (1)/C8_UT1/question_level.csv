@@ -1,0 +1,793 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,8,UT-1,English,Q1,5,5,,"(a) They can drop to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) They trap warmth during the day and release it slowly at night.
+(d) Around fifteen degrees.
+(e) It means the school is kept warm by the heat of the sun, just as a coat keeps us warm.","(a) They can drop to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) They trap warmth during the day and release it slowly at night.
+(d) Around fifteen degrees.
+(e) It means the school is kept warm by the heat of the sun, just as a coat keeps us warm.",True
+S01,Aarav Sharma,8,UT-1,English,Q2,3,3,,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.",True
+S01,Aarav Sharma,8,UT-1,English,Q3,2,2,,"(a) had left
+(b) has been studying","(a) had left
+(b) has been studying",True
+S01,Aarav Sharma,8,UT-1,English,Q4,5,5,,"B-12, Green Park
+New Delhi
+5 July 2025
+
+Dear Kunal,
+I hope you are doing well. I want to tell you about my summer vacation. We went to Rishikesh for a week. We went river rafting on the Ganga, which was thrilling, and attended the evening aarti at the ghat. After coming back, I joined a coding workshop and made a small quiz game. I also read three Ruskin Bond books. In the last week, I helped my grandparents set up a small kitchen garden. How did you spend your holidays? Do write back soon.
+
+Yours lovingly,
+Aarav","B-12, Green Park
+New Delhi
+5 July 2025
+
+Dear Kunal,
+I hope you are doing well. I want to tell you about my summer vacation. We went to Rishikesh for a week. We went river rafting on the Ganga, which was thrilling, and attended the evening aarti at the ghat. After coming back, I joined a coding workshop and made a small quiz game. I also read three Ruskin Bond books. In the last week, I helped my grandparents set up a small kitchen garden. How did you spend your holidays? Do write back soon.
+
+Yours lovingly,
+Aarav",True
+S01,Aarav Sharma,8,UT-1,English,Q5,2,2,,Johnsy was ill with pneumonia and had lost the will to live. She believed that she would die when the last leaf of the ivy vine outside her window fell.,Johnsy was ill with pneumonia and had lost the will to live. She believed that she would die when the last leaf of the ivy vine outside her window fell.,True
+S01,Aarav Sharma,8,UT-1,English,Q6,3,3,,"The last leaf was painted by Behrman, an old painter, on the wall during a stormy night. Seeing the leaf survive, Johnsy regained her will to live and recovered. However, Behrman caught pneumonia and died. The leaf was his masterpiece.","The last leaf was painted by Behrman, an old painter, on the wall during a stormy night. Seeing the leaf survive, Johnsy regained her will to live and recovered. However, Behrman caught pneumonia and died. The leaf was his masterpiece.",True
+S02,Priya Nair,8,UT-1,English,Q1,5,5,,"(a) Minus 20°C
+(b) Too cold
+(c) Trap warmth in day, release at night
+(d) 15 degrees
+(e) Sun keeps the school warm.","(a) Minus 20°C
+(b) Too cold
+(c) Trap warmth in day, release at night
+(d) 15 degrees
+(e) Sun keeps the school warm.",True
+S02,Priya Nair,8,UT-1,English,Q2,2.5,3,time expression not changed,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come [[tomorrow]].","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come tomorrow.",True
+S02,Priya Nair,8,UT-1,English,Q3,1,2,present perfect continuous,"(a) had left
+(b) [[is studying]]","(a) had left
+(b) is studying",True
+S02,Priya Nair,8,UT-1,English,Q4,3.5,5,below word limit; little detail,"Kochi
+5 July 2025
+
+Dear Anu,
+I went to my grandmother's house in Thrissur this summer. We ate lots of mangoes and jackfruit. I also learnt swimming in the pond. I read some books and watched movies. It was fun. Write soon.
+
+Love,
+Priya","Kochi
+5 July 2025
+
+Dear Anu,
+I went to my grandmother's house in Thrissur this summer. We ate lots of mangoes and jackfruit. I also learnt swimming in the pond. I read some books and watched movies. It was fun. Write soon.
+
+Love,
+Priya",True
+S02,Priya Nair,8,UT-1,English,Q5,1.5,2,tense; missing article,She had pneumonia and thought she will die when last leaf falls.,She had pneumonia and thought she will die when last leaf falls.,True
+S02,Priya Nair,8,UT-1,English,Q6,2,3,too brief; masterpiece not mentioned,Behrman painted it. Johnsy got better but Behrman died.,Behrman painted it. Johnsy got better but Behrman died.,True
+S03,Rohan Verma,8,UT-1,English,Q1,5,5,no capital letters,"(a) minus twenty degrees
+(b) because the classrooms were too cold
+(c) they keep the heat in the day and give it at night
+(d) fifteen degrees
+(e) it means the sun keeps the school warm like a coat","(a) minus twenty degrees
+(b) because the classrooms were too cold
+(c) they keep the heat in the day and give it at night
+(d) fifteen degrees
+(e) it means the sun keeps the school warm like a coat",True
+S03,Rohan Verma,8,UT-1,English,Q2,1,3,tense not changed; time expression not changed,"(a) she said that she [[is]] tired
+(b) he told me to close the door
+(c) ravi said that he [[will]] come tomorrow","(a) she said that she is tired
+(b) he told me to close the door
+(c) ravi said that he will come tomorrow",True
+S03,Rohan Verma,8,UT-1,English,Q3,1,2,present perfect continuous,"(a) had left
+(b) [[has studied]]","(a) had left
+(b) has studied",True
+S03,Rohan Verma,8,UT-1,English,Q4,3,5,run-on sentences; no capital letters; spelling,"Lucknow
+5 july 2025
+
+dear Aman
+i am fine and i hope you are also fine. in summer vacation i went to my uncle's house in Shimla and it was very cold there and we went to the mall road and ate momos and we also went to kufri and i rode a horse. then i came back and i played cricket every evening with my friends in the park. i also learnt to cook maggi. it was the best vacation. write back soon
+
+your [[freind]]
+Rohan","Lucknow
+5 july 2025
+
+dear Aman
+i am fine and i hope you are also fine. in summer vacation i went to my uncle's house in Shimla and it was very cold there and we went to the mall road and ate momos and we also went to kufri and i rode a horse. then i came back and i played cricket every evening with my friends in the park. i also learnt to cook maggi. it was the best vacation. write back soon
+
+your freind
+Rohan",True
+S03,Rohan Verma,8,UT-1,English,Q5,2,2,no capital letters,because she had pneumonia and she thought when the last leaf falls she will die,because she had pneumonia and she thought when the last leaf falls she will die,True
+S03,Rohan Verma,8,UT-1,English,Q6,2.5,3,run-on sentence; spelling,behrman painted the last leaf on the wall in the night when it was raining and johnsy saw it and became [[allright]] but behrman died of pneumonia,behrman painted the last leaf on the wall in the night when it was raining and johnsy saw it and became allright but behrman died of pneumonia,True
+S04,Ananya Iyer,8,UT-1,English,Q1,5,5,,"(a) Down to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) They absorb warmth during the day and slowly release it at night.
+(d) Around fifteen degrees.
+(e) The sun's heat surrounds and protects the school the way a coat protects a person from the cold.","(a) Down to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) They absorb warmth during the day and slowly release it at night.
+(d) Around fifteen degrees.
+(e) The sun's heat surrounds and protects the school the way a coat protects a person from the cold.",True
+S04,Ananya Iyer,8,UT-1,English,Q2,3,3,,"(a) She said that she was tired.
+(b) He asked me to close the door.
+(c) Ravi said that he would come the next day.","(a) She said that she was tired.
+(b) He asked me to close the door.
+(c) Ravi said that he would come the next day.",True
+S04,Ananya Iyer,8,UT-1,English,Q3,2,2,,"(a) had left
+(b) has been studying","(a) had left
+(b) has been studying",True
+S04,Ananya Iyer,8,UT-1,English,Q4,5,5,,"14, Gandhi Nagar
+Adyar, Chennai
+5 July 2025
+
+Dear Meenakshi,
+It feels like ages since we last spoke! My summer vacation was a mix of adventure and quiet. In May, we drove to Munnar, where the hills were covered in tea gardens and mist. I even tried plucking tea leaves with the workers. Back home, I joined a Bharatanatyam summer camp and performed on the final day. In the evenings I finished reading 'Little Women', which I loved. I also started a journal to write one page every day. How was your holiday in Delhi? I am waiting to hear all about it.
+
+With love,
+Ananya","14, Gandhi Nagar
+Adyar, Chennai
+5 July 2025
+
+Dear Meenakshi,
+It feels like ages since we last spoke! My summer vacation was a mix of adventure and quiet. In May, we drove to Munnar, where the hills were covered in tea gardens and mist. I even tried plucking tea leaves with the workers. Back home, I joined a Bharatanatyam summer camp and performed on the final day. In the evenings I finished reading 'Little Women', which I loved. I also started a journal to write one page every day. How was your holiday in Delhi? I am waiting to hear all about it.
+
+With love,
+Ananya",True
+S04,Ananya Iyer,8,UT-1,English,Q5,2,2,,"Johnsy, weakened by pneumonia, had lost all hope. She was convinced that when the last leaf on the ivy vine fell, she too would die.","Johnsy, weakened by pneumonia, had lost all hope. She was convinced that when the last leaf on the ivy vine fell, she too would die.",True
+S04,Ananya Iyer,8,UT-1,English,Q6,3,3,,"Old Behrman, the unsuccessful painter, painted the last leaf on the brick wall on a freezing, stormy night. The leaf's survival gave Johnsy the courage to live, and she recovered. Sadly, Behrman caught pneumonia and died two days later, leaving behind his masterpiece.","Old Behrman, the unsuccessful painter, painted the last leaf on the brick wall on a freezing, stormy night. The leaf's survival gave Johnsy the courage to live, and she recovered. Sadly, Behrman caught pneumonia and died two days later, leaving behind his masterpiece.",True
+S05,Kabir Singh,8,UT-1,English,Q1,3,5,incomplete answers; blank,"(a) minus 20
+(b) cold
+(c) warm
+(d) 15
+(e)","(a) minus 20
+(b) cold
+(c) warm
+(d) 15
+(e)",True
+S05,Kabir Singh,8,UT-1,English,Q2,0.5,3,reported speech rules,"(a) She said she [[is]] tired.
+(b) He [[said me]] close the door.
+(c) Ravi said he [[will]] come tomorrow.","(a) She said she is tired.
+(b) He said me close the door.
+(c) Ravi said he will come tomorrow.",True
+S05,Kabir Singh,8,UT-1,English,Q3,0,2,verb forms,"(a) [[leaved]]
+(b) [[studying]]","(a) leaved
+(b) studying",True
+S05,Kabir Singh,8,UT-1,English,Q4,2,5,tense; address and date missing; below word limit,"Dear Raj
+In vacation I [[am going]] to my village in Punjab. I [[am playing]] with my cousins and [[doing]] masti. My dadi [[is making]] parathas. It was very nice.
+Your friend
+Kabir","Dear Raj
+In vacation I am going to my village in Punjab. I am playing with my cousins and doing masti. My dadi is making parathas. It was very nice.
+Your friend
+Kabir",True
+S05,Kabir Singh,8,UT-1,English,Q5,1,2,tense; incomplete,She [[is having]] pneumonia.,She is having pneumonia.,True
+S05,Kabir Singh,8,UT-1,English,Q6,0.5,3,incomplete,Behrman,Behrman,True
+S06,Meera Joshi,8,UT-1,English,Q1,4,5,"(e) copied, not explained","(a) Winter temperatures can drop to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) Its thick mud walls trap warmth during the day and release it slowly at night.
+(d) The classrooms stay at around fifteen degrees.
+(e) 'Our school wears a warm coat made of sunlight.'","(a) Winter temperatures can drop to minus twenty degrees Celsius.
+(b) The classrooms were too cold to sit in.
+(c) Its thick mud walls trap warmth during the day and release it slowly at night.
+(d) The classrooms stay at around fifteen degrees.
+(e) 'Our school wears a warm coat made of sunlight.'",True
+S06,Meera Joshi,8,UT-1,English,Q2,3,3,,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.",True
+S06,Meera Joshi,8,UT-1,English,Q3,2,2,,"(a) had left
+(b) has been studying","(a) had left
+(b) has been studying",True
+S06,Meera Joshi,8,UT-1,English,Q4,2.5,5,memorised template; no real description,"Examination Hall
+ABC City
+5th July, 2025
+
+Dear Friend,
+[[I received your letter. I am fine here and hope the same for you. Summer vacation is the best time of the year. It gives us rest from studies. We can do many things in the vacation.]] I went to my aunt's house. It was enjoyable.
+
+Yours lovingly,
+ABC","Examination Hall
+ABC City
+5th July, 2025
+
+Dear Friend,
+I received your letter. I am fine here and hope the same for you. Summer vacation is the best time of the year. It gives us rest from studies. We can do many things in the vacation. I went to my aunt's house. It was enjoyable.
+
+Yours lovingly,
+ABC",True
+S06,Meera Joshi,8,UT-1,English,Q5,2,2,,Johnsy was suffering from pneumonia. She believed that she would die when the last leaf fell.,Johnsy was suffering from pneumonia. She believed that she would die when the last leaf fell.,True
+S06,Meera Joshi,8,UT-1,English,Q6,0,3,"retold the beginning, did not answer",[[Sue and Johnsy were two young artists who lived in Greenwich Village. They had a studio at the top of a three-storey building.]],Sue and Johnsy were two young artists who lived in Greenwich Village. They had a studio at the top of a three-storey building.,True
+S07,Arjun Reddy,8,UT-1,English,Q1,4.5,5,not in sentences,"(a) -20°C
+(b) too cold
+(c) trap heat day, release night
+(d) ~15°
+(e) sun keeps it warm","(a) -20°C
+(b) too cold
+(c) trap heat day, release night
+(d) ~15°
+(e) sun keeps it warm",True
+S07,Arjun Reddy,8,UT-1,English,Q2,3,3,,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come ~~tomorrow~~ the next day.","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come tomorrow the next day.",True
+S07,Arjun Reddy,8,UT-1,English,Q3,2,2,,(a) had left (b) has been studying,(a) had left (b) has been studying,True
+S07,Arjun Reddy,8,UT-1,English,Q4,3,5,abbreviations; below word limit; informal fragments,"Hyd
+5/7/25
+
+Dear Sam,
+Vacation was ~~awes~~ awesome! Went to Goa with cousins, beach every day, tried ~~para~~ parasailing. Back home played FIFA and cricket. Learnt guitar basics too. Miss you, write soon.
+
+Arjun","Hyd
+5/7/25
+
+Dear Sam,
+Vacation was awes awesome! Went to Goa with cousins, beach every day, tried para parasailing. Back home played FIFA and cricket. Learnt guitar basics too. Miss you, write soon.
+
+Arjun",True
+S07,Arjun Reddy,8,UT-1,English,Q5,1.5,2,not in sentences,"pneumonia, thought she'd die when last leaf fell","pneumonia, thought she'd die when last leaf fell",True
+S07,Arjun Reddy,8,UT-1,English,Q6,1,3,incomplete - ran out of time,Behrman painted it in ~~rain~~ storm. Johnsy,Behrman painted it in rain storm. Johnsy,True
+S08,Sneha Patil,8,UT-1,English,Q1,5,5,,"(a) It can drop to minus twenty degrees Celsius.
+(b) Because classrooms were too cold to sit in.
+(c) They trap warmth in day and release it slowly at night.
+(d) Around fifteen degrees.
+(e) It means the sun keeps the school warm like a coat.","(a) It can drop to minus twenty degrees Celsius.
+(b) Because classrooms were too cold to sit in.
+(c) They trap warmth in day and release it slowly at night.
+(d) Around fifteen degrees.
+(e) It means the sun keeps the school warm like a coat.",True
+S08,Sneha Patil,8,UT-1,English,Q2,2.5,3,time expression not changed,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come [[tomorrow]].","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come tomorrow.",True
+S08,Sneha Patil,8,UT-1,English,Q3,2,2,,"(a) had left
+(b) has been studying","(a) had left
+(b) has been studying",True
+S08,Sneha Patil,8,UT-1,English,Q4,4.5,5,tense,"22, Shivaji Nagar
+Pune
+5 July 2025
+
+Dear Riya,
+I hope you are fine. This summer vacation was very special. We went to Mahabaleshwar for four days. We ate fresh strawberries and went boating in Venna Lake. After coming back, I [[join]] a drawing class and learnt to paint with watercolours. I also helped my mother in the kitchen and learnt to make puran poli. In the evenings I read Marathi storybooks with my grandmother. I missed you a lot. Tell me about your holidays.
+
+Yours lovingly,
+Sneha","22, Shivaji Nagar
+Pune
+5 July 2025
+
+Dear Riya,
+I hope you are fine. This summer vacation was very special. We went to Mahabaleshwar for four days. We ate fresh strawberries and went boating in Venna Lake. After coming back, I join a drawing class and learnt to paint with watercolours. I also helped my mother in the kitchen and learnt to make puran poli. In the evenings I read Marathi storybooks with my grandmother. I missed you a lot. Tell me about your holidays.
+
+Yours lovingly,
+Sneha",True
+S08,Sneha Patil,8,UT-1,English,Q5,2,2,,Johnsy had pneumonia. She believed that she would die when the last leaf of ivy vine falls.,Johnsy had pneumonia. She believed that she would die when the last leaf of ivy vine falls.,True
+S08,Sneha Patil,8,UT-1,English,Q6,3,3,,"Behrman painted the last leaf on the wall in a stormy night. Johnsy saw it and got hope, so she recovered. But Behrman got pneumonia and died. The leaf was his masterpiece.","Behrman painted the last leaf on the wall in a stormy night. Johnsy saw it and got hope, so she recovered. But Behrman got pneumonia and died. The leaf was his masterpiece.",True
+S09,Vihaan Gupta,8,UT-1,English,Q1,2,5,b/d reversal; blanks,"(a) minus 20
+(b) [[colb]]
+(c)
+(d) 15
+(e)","(a) minus 20
+(b) colb
+(c)
+(d) 15
+(e)",True
+S09,Vihaan Gupta,8,UT-1,English,Q2,0,3,tense; blanks,"(a) she said she [[is]] tired
+(b)
+(c)","(a) she said she is tired
+(b)
+(c)",True
+S09,Vihaan Gupta,8,UT-1,English,Q3,0,2,b/d reversal; blank,"(a) [[leaveb]]
+(b)","(a) leaveb
+(b)",True
+S09,Vihaan Gupta,8,UT-1,English,Q4,1.5,5,no punctuation; format incomplete; below word limit,"dear ravi
+i went to my nani house in vacation i play with my cousin we eat mango it was fun
+vihaan","dear ravi
+i went to my nani house in vacation i play with my cousin we eat mango it was fun
+vihaan",True
+S09,Vihaan Gupta,8,UT-1,English,Q5,0.5,2,incomplete,she is sick,she is sick,True
+S09,Vihaan Gupta,8,UT-1,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,8,UT-1,English,Q1,5,5,,"(a) The mercury can plunge to a bone-chilling minus twenty degrees Celsius.
+(b) The classrooms were simply too cold to sit in.
+(c) They soak up the sun's warmth by day and release it gently at night.
+(d) Around fifteen degrees.
+(e) It is a lovely metaphor: the sun's energy wraps the school in warmth, just like a coat.","(a) The mercury can plunge to a bone-chilling minus twenty degrees Celsius.
+(b) The classrooms were simply too cold to sit in.
+(c) They soak up the sun's warmth by day and release it gently at night.
+(d) Around fifteen degrees.
+(e) It is a lovely metaphor: the sun's energy wraps the school in warmth, just like a coat.",True
+S10,Ishita Banerjee,8,UT-1,English,Q2,3,3,,"(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.","(a) She said that she was tired.
+(b) He told me to close the door.
+(c) Ravi said that he would come the next day.",True
+S10,Ishita Banerjee,8,UT-1,English,Q3,2,2,,"(a) had left
+(b) has been studying","(a) had left
+(b) has been studying",True
+S10,Ishita Banerjee,8,UT-1,English,Q4,4,5,over word limit; unnecessary facts,"7B, Lake Gardens
+Kolkata
+5 July 2025
+
+Dearest Tanvi,
+I hope this letter finds you in the pink of health! My summer vacation was nothing short of magical. We went to Darjeeling, where I woke up at 4 a.m. to watch the sunrise over Kanchenjunga from Tiger Hill. The peaks turned pink, then gold! We rode the toy train, which chugs so slowly that people hop off and on. [[Did you know that the Darjeeling Himalayan Railway is a UNESCO World Heritage Site and was built between 1879 and 1881? The engineers had to design loops and zigzags because the slopes are so steep.]] Back home, I joined a pottery class and made a slightly lopsided vase for Ma. Do write and tell me about your adventures!
+
+Yours affectionately,
+Ishita","7B, Lake Gardens
+Kolkata
+5 July 2025
+
+Dearest Tanvi,
+I hope this letter finds you in the pink of health! My summer vacation was nothing short of magical. We went to Darjeeling, where I woke up at 4 a.m. to watch the sunrise over Kanchenjunga from Tiger Hill. The peaks turned pink, then gold! We rode the toy train, which chugs so slowly that people hop off and on. Did you know that the Darjeeling Himalayan Railway is a UNESCO World Heritage Site and was built between 1879 and 1881? The engineers had to design loops and zigzags because the slopes are so steep. Back home, I joined a pottery class and made a slightly lopsided vase for Ma. Do write and tell me about your adventures!
+
+Yours affectionately,
+Ishita",True
+S10,Ishita Banerjee,8,UT-1,English,Q5,2,2,,"Johnsy, ravaged by pneumonia, was utterly hopeless. She was convinced that when the last ivy leaf fluttered to the ground, she too would depart this world.","Johnsy, ravaged by pneumonia, was utterly hopeless. She was convinced that when the last ivy leaf fluttered to the ground, she too would depart this world.",True
+S10,Ishita Banerjee,8,UT-1,English,Q6,2.5,3,word misuse; over word limit,"Old Behrman, a failed artist who always spoke of painting a masterpiece, secretly painted the last leaf on the wall during a howling storm. The sight of it gave Johnsy the will to live, and she recovered. Tragically, Behrman caught pneumonia and died. That leaf was indeed his masterpiece, a [[magnanimous]] sacrifice.","Old Behrman, a failed artist who always spoke of painting a masterpiece, secretly painted the last leaf on the wall during a howling storm. The sight of it gave Johnsy the will to live, and she recovered. Tragically, Behrman caught pneumonia and died. That leaf was indeed his masterpiece, a magnanimous sacrifice.",True
+S01,Aarav Sharma,8,UT-1,Science,Q1,4,4,,"(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill","(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill",True
+S01,Aarav Sharma,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S01,Aarav Sharma,8,UT-1,Science,Q3,2,2,,Antibiotics are medicines made from microorganisms that kill or stop the growth of disease-causing microorganisms. Example: penicillin.,Antibiotics are medicines made from microorganisms that kill or stop the growth of disease-causing microorganisms. Example: penicillin.,True
+S01,Aarav Sharma,8,UT-1,Science,Q4,3,3,,"1. Manure is natural, made from animal dung and plant waste; fertilisers are man-made chemicals.
+2. Manure provides humus; fertilisers do not.
+3. Manure is less rich in nutrients; fertilisers are rich in specific nutrients like N, P, K.","1. Manure is natural, made from animal dung and plant waste; fertilisers are man-made chemicals.
+2. Manure provides humus; fertilisers do not.
+3. Manure is less rich in nutrients; fertilisers are rich in specific nutrients like N, P, K.",True
+S01,Aarav Sharma,8,UT-1,Science,Q5,3,3,,Nitrogen fixation is the conversion of atmospheric nitrogen into nitrogen compounds that plants can use. Rhizobium bacteria live in the root nodules of leguminous plants like peas and fix nitrogen for them.,Nitrogen fixation is the conversion of atmospheric nitrogen into nitrogen compounds that plants can use. Rhizobium bacteria live in the root nodules of leguminous plants like peas and fix nitrogen for them.,True
+S01,Aarav Sharma,8,UT-1,Science,Q6,3,3,,"1. Salting - fish, raw mango
+2. Using sugar - jams and squashes
+3. Pasteurisation - milk","1. Salting - fish, raw mango
+2. Using sugar - jams and squashes
+3. Pasteurisation - milk",True
+S01,Aarav Sharma,8,UT-1,Science,Q7,3,3,,"1. Preparation of soil
+2. Sowing
+3. Adding manure and fertilisers
+4. Irrigation
+5. Protection from weeds
+6. Harvesting
+7. Storage","1. Preparation of soil
+2. Sowing
+3. Adding manure and fertilisers
+4. Irrigation
+5. Protection from weeds
+6. Harvesting
+7. Storage",True
+S02,Priya Nair,8,UT-1,Science,Q1,4,4,,"(a) iii
+(b) ii
+(c) iii
+(d) ii","(a) iii
+(b) ii
+(c) iii
+(d) ii",True
+S02,Priya Nair,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S02,Priya Nair,8,UT-1,Science,Q3,2,2,,Medicines that kill bacteria. Penicillin.,Medicines that kill bacteria. Penicillin.,True
+S02,Priya Nair,8,UT-1,Science,Q4,2,3,only two differences,"Manure is natural, fertiliser is chemical. Manure gives humus.","Manure is natural, fertiliser is chemical. Manure gives humus.",True
+S02,Priya Nair,8,UT-1,Science,Q5,2,3,how Rhizobium helps not explained,Changing nitrogen into compounds. Rhizobium is in roots of pulses.,Changing nitrogen into compounds. Rhizobium is in roots of pulses.,True
+S02,Priya Nair,8,UT-1,Science,Q6,1.5,3,examples missing,"Salt, sugar, refrigeration","Salt, sugar, refrigeration",True
+S02,Priya Nair,8,UT-1,Science,Q7,3,3,,"Soil preparation, sowing, manure, irrigation, weeding, harvesting, storage","Soil preparation, sowing, manure, irrigation, weeding, harvesting, storage",True
+S03,Rohan Verma,8,UT-1,Science,Q1,3,4,cholera is bacterial,"(a) iii
+(b) ii
+(c) [[ii]]
+(d) ii","(a) iii
+(b) ii
+(c) ii
+(d) ii",True
+S03,Rohan Verma,8,UT-1,Science,Q2,1.5,2,spelling,"(a) [[lactobacilus]]
+(b) harvesting","(a) lactobacilus
+(b) harvesting",True
+S03,Rohan Verma,8,UT-1,Science,Q3,2,2,,antibiotics are medicines which kill germs like penicillin,antibiotics are medicines which kill germs like penicillin,True
+S03,Rohan Verma,8,UT-1,Science,Q4,2,3,run-on sentence; third point weak,manure is made from cow dung and fertiliser is made in factory and manure is cheap,manure is made from cow dung and fertiliser is made in factory and manure is cheap,True
+S03,Rohan Verma,8,UT-1,Science,Q5,2,3,definition imprecise,it is when nitrogen from air goes into soil. rhizobium is in the roots of [[peas]] and gives nitrogen,it is when nitrogen from air goes into soil. rhizobium is in the roots of peas and gives nitrogen,True
+S03,Rohan Verma,8,UT-1,Science,Q6,2.5,3,example for refrigeration missing,"salt for pickle, sugar for jam, and fridge","salt for pickle, sugar for jam, and fridge",True
+S03,Rohan Verma,8,UT-1,Science,Q7,2,3,weeding and storage missing,"ploughing, sowing, manure, watering, harvesting","ploughing, sowing, manure, watering, harvesting",True
+S04,Ananya Iyer,8,UT-1,Science,Q1,4,4,,"(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill","(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill",True
+S04,Ananya Iyer,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S04,Ananya Iyer,8,UT-1,Science,Q3,2,2,,Antibiotics are medicines obtained from microorganisms that kill or check the growth of disease-causing microbes. Example: streptomycin.,Antibiotics are medicines obtained from microorganisms that kill or check the growth of disease-causing microbes. Example: streptomycin.,True
+S04,Ananya Iyer,8,UT-1,Science,Q4,3,3,,"Manure is a natural substance from decomposed plant and animal waste, while fertilisers are inorganic salts made in factories. Manure adds humus and improves soil texture; fertilisers do not. Fertilisers are rich in particular nutrients, but manure is relatively poorer in them.","Manure is a natural substance from decomposed plant and animal waste, while fertilisers are inorganic salts made in factories. Manure adds humus and improves soil texture; fertilisers do not. Fertilisers are rich in particular nutrients, but manure is relatively poorer in them.",True
+S04,Ananya Iyer,8,UT-1,Science,Q5,3,3,,"Nitrogen fixation is the process of converting atmospheric nitrogen into compounds plants can absorb. Rhizobium lives in the root nodules of legumes such as beans and fixes nitrogen, enriching both the plant and the soil.","Nitrogen fixation is the process of converting atmospheric nitrogen into compounds plants can absorb. Rhizobium lives in the root nodules of legumes such as beans and fixes nitrogen, enriching both the plant and the soil.",True
+S04,Ananya Iyer,8,UT-1,Science,Q6,3,3,,Salt is used to preserve fish; sugar is used to preserve jams; pasteurisation preserves milk.,Salt is used to preserve fish; sugar is used to preserve jams; pasteurisation preserves milk.,True
+S04,Ananya Iyer,8,UT-1,Science,Q7,2,3,order incorrect,"Preparation of soil, sowing, [[harvesting]], adding manure, irrigation, weeding, storage.","Preparation of soil, sowing, harvesting, adding manure, irrigation, weeding, storage.",True
+S05,Kabir Singh,8,UT-1,Science,Q1,2,4,MCQ errors,"(a) [[i]]
+(b) ii
+(c) iii
+(d) [[i]]","(a) i
+(b) ii
+(c) iii
+(d) i",True
+S05,Kabir Singh,8,UT-1,Science,Q2,1,2,blank,"(a)
+(b) harvesting","(a)
+(b) harvesting",True
+S05,Kabir Singh,8,UT-1,Science,Q3,0.5,2,incomplete; grammar,Antibiotics [[is]] medicine.,Antibiotics is medicine.,True
+S05,Kabir Singh,8,UT-1,Science,Q4,1,3,only one difference,Manure [[is natural]]. Fertiliser [[is chemical]].,Manure is natural. Fertiliser is chemical.,True
+S05,Kabir Singh,8,UT-1,Science,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-1,Science,Q6,1,3,examples missing; only two methods,"Salt, sugar.","Salt, sugar.",True
+S05,Kabir Singh,8,UT-1,Science,Q7,1,3,incomplete,"Sowing, harvesting.","Sowing, harvesting.",True
+S06,Meera Joshi,8,UT-1,Science,Q1,4,4,,"(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill","(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill",True
+S06,Meera Joshi,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S06,Meera Joshi,8,UT-1,Science,Q3,2,2,,The medicines that kill or stop the growth of disease-causing microorganisms are called antibiotics. Example: penicillin.,The medicines that kill or stop the growth of disease-causing microorganisms are called antibiotics. Example: penicillin.,True
+S06,Meera Joshi,8,UT-1,Science,Q4,2,3,third difference missing,"Manure: It is a natural substance obtained by the decomposition of cattle dung, human waste and plant residues. It provides a lot of humus.
+Fertiliser: It is an inorganic salt. It does not provide humus.","Manure: It is a natural substance obtained by the decomposition of cattle dung, human waste and plant residues. It provides a lot of humus.
+Fertiliser: It is an inorganic salt. It does not provide humus.",True
+S06,Meera Joshi,8,UT-1,Science,Q5,2.5,3,where Rhizobium lives not stated,The process of conversion of nitrogen into compounds of nitrogen is called nitrogen fixation. The bacterium Rhizobium is involved in the fixation of nitrogen in leguminous plants.,The process of conversion of nitrogen into compounds of nitrogen is called nitrogen fixation. The bacterium Rhizobium is involved in the fixation of nitrogen in leguminous plants.,True
+S06,Meera Joshi,8,UT-1,Science,Q6,1.5,3,examples of food missing,"Common salt, sugar, oil and vinegar are used as preservatives.","Common salt, sugar, oil and vinegar are used as preservatives.",True
+S06,Meera Joshi,8,UT-1,Science,Q7,3,3,,"Preparation of soil, sowing, adding manure and fertilisers, irrigation, protection from weeds, harvesting, storage.","Preparation of soil, sowing, adding manure and fertilisers, irrigation, protection from weeds, harvesting, storage.",True
+S07,Arjun Reddy,8,UT-1,Science,Q1,4,4,,(a) iii (b) ii (c) iii (d) ~~iii~~ ii,(a) iii (b) ii (c) iii (d) iii ii,True
+S07,Arjun Reddy,8,UT-1,Science,Q2,2,2,,(a) Lactobacillus (b) harvesting,(a) Lactobacillus (b) harvesting,True
+S07,Arjun Reddy,8,UT-1,Science,Q3,2,2,,"medicines from microbes, kill germs. penicillin","medicines from microbes, kill germs. penicillin",True
+S07,Arjun Reddy,8,UT-1,Science,Q4,2.5,3,short forms,"manure - natural, humus
+fert - chemical, no humus, rich NPK","manure - natural, humus
+fert - chemical, no humus, rich NPK",True
+S07,Arjun Reddy,8,UT-1,Science,Q5,2.5,3,not in sentences,N2 from air -> compounds. Rhizobium in root ~~nod~~ nodules of legumes,N2 from air -> compounds. Rhizobium in root nod nodules of legumes,True
+S07,Arjun Reddy,8,UT-1,Science,Q6,1,3,incomplete,"salt - fish, sugar -","salt - fish, sugar -",True
+S07,Arjun Reddy,8,UT-1,Science,Q7,0,3,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,UT-1,Science,Q1,4,4,,"(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill","(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill",True
+S08,Sneha Patil,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S08,Sneha Patil,8,UT-1,Science,Q3,2,2,,Antibiotics are medicines made from microorganisms which kill disease-causing bacteria. Example: penicillin.,Antibiotics are medicines made from microorganisms which kill disease-causing bacteria. Example: penicillin.,True
+S08,Sneha Patil,8,UT-1,Science,Q4,3,3,,"1. Manure is natural, fertiliser is man-made.
+2. Manure gives humus, fertiliser does not.
+3. Manure has less nutrients, fertiliser is rich in nutrients.","1. Manure is natural, fertiliser is man-made.
+2. Manure gives humus, fertiliser does not.
+3. Manure has less nutrients, fertiliser is rich in nutrients.",True
+S08,Sneha Patil,8,UT-1,Science,Q5,3,3,subject-verb agreement,Changing of atmospheric nitrogen into usable compounds is nitrogen fixation. Rhizobium [[live]] in root nodules of leguminous plants and [[fix]] nitrogen for them.,Changing of atmospheric nitrogen into usable compounds is nitrogen fixation. Rhizobium live in root nodules of leguminous plants and fix nitrogen for them.,True
+S08,Sneha Patil,8,UT-1,Science,Q6,3,3,,"1. Salting - fish and meat
+2. Sugar - jam
+3. Oil and vinegar - pickles","1. Salting - fish and meat
+2. Sugar - jam
+3. Oil and vinegar - pickles",True
+S08,Sneha Patil,8,UT-1,Science,Q7,2.5,3,storage missing,1. Preparation of soil 2. Sowing 3. Adding manure 4. Irrigation 5. Weeding 6. Harvesting,1. Preparation of soil 2. Sowing 3. Adding manure 4. Irrigation 5. Weeding 6. Harvesting,True
+S09,Vihaan Gupta,8,UT-1,Science,Q1,2,4,MCQ errors,"(a) [[i]]
+(b) ii
+(c) [[i]]
+(d) ii","(a) i
+(b) ii
+(c) i
+(d) ii",True
+S09,Vihaan Gupta,8,UT-1,Science,Q2,0.5,2,spelling; blank,"(a)
+(b) [[harvestin]]","(a)
+(b) harvestin",True
+S09,Vihaan Gupta,8,UT-1,Science,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-1,Science,Q4,0.5,3,b/d reversal; incomplete,manure is cow [[bung]],manure is cow bung,True
+S09,Vihaan Gupta,8,UT-1,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-1,Science,Q6,0.5,3,incomplete,salt,salt,True
+S09,Vihaan Gupta,8,UT-1,Science,Q7,0.5,3,incomplete,sowing,sowing,True
+S10,Ishita Banerjee,8,UT-1,Science,Q1,4,4,,"(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill","(a) (iii) paddy
+(b) (ii) bread
+(c) (iii) polio
+(d) (ii) seed drill",True
+S10,Ishita Banerjee,8,UT-1,Science,Q2,2,2,,"(a) Lactobacillus
+(b) harvesting","(a) Lactobacillus
+(b) harvesting",True
+S10,Ishita Banerjee,8,UT-1,Science,Q3,2,2,,"Antibiotics are medicines produced from microorganisms that kill or inhibit harmful microbes. Example: penicillin, accidentally discovered by Alexander Fleming in 1928 when mould grew on his bacteria plate!","Antibiotics are medicines produced from microorganisms that kill or inhibit harmful microbes. Example: penicillin, accidentally discovered by Alexander Fleming in 1928 when mould grew on his bacteria plate!",True
+S10,Ishita Banerjee,8,UT-1,Science,Q4,3,3,,"Manure is nature's gift, made from decomposed plant and animal waste, while fertilisers are factory-made chemicals. Manure enriches soil with humus; fertilisers don't. Fertilisers supply specific nutrients like NPK, while manure is less concentrated.","Manure is nature's gift, made from decomposed plant and animal waste, while fertilisers are factory-made chemicals. Manure enriches soil with humus; fertilisers don't. Fertilisers supply specific nutrients like NPK, while manure is less concentrated.",True
+S10,Ishita Banerjee,8,UT-1,Science,Q5,3,3,,"Nitrogen fixation is converting atmospheric nitrogen into compounds usable by plants. Rhizobium bacteria live in the root nodules of legumes, fixing nitrogen in exchange for food: a perfect symbiotic friendship! [[That is why farmers grow pulses between cereal crops, which is called crop rotation.]]","Nitrogen fixation is converting atmospheric nitrogen into compounds usable by plants. Rhizobium bacteria live in the root nodules of legumes, fixing nitrogen in exchange for food: a perfect symbiotic friendship! That is why farmers grow pulses between cereal crops, which is called crop rotation.",True
+S10,Ishita Banerjee,8,UT-1,Science,Q6,3,3,,"Salting preserves fish; sugar preserves jams and murabbas; pasteurisation, named after Louis Pasteur, preserves milk.","Salting preserves fish; sugar preserves jams and murabbas; pasteurisation, named after Louis Pasteur, preserves milk.",True
+S10,Ishita Banerjee,8,UT-1,Science,Q7,2,3,incomplete,"Preparation of soil, sowing, adding manure and fertilisers, irrigation, protection from weeds,","Preparation of soil, sowing, adding manure and fertilisers, irrigation, protection from weeds,",True
+S01,Aarav Sharma,8,UT-1,Maths,Q1,4,4,,"(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8","(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8",True
+S01,Aarav Sharma,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined","(a) additive
+(b) not defined",True
+S01,Aarav Sharma,8,UT-1,Maths,Q3,2,2,,"(-4/5) x (3/7) x (15/16) x (-14/9)
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9)
+= 1/2","(-4/5) x (3/7) x (15/16) x (-14/9)
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9)
+= 1/2",True
+S01,Aarav Sharma,8,UT-1,Maths,Q4,2,2,,"3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12","3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12",True
+S01,Aarav Sharma,8,UT-1,Maths,Q5,3,3,,"(x - 5)/3 = (x - 3)/5
+5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+2x = 16
+x = 8","(x - 5)/3 = (x - 3)/5
+5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+2x = 16
+x = 8",True
+S01,Aarav Sharma,8,UT-1,Maths,Q6,3,3,,"-1 = -4/4 and 0 = 0/4
+Three rational numbers: -3/4, -2/4, -1/4","-1 = -4/4 and 0 = 0/4
+Three rational numbers: -3/4, -2/4, -1/4",True
+S01,Aarav Sharma,8,UT-1,Maths,Q7,4,4,,"Let present ages be 5x and 7x years.
+(5x + 4)/(7x + 4) = 3/4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12
+x = 4
+Hari = 20 years, Harry = 28 years","Let present ages be 5x and 7x years.
+(5x + 4)/(7x + 4) = 3/4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12
+x = 4
+Hari = 20 years, Harry = 28 years",True
+S02,Priya Nair,8,UT-1,Maths,Q1,4,4,,"(a) i
+(b) ii
+(c) ii
+(d) i","(a) i
+(b) ii
+(c) ii
+(d) i",True
+S02,Priya Nair,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined","(a) additive
+(b) not defined",True
+S02,Priya Nair,8,UT-1,Maths,Q3,1,2,working not shown,= 1/2,= 1/2,True
+S02,Priya Nair,8,UT-1,Maths,Q4,1.5,2,working not shown,x = 12,x = 12,True
+S02,Priya Nair,8,UT-1,Maths,Q5,3,3,,"5x - 25 = 3x - 9
+2x = 16
+x = 8","5x - 25 = 3x - 9
+2x = 16
+x = 8",True
+S02,Priya Nair,8,UT-1,Maths,Q6,3,3,,"-1/4, -1/2, -3/4","-1/4, -1/2, -3/4",True
+S02,Priya Nair,8,UT-1,Maths,Q7,3.5,4,'let' and units missing,"(5x + 4)/(7x + 4) = 3/4
+20x + 16 = 21x + 12
+x = 4
+Ages 20, 28","(5x + 4)/(7x + 4) = 3/4
+20x + 16 = 21x + 12
+x = 4
+Ages 20, 28",True
+S03,Rohan Verma,8,UT-1,Maths,Q1,3,4,multiplicative inverse,"(a) i
+(b) [[i]]
+(c) ii
+(d) i","(a) i
+(b) i
+(c) ii
+(d) i",True
+S03,Rohan Verma,8,UT-1,Maths,Q2,1,2,reciprocal of 0 is not defined,"(a) additive
+(b) [[0]]","(a) additive
+(b) 0",True
+S03,Rohan Verma,8,UT-1,Maths,Q3,2,2,,= 2520/5040 = 1/2,= 2520/5040 = 1/2,True
+S03,Rohan Verma,8,UT-1,Maths,Q4,2,2,,"3x - 2x = 5 + 7
+x = 12","3x - 2x = 5 + 7
+x = 12",True
+S03,Rohan Verma,8,UT-1,Maths,Q5,1,3,bracket expansion,"5(x - 5) = 3(x - 3)
+5x - 25 = 3x [[- 3]]
+2x = 22
+x = 11","5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 3
+2x = 22
+x = 11",True
+S03,Rohan Verma,8,UT-1,Maths,Q6,3,3,,"-1/2, -1/3, -1/4","-1/2, -1/3, -1/4",True
+S03,Rohan Verma,8,UT-1,Maths,Q7,3.5,4,brackets missing in fraction,"5x + 4 / 7x + 4 = 3/4
+20x + 16 = 21x + 12
+x = 4
+hari = 20, harry = 28","5x + 4 / 7x + 4 = 3/4
+20x + 16 = 21x + 12
+x = 4
+hari = 20, harry = 28",True
+S04,Ananya Iyer,8,UT-1,Maths,Q1,4,4,,"(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8","(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8",True
+S04,Ananya Iyer,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined","(a) additive
+(b) not defined",True
+S04,Ananya Iyer,8,UT-1,Maths,Q3,2,2,,"(-4/5) x (3/7) x (15/16) x (-14/9)
+Two negatives make a positive.
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9) = 1/2","(-4/5) x (3/7) x (15/16) x (-14/9)
+Two negatives make a positive.
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9) = 1/2",True
+S04,Ananya Iyer,8,UT-1,Maths,Q4,2,2,,"3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12","3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12",True
+S04,Ananya Iyer,8,UT-1,Maths,Q5,1,3,cross-multiplication done wrongly,"(x - 5)/3 = (x - 3)/5
+[[3(x - 5) = 5(x - 3)]]
+3x - 15 = 5x - 15
+-2x = 0
+x = 0","(x - 5)/3 = (x - 3)/5
+3(x - 5) = 5(x - 3)
+3x - 15 = 5x - 15
+-2x = 0
+x = 0",True
+S04,Ananya Iyer,8,UT-1,Maths,Q6,3,3,,"-1/4, -2/4, -3/4","-1/4, -2/4, -3/4",True
+S04,Ananya Iyer,8,UT-1,Maths,Q7,1,4,cross-multiplication done wrongly; negative age not checked,"Let the ages be 5x and 7x.
+(5x + 4)/(7x + 4) = 3/4
+[[3(5x + 4) = 4(7x + 4)]]
+15x + 12 = 28x + 16
+-13x = 4
+x = -4/13","Let the ages be 5x and 7x.
+(5x + 4)/(7x + 4) = 3/4
+3(5x + 4) = 4(7x + 4)
+15x + 12 = 28x + 16
+-13x = 4
+x = -4/13",True
+S05,Kabir Singh,8,UT-1,Maths,Q1,2,4,inverses,"(a) [[iv]]
+(b) [[i]]
+(c) ii
+(d) i","(a) iv
+(b) i
+(c) ii
+(d) i",True
+S05,Kabir Singh,8,UT-1,Maths,Q2,0,2,blank; reciprocal of 0,"(a)
+(b) [[0]]","(a)
+(b) 0",True
+S05,Kabir Singh,8,UT-1,Maths,Q3,0,2,not attempted,,,False
+S05,Kabir Singh,8,UT-1,Maths,Q4,0.5,2,transposition sign,"3x - 2x = 5 [[- 7]]
+x = -2","3x - 2x = 5 - 7
+x = -2",True
+S05,Kabir Singh,8,UT-1,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-1,Maths,Q6,1,3,only one number,-1/2,-1/2,True
+S05,Kabir Singh,8,UT-1,Maths,Q7,0,4,not attempted,,,False
+S06,Meera Joshi,8,UT-1,Maths,Q1,4,4,,"(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8","(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8",True
+S06,Meera Joshi,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined","(a) additive
+(b) not defined",True
+S06,Meera Joshi,8,UT-1,Maths,Q3,2,2,,"= (-4 x 3 x 15 x -14)/(5 x 7 x 16 x 9)
+= 2520/5040
+= 1/2","= (-4 x 3 x 15 x -14)/(5 x 7 x 16 x 9)
+= 2520/5040
+= 1/2",True
+S06,Meera Joshi,8,UT-1,Maths,Q4,2,2,,"3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12","3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12",True
+S06,Meera Joshi,8,UT-1,Maths,Q5,3,3,,"5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+5x - 3x = -9 + 25
+2x = 16
+x = 8","5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+5x - 3x = -9 + 25
+2x = 16
+x = 8",True
+S06,Meera Joshi,8,UT-1,Maths,Q6,3,3,,"-1/4, -1/2, -3/4","-1/4, -1/2, -3/4",True
+S06,Meera Joshi,8,UT-1,Maths,Q7,0.5,4,ratio taken as actual ages,"Hari = 5, Harry = 7
+After 4 years: [[9 and 11]]","Hari = 5, Harry = 7
+After 4 years: 9 and 11",True
+S07,Arjun Reddy,8,UT-1,Maths,Q1,4,4,,"i, ii, ii, i","i, ii, ii, i",True
+S07,Arjun Reddy,8,UT-1,Maths,Q2,2,2,,"additive, not defined","additive, not defined",True
+S07,Arjun Reddy,8,UT-1,Maths,Q3,1,2,no working,1/2,1/2,True
+S07,Arjun Reddy,8,UT-1,Maths,Q4,1.5,2,no working,x = 12,x = 12,True
+S07,Arjun Reddy,8,UT-1,Maths,Q5,2.5,3,steps skipped,"5x - 25 = 3x - 9, x = 8","5x - 25 = 3x - 9, x = 8",True
+S07,Arjun Reddy,8,UT-1,Maths,Q6,3,3,,"-1/4, -1/2, -3/4","-1/4, -1/2, -3/4",True
+S07,Arjun Reddy,8,UT-1,Maths,Q7,1.5,4,incomplete - ran out of time,(5x+4)/(7x+4) = 3/4,(5x+4)/(7x+4) = 3/4,True
+S08,Sneha Patil,8,UT-1,Maths,Q1,4,4,,"(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8","(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8",True
+S08,Sneha Patil,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined","(a) additive
+(b) not defined",True
+S08,Sneha Patil,8,UT-1,Maths,Q3,2,2,,"Negative x negative = positive
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9)
+Cancelling:
+= 1/2","Negative x negative = positive
+= (4 x 3 x 15 x 14)/(5 x 7 x 16 x 9)
+Cancelling:
+= 1/2",True
+S08,Sneha Patil,8,UT-1,Maths,Q4,2,2,,"3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12","3x - 7 = 2x + 5
+3x - 2x = 5 + 7
+x = 12",True
+S08,Sneha Patil,8,UT-1,Maths,Q5,3,3,,"(x - 5)/3 = (x - 3)/5
+5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+5x - 3x = 25 - 9
+2x = 16
+x = 8","(x - 5)/3 = (x - 3)/5
+5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+5x - 3x = 25 - 9
+2x = 16
+x = 8",True
+S08,Sneha Patil,8,UT-1,Maths,Q6,3,3,,"-1 = -8/8 and 0 = 0/8
+Rational numbers: -1/8, -2/8, -3/8","-1 = -8/8 and 0 = 0/8
+Rational numbers: -1/8, -2/8, -3/8",True
+S08,Sneha Patil,8,UT-1,Maths,Q7,3,4,final ages not written,"Let Hari's age = 5x, Harry's age = 7x
+After 4 years: 5x + 4 and 7x + 4
+(5x + 4)/(7x + 4) = 3/4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12
+16 - 12 = 21x - 20x
+x = 4","Let Hari's age = 5x, Harry's age = 7x
+After 4 years: 5x + 4 and 7x + 4
+(5x + 4)/(7x + 4) = 3/4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12
+16 - 12 = 21x - 20x
+x = 4",True
+S09,Vihaan Gupta,8,UT-1,Maths,Q1,1,4,MCQ errors,"(a) [[iv]]
+(b) [[i]]
+(c) [[iv]]
+(d) i","(a) iv
+(b) i
+(c) iv
+(d) i",True
+S09,Vihaan Gupta,8,UT-1,Maths,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,8,UT-1,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-1,Maths,Q4,0,2,equation not understood,3x + 2x = [[5x]],3x + 2x = 5x,True
+S09,Vihaan Gupta,8,UT-1,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-1,Maths,Q6,1,3,only one number,-1/2,-1/2,True
+S09,Vihaan Gupta,8,UT-1,Maths,Q7,0,4,not attempted,,,False
+S10,Ishita Banerjee,8,UT-1,Maths,Q1,4,4,,"(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8","(a) (i) 3/5
+(b) (ii) -1/7
+(c) (ii) 9
+(d) (i) 3/8",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q2,2,2,,"(a) additive
+(b) not defined, since nothing multiplied by 0 gives 1","(a) additive
+(b) not defined, since nothing multiplied by 0 gives 1",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q3,2,2,,"The two negative signs cancel each other, so the answer is positive.
+After cancelling common factors: 1/2","The two negative signs cancel each other, so the answer is positive.
+After cancelling common factors: 1/2",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q4,2,2,,"Bring the x terms together: 3x - 2x = 5 + 7, so x = 12.","Bring the x terms together: 3x - 2x = 5 + 7, so x = 12.",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q5,3,3,,"Cross-multiplying: 5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+2x = 16, so x = 8","Cross-multiplying: 5(x - 5) = 3(x - 3)
+5x - 25 = 3x - 9
+2x = 16, so x = 8",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q6,2,3,-3/2 is less than -1,"-1/2, -1/3 and [[-3/2]]","-1/2, -1/3 and -3/2",True
+S10,Ishita Banerjee,8,UT-1,Maths,Q7,4,4,,"Let the present ages be 5x and 7x years.
+After four years, (5x + 4) : (7x + 4) = 3 : 4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12, so x = 4
+Hari is 20 years old and Harry is 28 years old.
+Check: after 4 years, 24 : 32 = 3 : 4","Let the present ages be 5x and 7x years.
+After four years, (5x + 4) : (7x + 4) = 3 : 4
+4(5x + 4) = 3(7x + 4)
+20x + 16 = 21x + 12, so x = 4
+Hari is 20 years old and Harry is 28 years old.
+Check: after 4 years, 24 : 32 = 3 : 4",True

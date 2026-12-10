@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,UT-2,English,19.5,20,2,Excellent. In exams write 'ABC' instead of your own name in letters.
+S02,Priya Nair,7,UT-2,English,15.5,20,2,Letter needs a subject line. Check 'its' and 'it's'.
+S03,Rohan Verma,7,UT-2,English,13.0,20,2,Better spellings than last time! Keep practising. Use capital letters.
+S04,Ananya Iyer,7,UT-2,English,19,20,3,Superb letter and answers. Keep it up!
+S05,Kabir Singh,7,UT-2,English,7.0,20,2,"Good, you attempted more questions this time. Learn the letter format."
+S06,Meera Joshi,7,UT-2,English,14.0,20,2,Good format. Answer exactly what is asked; don't retell the story.
+S07,Arjun Reddy,7,UT-2,English,13.5,20,1,Good answers but you didn't finish again. Plan your time.
+S08,Sneha Patil,7,UT-2,English,15.0,20,2,Nice letter. Revise past tense and comparatives.
+S09,Vihaan Gupta,7,UT-2,English,5.0,20,1,Try to write more. Practise b and d with me.
+S10,Ishita Banerjee,7,UT-2,English,16.5,20,2,"Lovely writing, but a letter should be short and to the point."
+S01,Aarav Sharma,7,UT-2,Science,19.5,20,2,Excellent. Check the range of a laboratory thermometer.
+S02,Priya Nair,7,UT-2,Science,15.0,20,1,"Give explanations, not just examples."
+S03,Rohan Verma,7,UT-2,Science,13.5,20,1,Good understanding. Learn the spelling of scientific words.
+S04,Ananya Iyer,7,UT-2,Science,16.0,20,2,Well written. Revise the kink and how radiation travels.
+S05,Kabir Singh,7,UT-2,Science,7.0,20,1,Learn the definitions. Write full sentences.
+S06,Meera Joshi,7,UT-2,Science,14.0,20,2,Definitions are good. Think and apply them to the question.
+S07,Arjun Reddy,7,UT-2,Science,12.5,20,1,Knows the content. Finish all questions and avoid short forms.
+S08,Sneha Patil,7,UT-2,Science,17.0,20,2,Good science! Watch your tenses.
+S09,Vihaan Gupta,7,UT-2,Science,3.5,20,1,Learn the key words. Come for extra class.
+S10,Ishita Banerjee,7,UT-2,Science,17.0,20,2,Good knowledge. Keep answers focused on the question.
+S01,Aarav Sharma,7,UT-2,Maths,19.5,20,2,Excellent! Don't forget to check your answer when asked.
+S02,Priya Nair,7,UT-2,Maths,15.0,20,1,Careless addition. Always do the 'check' and write 'Let'.
+S03,Rohan Verma,7,UT-2,Maths,13.0,20,1,"When you move a number to the other side, its sign changes. Arrange data first."
+S04,Ananya Iyer,7,UT-2,Maths,12.0,20,2,Data handling is good! Revise transposing (change of sign).
+S05,Kabir Singh,7,UT-2,Maths,7,20,1,Show your steps. Range = highest - lowest.
+S06,Meera Joshi,7,UT-2,Maths,14,20,2,Good method. Practise forming equations from word problems.
+S07,Arjun Reddy,7,UT-2,Maths,12,20,1,"Correct answers, but no steps. Steps carry marks!"
+S08,Sneha Patil,7,UT-2,Maths,16.5,20,2,"Neat, careful work. Speed up a little to finish."
+S09,Vihaan Gupta,7,UT-2,Maths,3,20,1,"Learn mean, median and mode. Come for extra practice."
+S10,Ishita Banerjee,7,UT-2,Maths,17.0,20,2,Good explanations. Careful with signs when transposing.

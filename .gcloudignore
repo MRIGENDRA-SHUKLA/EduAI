@@ -1,0 +1,16 @@
+.gcloudignore
+.git
+.gitignore
+.DS_Store
+__pycache__/
+*.pyc
+*.pdf
+*.xlsx
+*.jpeg
+!synthetic_answer_sheets_C9_UT3_UT4_Final (1)/**
+specs/
+evals/
+backlog/
+docs/
+.agile/
+.skills/

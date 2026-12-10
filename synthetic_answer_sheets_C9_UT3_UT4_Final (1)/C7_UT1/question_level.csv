@@ -1,0 +1,747 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,7,UT-1,English,Q1,5,5,,"(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree had been cut down.
+(c) The class bought twenty saplings.
+(d) saplings
+(e) The children call the trees 'Meena's Wall' because Meena started the idea of planting them along the school wall.","(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree had been cut down.
+(c) The class bought twenty saplings.
+(d) saplings
+(e) The children call the trees 'Meena's Wall' because Meena started the idea of planting them along the school wall.",True
+S01,Aarav Sharma,7,UT-1,English,Q2,3,3,,"(a) went
+(b) writes
+(c) are playing","(a) went
+(b) writes
+(c) are playing",True
+S01,Aarav Sharma,7,UT-1,English,Q3,2,2,,"(a) team - Collective noun
+(b) Honesty - Abstract noun","(a) team - Collective noun
+(b) Honesty - Abstract noun",True
+S01,Aarav Sharma,7,UT-1,English,Q4,4,5,repetition of 'very',"My Favourite Festival
+My favourite festival is Diwali. It is the festival of lights and it is celebrated in October or November. A week before Diwali, we clean our house and decorate it with [[very very]] beautiful rangoli and lights. On the day of Diwali, we wear new clothes and do Lakshmi Puja in the evening. My mother makes [[very]] tasty sweets like ladoos and kaju katli. We light diyas and share sweets with our neighbours. I do not burst crackers because they pollute the air. Diwali teaches us that good always wins over evil. I love Diwali [[very]] much.","My Favourite Festival
+My favourite festival is Diwali. It is the festival of lights and it is celebrated in October or November. A week before Diwali, we clean our house and decorate it with very very beautiful rangoli and lights. On the day of Diwali, we wear new clothes and do Lakshmi Puja in the evening. My mother makes very tasty sweets like ladoos and kaju katli. We light diyas and share sweets with our neighbours. I do not burst crackers because they pollute the air. Diwali teaches us that good always wins over evil. I love Diwali very much.",True
+S01,Aarav Sharma,7,UT-1,English,Q5,2,2,,"The three questions were:
+1. What is the right time to begin something?
+2. Who are the right people to listen to?
+3. What is the most important thing to do?","The three questions were:
+1. What is the right time to begin something?
+2. Who are the right people to listen to?
+3. What is the most important thing to do?",True
+S01,Aarav Sharma,7,UT-1,English,Q6,3,3,,"The king learnt that the most important time is now, because it is the only time we have power over. The most important person is the one who is with us at that moment, and the most important thing is to do good to that person.","The king learnt that the most important time is now, because it is the only time we have power over. The most important person is the one who is with us at that moment, and the most important thing is to do good to that person.",True
+S02,Priya Nair,7,UT-1,English,Q1,4.5,5,incomplete answer (e),"(a) 2 km
+(b) It was cut.
+(c) 20
+(d) sapling
+(e) Because Meena planted them.","(a) 2 km
+(b) It was cut.
+(c) 20
+(d) sapling
+(e) Because Meena planted them.",True
+S02,Priya Nair,7,UT-1,English,Q2,2,3,tense: ignored 'every week' clue,"(a) went
+(b) [[wrote]]
+(c) are playing","(a) went
+(b) wrote
+(c) are playing",True
+S02,Priya Nair,7,UT-1,English,Q3,2,2,,"(a) Collective
+(b) Abstract","(a) Collective
+(b) Abstract",True
+S02,Priya Nair,7,UT-1,English,Q4,3.5,5,below word limit; missing article,My favourite festival is Holi. It is [[festival]] of colours. It comes in March. We play with colours and water balloons with my friends and cousins. My mother makes gujiya and dahi bhalla. In the evening we take bath and visit relatives. Holi tells us to forget fights and be friends again. I like Holi most because everyone is happy.,My favourite festival is Holi. It is festival of colours. It comes in March. We play with colours and water balloons with my friends and cousins. My mother makes gujiya and dahi bhalla. In the evening we take bath and visit relatives. Holi tells us to forget fights and be friends again. I like Holi most because everyone is happy.,True
+S02,Priya Nair,7,UT-1,English,Q5,2,2,missing articles,"1. Right time to begin something
+2. Who is most important person
+3. What is most important thing to do","1. Right time to begin something
+2. Who is most important person
+3. What is most important thing to do",True
+S02,Priya Nair,7,UT-1,English,Q6,2,3,missed one point (most important person),The king learnt that the most important time is now and most important thing is to do good.,The king learnt that the most important time is now and most important thing is to do good.,True
+S03,Rohan Verma,7,UT-1,English,Q1,4.5,5,spelling; no capital letters; run-on sentence,"(a) meena walked two kilometer to school.
+(b) the old banyan tree was cut down by somebody.
+(c) twenty saplings
+(d) [[sapplings]]
+(e) [[becoz]] Meena [[wich]] is a good girl and she [[tolled]] the teacher and they planted the trees and so they call it Meenas wall.","(a) meena walked two kilometer to school.
+(b) the old banyan tree was cut down by somebody.
+(c) twenty saplings
+(d) sapplings
+(e) becoz Meena wich is a good girl and she tolled the teacher and they planted the trees and so they call it Meenas wall.",True
+S03,Rohan Verma,7,UT-1,English,Q2,1,3,irregular verb form; subject-verb agreement,"(a) went
+(b) [[writed]]
+(c) [[is]] playing","(a) went
+(b) writed
+(c) is playing",True
+S03,Rohan Verma,7,UT-1,English,Q3,1,2,concept: abstract vs proper noun,"(a) collective noun
+(b) [[proper]] noun","(a) collective noun
+(b) proper noun",True
+S03,Rohan Verma,7,UT-1,English,Q4,2.5,5,spelling; no capital letters; run-on sentences,my [[favrite]] [[festivel]] is Diwali. on diwali we clean the house and we put lights and we make rangoli and my mom makes sweets and we go to temple. i [[recieve]] many gifts from my [[freinds]] and relatives. we burst [[crakers]] but crakers are bad for [[enviroment]] so this year i burst only few. at night the sky look very [[beutiful]]. diwali is festival of lights and it shows good wins on bad. i like diwali [[becoz]] we get holidays also.,my favrite festivel is Diwali. on diwali we clean the house and we put lights and we make rangoli and my mom makes sweets and we go to temple. i recieve many gifts from my freinds and relatives. we burst crakers but crakers are bad for enviroment so this year i burst only few. at night the sky look very beutiful. diwali is festival of lights and it shows good wins on bad. i like diwali becoz we get holidays also.,True
+S03,Rohan Verma,7,UT-1,English,Q5,1.5,2,spelling,"1. what is the [[rite]] time to do any work
+2. who is most important person
+3. what is the most [[importent]] work","1. what is the rite time to do any work
+2. who is most important person
+3. what is the most importent work",True
+S03,Rohan Verma,7,UT-1,English,Q6,2,3,spelling; run-on sentence,the king [[lerned]] that now is the most important time and the person with us is most important and we should do good to him and help him [[becoz]] that is why we are in the world.,the king lerned that now is the most important time and the person with us is most important and we should do good to him and help him becoz that is why we are in the world.,True
+S04,Ananya Iyer,7,UT-1,English,Q1,5,5,,"(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree near the school had been cut down.
+(c) The class bought twenty saplings.
+(d) Saplings
+(e) They call it 'Meena's Wall' because Meena came up with the idea, and the trees were planted in a row along the school wall.","(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree near the school had been cut down.
+(c) The class bought twenty saplings.
+(d) Saplings
+(e) They call it 'Meena's Wall' because Meena came up with the idea, and the trees were planted in a row along the school wall.",True
+S04,Ananya Iyer,7,UT-1,English,Q2,3,3,,"(a) went
+(b) writes
+(c) are playing","(a) went
+(b) writes
+(c) are playing",True
+S04,Ananya Iyer,7,UT-1,English,Q3,2,2,,"(a) Collective noun
+(b) Abstract noun","(a) Collective noun
+(b) Abstract noun",True
+S04,Ananya Iyer,7,UT-1,English,Q4,4.5,5,slightly over word limit,"Onam
+Onam is my favourite festival. It is the harvest festival of Kerala, celebrated in the month of Chingam. People believe that King Mahabali visits his people during these days. We decorate the front yard with a pookalam, a carpet of fresh flowers, and my grandmother prepares the grand Onasadya on banana leaves with more than twenty dishes. In the afternoon, my cousins and I watch the snake-boat races on television and cheer loudly. What I love most about Onam is that everyone, rich or poor, celebrates together. It reminds us of a time when all people were treated equally.","Onam
+Onam is my favourite festival. It is the harvest festival of Kerala, celebrated in the month of Chingam. People believe that King Mahabali visits his people during these days. We decorate the front yard with a pookalam, a carpet of fresh flowers, and my grandmother prepares the grand Onasadya on banana leaves with more than twenty dishes. In the afternoon, my cousins and I watch the snake-boat races on television and cheer loudly. What I love most about Onam is that everyone, rich or poor, celebrates together. It reminds us of a time when all people were treated equally.",True
+S04,Ananya Iyer,7,UT-1,English,Q5,2,2,,"The king wanted to know:
+1. When is the right time to begin anything?
+2. Which people should he listen to, and who matters the most?
+3. What is the most important thing to do?","The king wanted to know:
+1. When is the right time to begin anything?
+2. Which people should he listen to, and who matters the most?
+3. What is the most important thing to do?",True
+S04,Ananya Iyer,7,UT-1,English,Q6,2.5,3,third point (do good) not stated,"The hermit taught the king that there is only one important time, and that is now, because it is the only moment we have control over. The most important person is the one we are with at that moment, since we may never meet anyone else.","The hermit taught the king that there is only one important time, and that is now, because it is the only moment we have control over. The most important person is the one we are with at that moment, since we may never meet anyone else.",True
+S05,Kabir Singh,7,UT-1,English,Q1,2.5,5,incorrect verb form; blank (d); incorrect answer (e),"(a) 2 kilometre
+(b) tree is [[cutted]]
+(c) 20
+(d)
+(e) becoz Meena is doing plant","(a) 2 kilometre
+(b) tree is cutted
+(c) 20
+(d)
+(e) becoz Meena is doing plant",True
+S05,Kabir Singh,7,UT-1,English,Q2,1,3,irregular verb; incomplete verb form,"(a) [[goed]]
+(b) writes
+(c) [[playing]]","(a) goed
+(b) writes
+(c) playing",True
+S05,Kabir Singh,7,UT-1,English,Q3,0,2,concept: types of noun,"(a) [[common]] noun
+(b) [[proper]] noun","(a) common noun
+(b) proper noun",True
+S05,Kabir Singh,7,UT-1,English,Q4,2,5,Hindi-influenced structure; continuous tense misuse; below word limit,[[Myself Kabir]]. My favourite festival is Diwali. In Diwali we [[are doing]] lot of masti. My papa [[is bringing]] crackers and sweets. We are lighting diya. Diwali is coming in November month. I [[am liking]] Diwali very much.,Myself Kabir. My favourite festival is Diwali. In Diwali we are doing lot of masti. My papa is bringing crackers and sweets. We are lighting diya. Diwali is coming in November month. I am liking Diwali very much.,True
+S05,Kabir Singh,7,UT-1,English,Q5,0.5,2,wrong question number; only one question given,King is asking what is right time.,King is asking what is right time.,True
+S05,Kabir Singh,7,UT-1,English,Q6,0,3,not attempted,,,False
+S06,Meera Joshi,7,UT-1,English,Q1,4,5,(e) misses why it is named after Meena,"(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree had been cut down.
+(c) The class bought twenty saplings.
+(d) Saplings.
+(e) The children call the trees 'Meena's Wall' because the trees are planted along the school wall.","(a) Meena walked two kilometres to school every morning.
+(b) The old banyan tree had been cut down.
+(c) The class bought twenty saplings.
+(d) Saplings.
+(e) The children call the trees 'Meena's Wall' because the trees are planted along the school wall.",True
+S06,Meera Joshi,7,UT-1,English,Q2,3,3,,"(a) went
+(b) writes
+(c) are playing","(a) went
+(b) writes
+(c) are playing",True
+S06,Meera Joshi,7,UT-1,English,Q3,2,2,,"(a) Collective noun: A collective noun is the name of a group of persons or things taken together.
+(b) Abstract noun: An abstract noun is the name of a quality, action or state.","(a) Collective noun: A collective noun is the name of a group of persons or things taken together.
+(b) Abstract noun: An abstract noun is the name of a quality, action or state.",True
+S06,Meera Joshi,7,UT-1,English,Q4,3,5,memorised content; no personal experience,Festivals are an important part of our life. India is a land of many festivals. Diwali is my favourite festival. It is celebrated on the dark night of Amavasya in the month of Kartik. It is celebrated to mark the return of Lord Rama to Ayodhya after fourteen years of exile. People clean and whitewash their houses. They light diyas and candles. They exchange sweets and gifts. Diwali is the festival of lights. It spreads the message of the victory of good over evil.,Festivals are an important part of our life. India is a land of many festivals. Diwali is my favourite festival. It is celebrated on the dark night of Amavasya in the month of Kartik. It is celebrated to mark the return of Lord Rama to Ayodhya after fourteen years of exile. People clean and whitewash their houses. They light diyas and candles. They exchange sweets and gifts. Diwali is the festival of lights. It spreads the message of the victory of good over evil.,True
+S06,Meera Joshi,7,UT-1,English,Q5,0.5,2,"answered a different question (gave answers, not questions)","The answers to the three questions are: the most important time is now, the most important person is the one who is with you, and the most important thing is to do good to him.","The answers to the three questions are: the most important time is now, the most important person is the one who is with you, and the most important thing is to do good to him.",True
+S06,Meera Joshi,7,UT-1,English,Q6,1.5,3,generic answer; missed key points,The king learnt that we should always help others and do good deeds. We should not be selfish.,The king learnt that we should always help others and do good deeds. We should not be selfish.,True
+S07,Arjun Reddy,7,UT-1,English,Q1,4,5,too brief; crossings-out,"(a) 2 kms
+(b) cut ~~dow~~ down
+(c) ~~twelve~~ twenty
+(d) saplings
+(e) bcoz meena started it","(a) 2 kms
+(b) cut dow down
+(c) twelve twenty
+(d) saplings
+(e) bcoz meena started it",True
+S07,Arjun Reddy,7,UT-1,English,Q2,2,3,tense,"(a) went
+(b) [[wrote]]
+(c) are playing","(a) went
+(b) wrote
+(c) are playing",True
+S07,Arjun Reddy,7,UT-1,English,Q3,2,2,,"(a) collective
+(b) ~~common~~ abstract","(a) collective
+(b) common abstract",True
+S07,Arjun Reddy,7,UT-1,English,Q4,2,5,below word limit; abbreviations; presentation,Diwali is my fav. festival. We ~~claen~~ clean house and put lights ~~every~~ everywhere. Mom makes ladoos and we eat ~~to~~ a lot. We burst crackers with ~~frends~~ friends at night. It is festival of lights and Ram came back ~~too~~ to Ayodhya. its best festival.,Diwali is my fav. festival. We claen clean house and put lights every everywhere. Mom makes ladoos and we eat to a lot. We burst crackers with frends friends at night. It is festival of lights and Ram came back too to Ayodhya. its best festival.,True
+S07,Arjun Reddy,7,UT-1,English,Q5,2,2,,"1. right time to start
+2. right ~~people~~ person
+3. most imp. thing to do","1. right time to start
+2. right people person
+3. most imp. thing to do",True
+S07,Arjun Reddy,7,UT-1,English,Q6,1,3,incomplete - ran out of time,King learnt that most important time is now becoz we ~~can~~ only have power,King learnt that most important time is now becoz we can only have power,True
+S08,Sneha Patil,7,UT-1,English,Q1,4,5,tense; missing articles; (e) incomplete,"(a) Meena [[walk]] two kilometres to school every morning.
+(b) Old banyan tree was cut down.
+(c) Class [[buyed]] twenty saplings.
+(d) Saplings
+(e) Because Meena gave idea.","(a) Meena walk two kilometres to school every morning.
+(b) Old banyan tree was cut down.
+(c) Class buyed twenty saplings.
+(d) Saplings
+(e) Because Meena gave idea.",True
+S08,Sneha Patil,7,UT-1,English,Q2,2,3,helping verb missing,"(a) went
+(b) writes
+(c) [[playing]]","(a) went
+(b) writes
+(c) playing",True
+S08,Sneha Patil,7,UT-1,English,Q3,2,2,,"(a) Collective noun
+(b) Abstract noun","(a) Collective noun
+(b) Abstract noun",True
+S08,Sneha Patil,7,UT-1,English,Q4,3,5,tense mixing; missing articles; subject-verb agreement,My favourite festival is Ganesh Chaturthi. Every year we [[brought]] Ganesh idol at home. We decorate pandal with flowers and lights. My aunty [[made]] modaks which is Ganpati's favourite sweet. For ten days we [[did]] aarti in morning and evening. Many relatives [[comes]] to our house. On last day we take idol to lake for visarjan. Everyone [[dance]] and sing 'Ganpati Bappa Morya'. I feel sad when Bappa goes but I am happy he will come again next year.,My favourite festival is Ganesh Chaturthi. Every year we brought Ganesh idol at home. We decorate pandal with flowers and lights. My aunty made modaks which is Ganpati's favourite sweet. For ten days we did aarti in morning and evening. Many relatives comes to our house. On last day we take idol to lake for visarjan. Everyone dance and sing 'Ganpati Bappa Morya'. I feel sad when Bappa goes but I am happy he will come again next year.,True
+S08,Sneha Patil,7,UT-1,English,Q5,1,2,one question missing,"1. When is right time to start any work?
+2. What is most important work to do?","1. When is right time to start any work?
+2. What is most important work to do?",True
+S08,Sneha Patil,7,UT-1,English,Q6,2,3,tense; missing articles,King learnt that most important time is now. Most important person is one who is with us. Most important thing [[was]] to do good for him.,King learnt that most important time is now. Most important person is one who is with us. Most important thing was to do good for him.,True
+S09,Vihaan Gupta,7,UT-1,English,Q1,2.5,5,blanks,"(a) 2 km
+(b) tree is cut
+(c) twenty
+(d)
+(e)","(a) 2 km
+(b) tree is cut
+(c) twenty
+(d)
+(e)",True
+S09,Vihaan Gupta,7,UT-1,English,Q2,0,3,verb forms,"(a) [[goed]]
+(b) [[writ]]
+(c) [[playd]]","(a) goed
+(b) writ
+(c) playd",True
+S09,Vihaan Gupta,7,UT-1,English,Q3,1,2,missing letter; blank,"(a) [[collctive]]
+(b)","(a) collctive
+(b)",True
+S09,Vihaan Gupta,7,UT-1,English,Q4,1,5,b/d reversal; missing letters; no punctuation; far below word limit,my [[favrit]] [[festivl]] is diwali we put [[dia]] and [[lits]] we eat [[swets]] and [[bust]] [[crakrs]] it is fun [[dut]] i like it,my favrit festivl is diwali we put dia and lits we eat swets and bust crakrs it is fun dut i like it,True
+S09,Vihaan Gupta,7,UT-1,English,Q5,0,2,not attempted,,,False
+S09,Vihaan Gupta,7,UT-1,English,Q6,0.5,3,b/d reversal; too short,king [[lernd]] to do [[goob]],king lernd to do goob,True
+S10,Ishita Banerjee,7,UT-1,English,Q1,5,5,word misuse: magnanimous,"(a) Meena, a diligent girl, walked a distance of two kilometres to her school every single morning.
+(b) The old banyan tree, which must have been standing there for decades, had been mercilessly cut down.
+(c) The class purchased twenty saplings.
+(d) Saplings
+(e) The children call the trees 'Meena's Wall' because it was Meena's [[magnanimous]] idea to plant them, and the trees stand along the school wall like a green fortress.","(a) Meena, a diligent girl, walked a distance of two kilometres to her school every single morning.
+(b) The old banyan tree, which must have been standing there for decades, had been mercilessly cut down.
+(c) The class purchased twenty saplings.
+(d) Saplings
+(e) The children call the trees 'Meena's Wall' because it was Meena's magnanimous idea to plant them, and the trees stand along the school wall like a green fortress.",True
+S10,Ishita Banerjee,7,UT-1,English,Q2,3,3,,"(a) went
+(b) writes
+(c) are playing","(a) went
+(b) writes
+(c) are playing",True
+S10,Ishita Banerjee,7,UT-1,English,Q3,2,2,,"(a) Collective noun, since 'team' denotes a group of players.
+(b) Abstract noun, because honesty cannot be seen or touched.","(a) Collective noun, since 'team' denotes a group of players.
+(b) Abstract noun, because honesty cannot be seen or touched.",True
+S10,Ishita Banerjee,7,UT-1,English,Q4,2.5,5,over word limit; off-topic; word misuse: ameliorate; 'most favourite',"Durga Puja
+Durga Puja is undoubtedly my [[most favourite]] festival in the whole world. In Kolkata, the entire city gets transformed into a magnificent art gallery. Gigantic pandals are made on themes like ancient Egypt or even space travel. Last year our para's pandal was made entirely out of bamboo and clay cups! Interestingly, the idols are made by artisans of Kumartuli, who start working months in advance. [[Speaking of artisans, I think we should ameliorate the pollution of our rivers because when the idols are immersed, the paint harms the fish. Pollution is a grave problem in India and the government should take strict actions.]] Coming back to the festival, I love eating phuchka and kathi rolls, and wearing a new dress on each of the five days. On Dashami, married women play sindoor khela. Durga Puja is not merely a festival, it is an emotion.","Durga Puja
+Durga Puja is undoubtedly my most favourite festival in the whole world. In Kolkata, the entire city gets transformed into a magnificent art gallery. Gigantic pandals are made on themes like ancient Egypt or even space travel. Last year our para's pandal was made entirely out of bamboo and clay cups! Interestingly, the idols are made by artisans of Kumartuli, who start working months in advance. Speaking of artisans, I think we should ameliorate the pollution of our rivers because when the idols are immersed, the paint harms the fish. Pollution is a grave problem in India and the government should take strict actions. Coming back to the festival, I love eating phuchka and kathi rolls, and wearing a new dress on each of the five days. On Dashami, married women play sindoor khela. Durga Puja is not merely a festival, it is an emotion.",True
+S10,Ishita Banerjee,7,UT-1,English,Q5,2,2,,"The king, who wanted never to fail in anything, wanted answers to three questions:
+1. What is the right time to begin everything?
+2. Who are the right people to listen to, and whom to avoid?
+3. What is the most important thing to do?","The king, who wanted never to fail in anything, wanted answers to three questions:
+1. What is the right time to begin everything?
+2. Who are the right people to listen to, and whom to avoid?
+3. What is the most important thing to do?",True
+S10,Ishita Banerjee,7,UT-1,English,Q6,2,3,over word limit; off-topic opening,"Leo Tolstoy, a famous Russian writer who also wrote the very long novel 'War and Peace', teaches us a beautiful lesson through the hermit. The king learnt that the most important time is now, the most important person is whoever we are with, and the most important deed is to do good to that person. I think this lesson is relevant even today in our busy lives, where everyone is on their mobile phones.","Leo Tolstoy, a famous Russian writer who also wrote the very long novel 'War and Peace', teaches us a beautiful lesson through the hermit. The king learnt that the most important time is now, the most important person is whoever we are with, and the most important deed is to do good to that person. I think this lesson is relevant even today in our busy lives, where everyone is on their mobile phones.",True
+S01,Aarav Sharma,7,UT-1,Science,Q1,4,4,,"(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) (iii) mouth","(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) (iii) mouth",True
+S01,Aarav Sharma,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S01,Aarav Sharma,7,UT-1,Science,Q3,2,2,,"Autotrophs:
+1. They make their own food.
+2. Example: green plants.
+Heterotrophs:
+1. They depend on other organisms for food.
+2. Example: animals and humans.","Autotrophs:
+1. They make their own food.
+2. Example: green plants.
+Heterotrophs:
+1. They depend on other organisms for food.
+2. Example: animals and humans.",True
+S01,Aarav Sharma,7,UT-1,Science,Q4,3,3,,"Carbon dioxide + Water --(sunlight, chlorophyll)--> Glucose + Oxygen
+The green pigment is chlorophyll.","Carbon dioxide + Water --(sunlight, chlorophyll)--> Glucose + Oxygen
+The green pigment is chlorophyll.",True
+S01,Aarav Sharma,7,UT-1,Science,Q5,3,3,,"Symbiosis is a relationship between two organisms in which both live together and help each other by sharing shelter and nutrients.
+Example: Lichen. The alga makes food and the fungus gives shelter and water.","Symbiosis is a relationship between two organisms in which both live together and help each other by sharing shelter and nutrients.
+Example: Lichen. The alga makes food and the fungus gives shelter and water.",True
+S01,Aarav Sharma,7,UT-1,Science,Q6,2.5,3,role of mucus not explained,"Mouth: Food is chewed by the teeth and mixed with saliva. Saliva breaks down starch into sugar.
+Stomach: The inner lining releases mucus, hydrochloric acid and digestive juices. The acid kills bacteria and the juices break down proteins.","Mouth: Food is chewed by the teeth and mixed with saliva. Saliva breaks down starch into sugar.
+Stomach: The inner lining releases mucus, hydrochloric acid and digestive juices. The acid kills bacteria and the juices break down proteins.",True
+S01,Aarav Sharma,7,UT-1,Science,Q7,2.5,3,vague: sun gives light energy,"Leaves contain chlorophyll and make food for the whole plant by photosynthesis, using carbon dioxide and water. So they are called food factories. [[The sun helps the plant.]]","Leaves contain chlorophyll and make food for the whole plant by photosynthesis, using carbon dioxide and water. So they are called food factories. The sun helps the plant.",True
+S02,Priya Nair,7,UT-1,Science,Q1,3,4,careless MCQ,"(a) ii
+(b) ii
+(c) [[i]]
+(d) iii","(a) ii
+(b) ii
+(c) i
+(d) iii",True
+S02,Priya Nair,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S02,Priya Nair,7,UT-1,Science,Q3,1,2,only one point; no examples,Autotrophs make their own food. Heterotrophs depend on others.,Autotrophs make their own food. Heterotrophs depend on others.,True
+S02,Priya Nair,7,UT-1,Science,Q4,2.5,3,conditions (sunlight) missing,"CO2 + water -> glucose + oxygen
+Chlorophyll","CO2 + water -> glucose + oxygen
+Chlorophyll",True
+S02,Priya Nair,7,UT-1,Science,Q5,2.5,3,too brief,Two organisms living together and helping each other. Eg: lichen,Two organisms living together and helping each other. Eg: lichen,True
+S02,Priya Nair,7,UT-1,Science,Q6,2,3,"chewing, mucus not mentioned",In mouth saliva breaks starch. In stomach HCl and enzymes digest protein.,In mouth saliva breaks starch. In stomach HCl and enzymes digest protein.,True
+S02,Priya Nair,7,UT-1,Science,Q7,2.5,3,too brief,Because they make food by photosynthesis. Sun gives energy.,Because they make food by photosynthesis. Sun gives energy.,True
+S03,Rohan Verma,7,UT-1,Science,Q1,3,4,parasite vs saprotroph,"(a) ii
+(b) [[iii]]
+(c) ii
+(d) iii","(a) ii
+(b) iii
+(c) ii
+(d) iii",True
+S03,Rohan Verma,7,UT-1,Science,Q2,1.5,2,spelling,"(a) [[photosinthesis]]
+(b) [[insectivores]]","(a) photosinthesis
+(b) insectivores",True
+S03,Rohan Verma,7,UT-1,Science,Q3,1.5,2,spelling; run-on sentence,autotrophs are [[thoes]] [[wich]] make [[there]] own food like plants and heterotrophs are thoes wich eat other things like animals and humans also,autotrophs are thoes wich make there own food like plants and heterotrophs are thoes wich eat other things like animals and humans also,True
+S03,Rohan Verma,7,UT-1,Science,Q4,2,3,equation format; spelling,"carbon dioxide + water + sunlight = food + oxygen
+the green colour is [[chlorophyl]]","carbon dioxide + water + sunlight = food + oxygen
+the green colour is chlorophyl",True
+S03,Rohan Verma,7,UT-1,Science,Q5,1.5,3,benefit to both not mentioned,symbiosis is when two living things live together. eg lichen,symbiosis is when two living things live together. eg lichen,True
+S03,Rohan Verma,7,UT-1,Science,Q6,1.5,3,incomplete concept; run-on sentence,in mouth we chew food with teeth and saliva mix with food and make it soft and in stomach the food is [[digested]] by acid,in mouth we chew food with teeth and saliva mix with food and make it soft and in stomach the food is digested by acid,True
+S03,Rohan Verma,7,UT-1,Science,Q7,2,3,spelling; brief,[[becoz]] leaves make food for the plant and sun gives light,becoz leaves make food for the plant and sun gives light,True
+S04,Ananya Iyer,7,UT-1,Science,Q1,3,4,starch digestion begins in mouth,"(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) [[(ii) small intestine]]","(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) (ii) small intestine",True
+S04,Ananya Iyer,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S04,Ananya Iyer,7,UT-1,Science,Q3,1.5,2,example for heterotroph missing,"Autotrophs are organisms that prepare their own food, like green plants. Heterotrophs cannot make their own food and depend on plants or other animals.","Autotrophs are organisms that prepare their own food, like green plants. Heterotrophs cannot make their own food and depend on plants or other animals.",True
+S04,Ananya Iyer,7,UT-1,Science,Q4,3,3,,"Carbon dioxide + Water -> Glucose + Oxygen (in the presence of sunlight and chlorophyll)
+The green pigment is chlorophyll.","Carbon dioxide + Water -> Glucose + Oxygen (in the presence of sunlight and chlorophyll)
+The green pigment is chlorophyll.",True
+S04,Ananya Iyer,7,UT-1,Science,Q5,2.5,3,benefit to both not stated,"Symbiosis is a relationship in which two different organisms live together. Example: In lichens, a fungus and an alga live together.","Symbiosis is a relationship in which two different organisms live together. Example: In lichens, a fungus and an alga live together.",True
+S04,Ananya Iyer,7,UT-1,Science,Q6,1.5,3,concept: bile acts in small intestine,"In the mouth, the teeth grind the food and saliva begins to digest starch. In the stomach, [[bile juice digests the fats]] and the food is churned.","In the mouth, the teeth grind the food and saliva begins to digest starch. In the stomach, bile juice digests the fats and the food is churned.",True
+S04,Ananya Iyer,7,UT-1,Science,Q7,2.5,3,raw materials not mentioned,"Leaves are called food factories because they prepare food for the entire plant through photosynthesis. The sun provides the energy, much like electricity runs a factory.","Leaves are called food factories because they prepare food for the entire plant through photosynthesis. The sun provides the energy, much like electricity runs a factory.",True
+S05,Kabir Singh,7,UT-1,Science,Q1,2,4,MCQ errors,"(a) ii
+(b) [[i]]
+(c) ii
+(d) [[i]]","(a) ii
+(b) i
+(c) ii
+(d) i",True
+S05,Kabir Singh,7,UT-1,Science,Q2,1,2,blank,"(a) photosynthesis
+(b)","(a) photosynthesis
+(b)",True
+S05,Kabir Singh,7,UT-1,Science,Q3,1,2,grammar; incomplete,Autotrophs [[is making]] food [[itself only]]. Heterotrophs [[is eating]] others.,Autotrophs is making food itself only. Heterotrophs is eating others.,True
+S05,Kabir Singh,7,UT-1,Science,Q4,0.5,3,incomplete equation; pigment not named,[[Carbon + water = oxygen]],Carbon + water = oxygen,True
+S05,Kabir Singh,7,UT-1,Science,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-1,Science,Q6,0.5,3,stomach not explained,In mouth teeth [[is chewing]] food.,In mouth teeth is chewing food.,True
+S05,Kabir Singh,7,UT-1,Science,Q7,1.5,3,grammar; brief,Leaves [[is making]] food. Sun [[is giving]] light.,Leaves is making food. Sun is giving light.,True
+S06,Meera Joshi,7,UT-1,Science,Q1,3,4,MCQ error,"(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) [[(i) stomach]]","(a) (ii) stomata
+(b) (ii) parasite
+(c) (ii) liver
+(d) (i) stomach",True
+S06,Meera Joshi,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S06,Meera Joshi,7,UT-1,Science,Q3,1.5,2,definitions instead of differences,"Autotrophs: The mode of nutrition in which organisms make food themselves from simple substances is called autotrophic nutrition.
+Heterotrophs: Animals and most other organisms take in food prepared by plants. They are called heterotrophs.","Autotrophs: The mode of nutrition in which organisms make food themselves from simple substances is called autotrophic nutrition.
+Heterotrophs: Animals and most other organisms take in food prepared by plants. They are called heterotrophs.",True
+S06,Meera Joshi,7,UT-1,Science,Q4,1.5,3,definition written instead of word equation,"The process by which green plants make their food from carbon dioxide and water in the presence of sunlight and chlorophyll is called photosynthesis.
+Chlorophyll is the green pigment.","The process by which green plants make their food from carbon dioxide and water in the presence of sunlight and chlorophyll is called photosynthesis.
+Chlorophyll is the green pigment.",True
+S06,Meera Joshi,7,UT-1,Science,Q5,3,3,,"Some organisms live together and share shelter and nutrients. This relationship is called symbiosis.
+Example: lichens.","Some organisms live together and share shelter and nutrients. This relationship is called symbiosis.
+Example: lichens.",True
+S06,Meera Joshi,7,UT-1,Science,Q6,0,3,answered a different question,[[The inner walls of the small intestine have thousands of finger-like outgrowths called villi. The villi increase the surface area for absorption of digested food.]],The inner walls of the small intestine have thousands of finger-like outgrowths called villi. The villi increase the surface area for absorption of digested food.,True
+S06,Meera Joshi,7,UT-1,Science,Q7,1.5,3,role of sun missing; repeats question,Leaves are the food factories of plants. The leaves contain chlorophyll.,Leaves are the food factories of plants. The leaves contain chlorophyll.,True
+S07,Arjun Reddy,7,UT-1,Science,Q1,3,4,MCQ error,"(a) ii
+(b) ~~iii~~ ii
+(c) ii
+(d) [[i]]","(a) ii
+(b) iii ii
+(c) ii
+(d) i",True
+S07,Arjun Reddy,7,UT-1,Science,Q2,2,2,,"(a) photo~~sy~~synthesis
+(b) insectivorous","(a) photosysynthesis
+(b) insectivorous",True
+S07,Arjun Reddy,7,UT-1,Science,Q3,1,2,one point only; short forms,"auto - make own food
+hetero - ~~eat~~ depend on others","auto - make own food
+hetero - eat depend on others",True
+S07,Arjun Reddy,7,UT-1,Science,Q4,2,3,conditions missing,"CO2 + H2O -> glucose + O2
+chlorophyll","CO2 + H2O -> glucose + O2
+chlorophyll",True
+S07,Arjun Reddy,7,UT-1,Science,Q5,2,3,too brief,2 organisms live together & both get benefit. eg lichen,2 organisms live together & both get benefit. eg lichen,True
+S07,Arjun Reddy,7,UT-1,Science,Q6,2,3,incomplete,"mouth - teeth chew, saliva ~~break~~ breaks starch.
+stomach - HCl kills bacteria, ~~juic~~","mouth - teeth chew, saliva break breaks starch.
+stomach - HCl kills bacteria, juic",True
+S07,Arjun Reddy,7,UT-1,Science,Q7,0.5,3,incomplete - ran out of time,leaves make food by photo,leaves make food by photo,True
+S08,Sneha Patil,7,UT-1,Science,Q1,3,4,MCQ error,"(a) (ii) stomata
+(b) (ii) parasite
+(c) [[(i) pancreas]]
+(d) (iii) mouth","(a) (ii) stomata
+(b) (ii) parasite
+(c) (i) pancreas
+(d) (iii) mouth",True
+S08,Sneha Patil,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S08,Sneha Patil,7,UT-1,Science,Q3,1.5,2,tense; example missing,"Autotrophs make their own food, example green plant. Heterotrophs [[depended]] on other for food.","Autotrophs make their own food, example green plant. Heterotrophs depended on other for food.",True
+S08,Sneha Patil,7,UT-1,Science,Q4,3,3,,"Carbon dioxide + Water --(Sunlight, Chlorophyll)--> Glucose + Oxygen
+Green pigment is chlorophyll.","Carbon dioxide + Water --(Sunlight, Chlorophyll)--> Glucose + Oxygen
+Green pigment is chlorophyll.",True
+S08,Sneha Patil,7,UT-1,Science,Q5,2.5,3,tense; missing article,Symbiosis is relationship in which two organism [[lived]] together and both get benefit. Example is lichen in which alga and fungus live together.,Symbiosis is relationship in which two organism lived together and both get benefit. Example is lichen in which alga and fungus live together.,True
+S08,Sneha Patil,7,UT-1,Science,Q6,1.5,3,role of acid and juices not explained; tense,In mouth teeth [[chewed]] food and saliva break starch into sugar. In stomach food mixed with acid and digestive juice.,In mouth teeth chewed food and saliva break starch into sugar. In stomach food mixed with acid and digestive juice.,True
+S08,Sneha Patil,7,UT-1,Science,Q7,2.5,3,grammar,"Leaves have chlorophyll and they make food for plant, so they called food factory. Sun give energy.","Leaves have chlorophyll and they make food for plant, so they called food factory. Sun give energy.",True
+S09,Vihaan Gupta,7,UT-1,Science,Q1,2,4,MCQ errors,"(a) ii
+(b) [[iv]]
+(c) [[i]]
+(d) iii","(a) ii
+(b) iv
+(c) i
+(d) iii",True
+S09,Vihaan Gupta,7,UT-1,Science,Q2,0,2,incomplete word; blank,"(a) [[photo]]
+(b)","(a) photo
+(b)",True
+S09,Vihaan Gupta,7,UT-1,Science,Q3,0.5,2,b/d reversal; missing letters; incomplete,autotrophs [[mak]] [[foob]],autotrophs mak foob,True
+S09,Vihaan Gupta,7,UT-1,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-1,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-1,Science,Q6,0.5,3,incomplete,mouth teeth chew,mouth teeth chew,True
+S09,Vihaan Gupta,7,UT-1,Science,Q7,1,3,b/d reversal; spelling; incomplete,[[leef]] [[mak]] [[foob]] sun,leef mak foob sun,True
+S10,Ishita Banerjee,7,UT-1,Science,Q1,3,4,MCQ error,"(a) (ii) stomata
+(b) (ii) parasite
+(c) [[(i) pancreas]]
+(d) (iii) mouth","(a) (ii) stomata
+(b) (ii) parasite
+(c) (i) pancreas
+(d) (iii) mouth",True
+S10,Ishita Banerjee,7,UT-1,Science,Q2,2,2,,"(a) photosynthesis
+(b) insectivorous","(a) photosynthesis
+(b) insectivorous",True
+S10,Ishita Banerjee,7,UT-1,Science,Q3,1.5,2,off-topic; example for heterotroph missing,"Autotrophs are self-sufficient organisms that make their own food, like green plants. Heterotrophs depend on others. [[Interestingly, some plants like the Venus flytrap and pitcher plant are partly heterotrophic because they trap insects, which is quite scary if you think about it!]]","Autotrophs are self-sufficient organisms that make their own food, like green plants. Heterotrophs depend on others. Interestingly, some plants like the Venus flytrap and pitcher plant are partly heterotrophic because they trap insects, which is quite scary if you think about it!",True
+S10,Ishita Banerjee,7,UT-1,Science,Q4,3,3,,"Carbon dioxide + Water --(sunlight, chlorophyll)--> Glucose + Oxygen
+The green pigment is chlorophyll. This oxygen is what we breathe, which is why the Amazon rainforest is called the lungs of the Earth.","Carbon dioxide + Water --(sunlight, chlorophyll)--> Glucose + Oxygen
+The green pigment is chlorophyll. This oxygen is what we breathe, which is why the Amazon rainforest is called the lungs of the Earth.",True
+S10,Ishita Banerjee,7,UT-1,Science,Q5,2.5,3,word misuse: magnanimous,"Symbiosis is a mutually [[magnanimous]] relationship in which two organisms live together and both benefit, just like me and my best friend.
+Example: lichen (alga + fungus).","Symbiosis is a mutually magnanimous relationship in which two organisms live together and both benefit, just like me and my best friend.
+Example: lichen (alga + fungus).",True
+S10,Ishita Banerjee,7,UT-1,Science,Q6,2,3,role of acid and enzymes not explained,"Digestion is a fascinating journey! In the mouth, food is chewed by our 32 teeth and saliva converts starch into sugar, which is why chapati tastes sweet if you chew it for long. In the stomach, the food is churned and hydrochloric acid is released.","Digestion is a fascinating journey! In the mouth, food is chewed by our 32 teeth and saliva converts starch into sugar, which is why chapati tastes sweet if you chew it for long. In the stomach, the food is churned and hydrochloric acid is released.",True
+S10,Ishita Banerjee,7,UT-1,Science,Q7,3,3,,"Leaves are like the kitchens of a plant because they prepare food through photosynthesis using carbon dioxide, water and chlorophyll. The sun is the 'gas stove' which provides the light energy.","Leaves are like the kitchens of a plant because they prepare food through photosynthesis using carbon dioxide, water and chlorophyll. The sun is the 'gas stove' which provides the light energy.",True
+S01,Aarav Sharma,7,UT-1,Maths,Q1,4,4,,"(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) (iii) 0.1","(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) (iii) 0.1",True
+S01,Aarav Sharma,7,UT-1,Maths,Q2,2,2,,"(a) 4
+(b) -7","(a) 4
+(b) -7",True
+S01,Aarav Sharma,7,UT-1,Maths,Q3,1.5,2,unit missing,"Afternoon temperature = 5°C
+Drop = 8°C
+Night temperature = 5 - 8 = -3
+Ans: [[-3]]","Afternoon temperature = 5°C
+Drop = 8°C
+Night temperature = 5 - 8 = -3
+Ans: -3",True
+S01,Aarav Sharma,7,UT-1,Maths,Q4,2,2,,"2 1/3 + 1 1/2
+= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= 3 5/6","2 1/3 + 1 1/2
+= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= 3 5/6",True
+S01,Aarav Sharma,7,UT-1,Maths,Q5,3,3,,"2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= 4/3
+= 1 1/3","2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= 4/3
+= 1 1/3",True
+S01,Aarav Sharma,7,UT-1,Maths,Q6,3,3,,"Cost of 1 kg = Rs 82.40
+Cost of 3.5 kg = 3.5 x 82.40
+  82.40
+x  3.5
+= 288.400
+She paid Rs 288.40","Cost of 1 kg = Rs 82.40
+Cost of 3.5 kg = 3.5 x 82.40
+  82.40
+x  3.5
+= 288.400
+She paid Rs 288.40",True
+S01,Aarav Sharma,7,UT-1,Maths,Q7,4,4,,"Correct answers = 13
+Wrong answers = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = -7
+Total score = 39 + (-7) = 32
+Ravi's score is 32.","Correct answers = 13
+Wrong answers = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = -7
+Total score = 39 + (-7) = 32
+Ravi's score is 32.",True
+S02,Priya Nair,7,UT-1,Maths,Q1,3,4,careless decimal MCQ,"(a) iii
+(b) ii
+(c) ii
+(d) [[ii]]","(a) iii
+(b) ii
+(c) ii
+(d) ii",True
+S02,Priya Nair,7,UT-1,Maths,Q2,2,2,,"(a) 4
+(b) -7","(a) 4
+(b) -7",True
+S02,Priya Nair,7,UT-1,Maths,Q3,1.5,2,unit missing; no statement,5 - 8 = [[-3]],5 - 8 = -3,True
+S02,Priya Nair,7,UT-1,Maths,Q4,1,2,careless conversion,"= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= [[3 4/6]]","= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= 3 4/6",True
+S02,Priya Nair,7,UT-1,Maths,Q5,3,3,,2/5 x 10/3 = 20/15 = 4/3 = 1 1/3,2/5 x 10/3 = 20/15 = 4/3 = 1 1/3,True
+S02,Priya Nair,7,UT-1,Maths,Q6,1,3,decimal placed wrongly; unit missing,3.5 x 82.40 = [[28.840]],3.5 x 82.40 = 28.840,True
+S02,Priya Nair,7,UT-1,Maths,Q7,3.5,4,step 7 x (-1) not shown,"13 x 3 = 39
+wrong = 7
+39 - 7 = 32","13 x 3 = 39
+wrong = 7
+39 - 7 = 32",True
+S03,Rohan Verma,7,UT-1,Maths,Q1,3,4,decimal multiplication,"(a) iii
+(b) ii
+(c) ii
+(d) [[ii]]","(a) iii
+(b) ii
+(c) ii
+(d) ii",True
+S03,Rohan Verma,7,UT-1,Maths,Q2,1,2,subtracting a negative,"(a) 4
+(b) [[-17]]","(a) 4
+(b) -17",True
+S03,Rohan Verma,7,UT-1,Maths,Q3,2,2,,night temp = 5 - 8 = -3 degree,night temp = 5 - 8 = -3 degree,True
+S03,Rohan Verma,7,UT-1,Maths,Q4,0,2,added numerators and denominators,2 1/3 + 1 1/2 = [[3 2/5]],2 1/3 + 1 1/2 = 3 2/5,True
+S03,Rohan Verma,7,UT-1,Maths,Q5,2,3,not written as mixed fraction,"3 1/3 = 10/3
+2/5 x 10/3 = 20/15 = 4/3","3 1/3 = 10/3
+2/5 x 10/3 = 20/15 = 4/3",True
+S03,Rohan Verma,7,UT-1,Maths,Q6,1,3,decimal placement,"82.40 x 3.5
+  8240
+x   35
+ 41200
+247200
+288400
+= [[2884.00]] rupees","82.40 x 3.5
+  8240
+x   35
+ 41200
+247200
+288400
+= 2884.00 rupees",True
+S03,Rohan Verma,7,UT-1,Maths,Q7,3.5,4,7 x (-1) step not shown,"13 x 3 = 39
+20 - 13 = 7
+39 - 7 = 32 marks","13 x 3 = 39
+20 - 13 = 7
+39 - 7 = 32 marks",True
+S04,Ananya Iyer,7,UT-1,Maths,Q1,2,4,sign rule: adding unlike signs; sign rule: negative x negative,"(a) [[(i) -10]]
+(b) [[(i) -20]]
+(c) (ii) 15
+(d) (iii) 0.1","(a) (i) -10
+(b) (i) -20
+(c) (ii) 15
+(d) (iii) 0.1",True
+S04,Ananya Iyer,7,UT-1,Maths,Q2,0,2,sign rule in division; subtracting a negative,"(a) [[-4]]
+(b) [[-17]]","(a) -4
+(b) -17",True
+S04,Ananya Iyer,7,UT-1,Maths,Q3,0.5,2,sign lost,"Night temperature = 5°C - 8°C = [[3°C]]
+Since the temperature dropped, it is 3°C.","Night temperature = 5°C - 8°C = 3°C
+Since the temperature dropped, it is 3°C.",True
+S04,Ananya Iyer,7,UT-1,Maths,Q4,1,2,mixed fraction conversion (2 1/3 = 7/3),"2 1/3 = [[5/3]], 1 1/2 = 3/2
+5/3 + 3/2 = 10/6 + 9/6 = 19/6 = 3 1/6","2 1/3 = 5/3, 1 1/2 = 3/2
+5/3 + 3/2 = 10/6 + 9/6 = 19/6 = 3 1/6",True
+S04,Ananya Iyer,7,UT-1,Maths,Q5,1,3,mixed fraction conversion (3 1/3 = 10/3),"3 1/3 = [[4/3]]
+So, 2/5 x 4/3 = 8/15","3 1/3 = 4/3
+So, 2/5 x 4/3 = 8/15",True
+S04,Ananya Iyer,7,UT-1,Maths,Q6,3,3,,"Cost of 1 kg = Rs 82.40
+Cost of 3.5 kg = 3.5 x 82.40 = 288.40
+Rina paid Rs 288.40.","Cost of 1 kg = Rs 82.40
+Cost of 3.5 kg = 3.5 x 82.40 = 288.40
+Rina paid Rs 288.40.",True
+S04,Ananya Iyer,7,UT-1,Maths,Q7,2,4,sign rule: positive x negative,"Correct = 13, Wrong = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = [[7]]
+Total = 39 + 7 = 46","Correct = 13, Wrong = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = 7
+Total = 39 + 7 = 46",True
+S05,Kabir Singh,7,UT-1,Maths,Q1,3,4,decimal multiplication,"(a) iii
+(b) ii
+(c) ii
+(d) [[i]]","(a) iii
+(b) ii
+(c) ii
+(d) i",True
+S05,Kabir Singh,7,UT-1,Maths,Q2,1,2,subtracting a negative,"(a) 4
+(b) [[-17]]","(a) 4
+(b) -17",True
+S05,Kabir Singh,7,UT-1,Maths,Q3,0.5,2,sign lost; no unit,5 - 8 = [[3]],5 - 8 = 3,True
+S05,Kabir Singh,7,UT-1,Maths,Q4,0,2,added numerators and denominators,2 1/3 + 1 1/2 = [[3 2/5]],2 1/3 + 1 1/2 = 3 2/5,True
+S05,Kabir Singh,7,UT-1,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-1,Maths,Q6,1,3,decimal placement; no unit,"8240 x 35 = 288400
+= [[2884.00]]","8240 x 35 = 288400
+= 2884.00",True
+S05,Kabir Singh,7,UT-1,Maths,Q7,1,4,incomplete,13 x 3 = 39,13 x 3 = 39,True
+S06,Meera Joshi,7,UT-1,Maths,Q1,4,4,,"(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) (iii) 0.1","(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) (iii) 0.1",True
+S06,Meera Joshi,7,UT-1,Maths,Q2,2,2,,"(a) 4
+(b) -7","(a) 4
+(b) -7",True
+S06,Meera Joshi,7,UT-1,Maths,Q3,0,2,wrong operation in word problem,Night temperature = 5 + 8 = [[13°C]],Night temperature = 5 + 8 = 13°C,True
+S06,Meera Joshi,7,UT-1,Maths,Q4,2,2,,"2 1/3 + 1 1/2
+= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= 3 5/6","2 1/3 + 1 1/2
+= 7/3 + 3/2
+= 14/6 + 9/6
+= 23/6
+= 3 5/6",True
+S06,Meera Joshi,7,UT-1,Maths,Q5,3,3,,"2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= 4/3
+= 1 1/3","2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= 4/3
+= 1 1/3",True
+S06,Meera Joshi,7,UT-1,Maths,Q6,0,3,wrong operation in word problem,Amount = 82.40 ÷ 3.5 = [[23.54]],Amount = 82.40 ÷ 3.5 = 23.54,True
+S06,Meera Joshi,7,UT-1,Maths,Q7,1,4,word problem: wrong answers not counted,"Marks = 13 x 3 = 39
+Total score = 39 - 1 = [[38]]","Marks = 13 x 3 = 39
+Total score = 39 - 1 = 38",True
+S07,Arjun Reddy,7,UT-1,Maths,Q1,3,4,decimal MCQ,"iii, ii, ~~iii~~ ii, [[ii]]","iii, ii, iii ii, ii",True
+S07,Arjun Reddy,7,UT-1,Maths,Q2,2,2,,"4, -7","4, -7",True
+S07,Arjun Reddy,7,UT-1,Maths,Q3,1,2,no working; no unit,-3,-3,True
+S07,Arjun Reddy,7,UT-1,Maths,Q4,1.5,2,steps skipped,= 23/6 = 3 5/6,= 23/6 = 3 5/6,True
+S07,Arjun Reddy,7,UT-1,Maths,Q5,2,3,steps skipped,= 4/3 = 1 1/3,= 4/3 = 1 1/3,True
+S07,Arjun Reddy,7,UT-1,Maths,Q6,2,3,no working,= Rs ~~28.84~~ 288.40,= Rs 28.84 288.40,True
+S07,Arjun Reddy,7,UT-1,Maths,Q7,1.5,4,incomplete - ran out of time,"wrong = 7
+13x3 = 39","wrong = 7
+13x3 = 39",True
+S08,Sneha Patil,7,UT-1,Maths,Q1,3,4,fraction of a number,"(a) (iii) -4
+(b) (ii) 20
+(c) [[(iv) 5]]
+(d) (iii) 0.1","(a) (iii) -4
+(b) (ii) 20
+(c) (iv) 5
+(d) (iii) 0.1",True
+S08,Sneha Patil,7,UT-1,Maths,Q2,2,2,,"(a) 4
+(b) -7","(a) 4
+(b) -7",True
+S08,Sneha Patil,7,UT-1,Maths,Q3,2,2,,"Afternoon temperature = 5°C
+Temperature dropped by 8°C
+Night temperature = 5°C - 8°C = -3°C","Afternoon temperature = 5°C
+Temperature dropped by 8°C
+Night temperature = 5°C - 8°C = -3°C",True
+S08,Sneha Patil,7,UT-1,Maths,Q4,2,2,,"2 1/3 + 1 1/2
+= 7/3 + 3/2
+LCM of 3 and 2 = 6
+= 14/6 + 9/6
+= 23/6
+= 3 5/6","2 1/3 + 1 1/2
+= 7/3 + 3/2
+LCM of 3 and 2 = 6
+= 14/6 + 9/6
+= 23/6
+= 3 5/6",True
+S08,Sneha Patil,7,UT-1,Maths,Q5,2,3,not written as mixed fraction,"2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= [[4/3]]","2/5 x 3 1/3
+= 2/5 x 10/3
+= 20/15
+= 4/3",True
+S08,Sneha Patil,7,UT-1,Maths,Q6,2,3,addition slip in multiplication,"Cost of 1 kg apples = Rs 82.40
+Cost of 3.5 kg = 82.40 x 3.5
+   8240
+x    35
+  41200
+ 247200
+ 287400
+= Rs [[287.40]]","Cost of 1 kg apples = Rs 82.40
+Cost of 3.5 kg = 82.40 x 3.5
+   8240
+x    35
+  41200
+ 247200
+ 287400
+= Rs 287.40",True
+S08,Sneha Patil,7,UT-1,Maths,Q7,3,4,final step not written - ran out of time,"Total questions = 20
+Correct = 13
+Wrong = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = -7
+Total score =","Total questions = 20
+Correct = 13
+Wrong = 20 - 13 = 7
+Marks for correct = 13 x 3 = 39
+Marks for wrong = 7 x (-1) = -7
+Total score =",True
+S09,Vihaan Gupta,7,UT-1,Maths,Q1,2,4,sign rule; decimal,"(a) [[i]]
+(b) ii
+(c) ii
+(d) [[i]]","(a) i
+(b) ii
+(c) ii
+(d) i",True
+S09,Vihaan Gupta,7,UT-1,Maths,Q2,0,2,mixed up operations,"(a) [[45]]
+(b) [[7]]","(a) 45
+(b) 7",True
+S09,Vihaan Gupta,7,UT-1,Maths,Q3,0,2,wrong operation,5 + 8 = [[13]],5 + 8 = 13,True
+S09,Vihaan Gupta,7,UT-1,Maths,Q4,0,2,added numerators and denominators,[[3 2/5]],3 2/5,True
+S09,Vihaan Gupta,7,UT-1,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-1,Maths,Q6,0,3,wrong operation,82.40 + 3.5 = [[85.90]],82.40 + 3.5 = 85.90,True
+S09,Vihaan Gupta,7,UT-1,Maths,Q7,0,4,wrong operation,13 + 3 = [[16]],13 + 3 = 16,True
+S10,Ishita Banerjee,7,UT-1,Maths,Q1,3,4,decimal multiplication,"(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) [[(ii) 0.01]]","(a) (iii) -4
+(b) (ii) 20
+(c) (ii) 15
+(d) (ii) 0.01",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q2,2,2,,"(a) 4
+(b) -7","(a) 4
+(b) -7",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q3,2,2,,"The temperature dropped, which means we must subtract.
+5 - 8 = -3
+Therefore the temperature at night was -3°C, which is below freezing point, so there might be snowfall in Shimla!","The temperature dropped, which means we must subtract.
+5 - 8 = -3
+Therefore the temperature at night was -3°C, which is below freezing point, so there might be snowfall in Shimla!",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q4,2,2,,"First, we convert both mixed fractions into improper fractions:
+2 1/3 = 7/3 and 1 1/2 = 3/2
+Now we take the LCM of 3 and 2, which is 6.
+= 14/6 + 9/6 = 23/6 = 3 5/6","First, we convert both mixed fractions into improper fractions:
+2 1/3 = 7/3 and 1 1/2 = 3/2
+Now we take the LCM of 3 and 2, which is 6.
+= 14/6 + 9/6 = 23/6 = 3 5/6",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q5,2,3,not written as mixed fraction,"First I convert the mixed fraction: 3 1/3 = 10/3
+Then I multiply numerators and denominators:
+2/5 x 10/3 = 20/15 = [[4/3]]
+We can also simplify before multiplying, which is a smarter way.","First I convert the mixed fraction: 3 1/3 = 10/3
+Then I multiply numerators and denominators:
+2/5 x 10/3 = 20/15 = 4/3
+We can also simplify before multiplying, which is a smarter way.",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q6,3,3,,"Cost of 3.5 kg = 3.5 x 82.40 = 288.40
+She paid Rs 288.40, which is quite expensive for apples!","Cost of 3.5 kg = 3.5 x 82.40 = 288.40
+She paid Rs 288.40, which is quite expensive for apples!",True
+S10,Ishita Banerjee,7,UT-1,Maths,Q7,3,4,sign: subtracted the negative instead of adding,"Ravi got 13 correct, so he got 13 x 3 = 39 marks.
+He got 20 - 13 = 7 wrong, so 7 x (-1) = -7.
+Total = 39 [[- (-7) = 46]]
+So Ravi scored 46, which is a good score.","Ravi got 13 correct, so he got 13 x 3 = 39 marks.
+He got 20 - 13 = 7 wrong, so 7 x (-1) = -7.
+Total = 39 - (-7) = 46
+So Ravi scored 46, which is a good score.",True

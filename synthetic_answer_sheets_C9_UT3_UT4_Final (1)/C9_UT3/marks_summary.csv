@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,9,UT-3,English,20,20,2,Excellent!
+S02,Priya Nair,9,UT-3,English,16,20,1,"Good, Priya. Add sensory detail to descriptions."
+S03,Rohan Verma,9,UT-3,English,18.0,20,2,"Very good, Rohan!"
+S04,Ananya Iyer,9,UT-3,English,20,20,2,"Exquisite description, Ananya."
+S05,Kabir Singh,9,UT-3,English,9.5,20,1,"Good, Kabir. You attempted all questions!"
+S06,Meera Joshi,9,UT-3,English,13.0,20,2,Good grammar. Describe with your own observations.
+S07,Arjun Reddy,9,UT-3,English,19.0,20,2,"Good, Arjun. Nice description of the football ground!"
+S08,Sneha Patil,9,UT-3,English,20,20,2,"Excellent, Sneha. Very vivid!"
+S09,Vihaan Gupta,9,UT-3,English,7.0,20,1,"Good effort, Vihaan. Your sentences are improving."
+S10,Ishita Banerjee,9,UT-3,English,20,20,2,"Lyrical and precise, Ishita!"
+S01,Aarav Sharma,9,UT-3,Science,20,20,2,Excellent!
+S02,Priya Nair,9,UT-3,Science,18.0,20,1,"Very good, Priya. Units are correct now!"
+S03,Rohan Verma,9,UT-3,Science,15.5,20,1,"Good work, Rohan."
+S04,Ananya Iyer,9,UT-3,Science,20,20,2,"Excellent, Ananya!"
+S05,Kabir Singh,9,UT-3,Science,8.5,20,1,"Good try, Kabir. Learn the formulas."
+S06,Meera Joshi,9,UT-3,Science,14.5,20,2,"Good definitions, Meera. Apply them to explain situations."
+S07,Arjun Reddy,9,UT-3,Science,19.5,20,1,"Excellent, Arjun!"
+S08,Sneha Patil,9,UT-3,Science,20,20,2,"Perfect, Sneha!"
+S09,Vihaan Gupta,9,UT-3,Science,3.5,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,9,UT-3,Science,20,20,1,"Excellent, Ishita!"
+S01,Aarav Sharma,9,UT-3,Maths,20,20,2,Perfect!
+S02,Priya Nair,9,UT-3,Maths,17,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-3,Maths,13.5,20,1,"Good, Rohan. Learn the circle theorems."
+S04,Ananya Iyer,9,UT-3,Maths,19,20,2,"Excellent geometry, Ananya!"
+S05,Kabir Singh,9,UT-3,Maths,6.5,20,1,"Good effort, Kabir."
+S06,Meera Joshi,9,UT-3,Maths,14.5,20,2,"Good, Meera. Practise writing proofs step by step."
+S07,Arjun Reddy,9,UT-3,Maths,16.5,20,1,"Good, Arjun. Write reasons in geometry."
+S08,Sneha Patil,9,UT-3,Maths,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-3,Maths,2,20,1,"Keep practising, Vihaan."
+S10,Ishita Banerjee,9,UT-3,Maths,20,20,2,"Perfect, Ishita!"

@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,Final,English,39.0,40,4,"Brilliant year, Aarav! Promoted to Class VIII."
+S02,Priya Nair,7,Final,English,30.0,40,2,"Good year. Next year, write fuller answers and check grammar."
+S03,Rohan Verma,7,Final,English,30.0,40,3,"Big improvement this year, Rohan! Keep working on capitals and long sentences."
+S04,Ananya Iyer,7,Final,English,39.5,40,4,"Exceptional writing all year. Well done, Ananya!"
+S05,Kabir Singh,7,Final,English,14.5,40,2,"You tried hard this year, Kabir. Keep practising English over the holidays."
+S06,Meera Joshi,7,Final,English,30.0,40,3,"Good grammar. Next year, write in your own words and answer exactly what is asked."
+S07,Arjun Reddy,7,Final,English,27.0,40,2,"You know a lot! Next year, plan your time so you finish the paper."
+S08,Sneha Patil,7,Final,English,35.0,40,3,"Good progress in grammar this year, Sneha. Keep it up!"
+S09,Vihaan Gupta,7,Final,English,7.5,40,2,"Vihaan, you are trying. Holiday reading practice is a must."
+S10,Ishita Banerjee,7,Final,English,36.5,40,4,"Beautiful language, Ishita. In Class VIII, aim to be concise."
+S01,Aarav Sharma,7,Final,Science,40,40,3,Excellent throughout the year!
+S02,Priya Nair,7,Final,Science,30.5,40,2,Good year. Develop answers with examples.
+S03,Rohan Verma,7,Final,Science,32.0,40,2,"Very good improvement this year, Rohan!"
+S04,Ananya Iyer,7,Final,Science,38,40,3,Very good. Mind the terms in Q9.
+S05,Kabir Singh,7,Final,Science,14.0,40,1,"You improved a little this year, Kabir. Keep reading the textbook."
+S06,Meera Joshi,7,Final,Science,30.0,40,2,Very good knowledge. Apply it to the question asked.
+S07,Arjun Reddy,7,Final,Science,29.5,40,1,"Good knowledge, Arjun. Practise writing faster and in full sentences."
+S08,Sneha Patil,7,Final,Science,36.5,40,2,"Science is your strength, Sneha. Excellent year!"
+S09,Vihaan Gupta,7,Final,Science,6.5,40,1,Remedial classes are helping a little. Keep trying!
+S10,Ishita Banerjee,7,Final,Science,36.5,40,2,Excellent understanding. Keep stories short and finish every answer.
+S01,Aarav Sharma,7,Final,Maths,40,40,2,Outstanding! Best wishes for Class VIII.
+S02,Priya Nair,7,Final,Maths,33.0,40,2,"Good year! Units and signs, please."
+S03,Rohan Verma,7,Final,Maths,31.0,40,2,Good progress this year! Be careful with negative signs.
+S04,Ananya Iyer,7,Final,Maths,32.0,40,2,"Your maths has improved a lot this year, Ananya! Keep practising signs."
+S05,Kabir Singh,7,Final,Maths,7.0,40,1,"Kabir, you attempted more this year. Practise algebra in the holidays."
+S06,Meera Joshi,7,Final,Maths,25,40,2,"Strong in direct sums, Meera. Practise word problems daily."
+S07,Arjun Reddy,7,Final,Maths,27.5,40,1,"Good answers, Arjun, but you missed Q10. Work on speed and steps."
+S08,Sneha Patil,7,Final,Maths,36,40,2,"Very neat and accurate, Sneha. Great year!"
+S09,Vihaan Gupta,7,Final,Maths,3,40,1,"Vihaan, keep practising tables and basic operations."
+S10,Ishita Banerjee,7,Final,Maths,38.5,40,2,"Very good reasoning, Ishita. Watch signs when removing brackets."

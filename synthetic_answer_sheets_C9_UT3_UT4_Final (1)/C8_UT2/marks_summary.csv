@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,8,UT-2,English,20,20,2,Excellent article!
+S02,Priya Nair,8,UT-2,English,16.0,20,1,Good. Your article needs more ideas.
+S03,Rohan Verma,8,UT-2,English,15.0,20,2,Good article ideas. Use capital letters and shorter sentences.
+S04,Ananya Iyer,8,UT-2,English,20,20,2,"A thoughtful, well-crafted article."
+S05,Kabir Singh,8,UT-2,English,7.5,20,1,Good effort. Learn passive voice rules.
+S06,Meera Joshi,8,UT-2,English,15.0,20,2,"Neat grammar. Article needs your own ideas, not memorised lines."
+S07,Arjun Reddy,8,UT-2,English,14.5,20,1,"Good, but complete the last answer and avoid abbreviations."
+S08,Sneha Patil,8,UT-2,English,19.0,20,2,"Very good article, Sneha. Grammar is much better!"
+S09,Vihaan Gupta,8,UT-2,English,4,20,1,"Good that you tried the article, Vihaan!"
+S10,Ishita Banerjee,8,UT-2,English,19,20,2,"Eloquent, Ishita, but stick to 120 words."
+S01,Aarav Sharma,8,UT-2,Science,19.5,20,2,Excellent!
+S02,Priya Nair,8,UT-2,Science,15,20,1,Good. Give examples where asked.
+S03,Rohan Verma,8,UT-2,Science,14.5,20,1,Good answers. Improve sentence structure.
+S04,Ananya Iyer,8,UT-2,Science,19,20,2,"Very good, Ananya!"
+S05,Kabir Singh,8,UT-2,Science,5.0,20,1,Learn properties of metals. Good try.
+S06,Meera Joshi,8,UT-2,Science,14.5,20,2,"Very good definitions, Meera. Explain the observations in Q5."
+S07,Arjun Reddy,8,UT-2,Science,15,20,1,Good knowledge. Finish the last question!
+S08,Sneha Patil,8,UT-2,Science,19.5,20,2,"Excellent science, Sneha."
+S09,Vihaan Gupta,8,UT-2,Science,3.0,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,8,UT-2,Science,18.5,20,2,"Very good, Ishita."
+S01,Aarav Sharma,8,UT-2,Maths,20,20,2,Perfect!
+S02,Priya Nair,8,UT-2,Maths,16.5,20,1,Very good! Much fewer careless mistakes.
+S03,Rohan Verma,8,UT-2,Maths,16,20,1,Good. Read Q7 carefully: 'extra plants needed'.
+S04,Ananya Iyer,8,UT-2,Maths,20,20,2,"Very good, Ananya. Your maths has really improved!"
+S05,Kabir Singh,8,UT-2,Maths,2,20,1,"Learn squares up to 30, Kabir."
+S06,Meera Joshi,8,UT-2,Maths,17,20,2,Excellent method. Think about what Q7 is asking.
+S07,Arjun Reddy,8,UT-2,Maths,15.0,20,1,Correct answers. Show long division steps.
+S08,Sneha Patil,8,UT-2,Maths,20,20,2,Excellent and neat!
+S09,Vihaan Gupta,8,UT-2,Maths,1.5,20,1,We will practise squares together.
+S10,Ishita Banerjee,8,UT-2,Maths,19,20,1,"Very good, Ishita. Practise units digits of squares."

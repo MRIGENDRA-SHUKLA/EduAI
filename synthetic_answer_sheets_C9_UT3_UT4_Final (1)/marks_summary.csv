@@ -1,0 +1,541 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,Final,English,39.0,40,4,"Brilliant year, Aarav! Promoted to Class VIII."
+S02,Priya Nair,7,Final,English,30.0,40,2,"Good year. Next year, write fuller answers and check grammar."
+S03,Rohan Verma,7,Final,English,30.0,40,3,"Big improvement this year, Rohan! Keep working on capitals and long sentences."
+S04,Ananya Iyer,7,Final,English,39.5,40,4,"Exceptional writing all year. Well done, Ananya!"
+S05,Kabir Singh,7,Final,English,14.5,40,2,"You tried hard this year, Kabir. Keep practising English over the holidays."
+S06,Meera Joshi,7,Final,English,30.0,40,3,"Good grammar. Next year, write in your own words and answer exactly what is asked."
+S07,Arjun Reddy,7,Final,English,27.0,40,2,"You know a lot! Next year, plan your time so you finish the paper."
+S08,Sneha Patil,7,Final,English,35.0,40,3,"Good progress in grammar this year, Sneha. Keep it up!"
+S09,Vihaan Gupta,7,Final,English,7.5,40,2,"Vihaan, you are trying. Holiday reading practice is a must."
+S10,Ishita Banerjee,7,Final,English,36.5,40,4,"Beautiful language, Ishita. In Class VIII, aim to be concise."
+S01,Aarav Sharma,7,Final,Science,40,40,3,Excellent throughout the year!
+S02,Priya Nair,7,Final,Science,30.5,40,2,Good year. Develop answers with examples.
+S03,Rohan Verma,7,Final,Science,32.0,40,2,"Very good improvement this year, Rohan!"
+S04,Ananya Iyer,7,Final,Science,38,40,3,Very good. Mind the terms in Q9.
+S05,Kabir Singh,7,Final,Science,14.0,40,1,"You improved a little this year, Kabir. Keep reading the textbook."
+S06,Meera Joshi,7,Final,Science,30.0,40,2,Very good knowledge. Apply it to the question asked.
+S07,Arjun Reddy,7,Final,Science,29.5,40,1,"Good knowledge, Arjun. Practise writing faster and in full sentences."
+S08,Sneha Patil,7,Final,Science,36.5,40,2,"Science is your strength, Sneha. Excellent year!"
+S09,Vihaan Gupta,7,Final,Science,6.5,40,1,Remedial classes are helping a little. Keep trying!
+S10,Ishita Banerjee,7,Final,Science,36.5,40,2,Excellent understanding. Keep stories short and finish every answer.
+S01,Aarav Sharma,7,Final,Maths,40,40,2,Outstanding! Best wishes for Class VIII.
+S02,Priya Nair,7,Final,Maths,33.0,40,2,"Good year! Units and signs, please."
+S03,Rohan Verma,7,Final,Maths,31.0,40,2,Good progress this year! Be careful with negative signs.
+S04,Ananya Iyer,7,Final,Maths,32.0,40,2,"Your maths has improved a lot this year, Ananya! Keep practising signs."
+S05,Kabir Singh,7,Final,Maths,7.0,40,1,"Kabir, you attempted more this year. Practise algebra in the holidays."
+S06,Meera Joshi,7,Final,Maths,25,40,2,"Strong in direct sums, Meera. Practise word problems daily."
+S07,Arjun Reddy,7,Final,Maths,27.5,40,1,"Good answers, Arjun, but you missed Q10. Work on speed and steps."
+S08,Sneha Patil,7,Final,Maths,36,40,2,"Very neat and accurate, Sneha. Great year!"
+S09,Vihaan Gupta,7,Final,Maths,3,40,1,"Vihaan, keep practising tables and basic operations."
+S10,Ishita Banerjee,7,Final,Maths,38.5,40,2,"Very good reasoning, Ishita. Watch signs when removing brackets."
+S01,Aarav Sharma,7,Half-Yearly,English,38.5,40,3,Outstanding paper. Add a little more detail in long answers.
+S02,Priya Nair,7,Half-Yearly,English,30.5,40,2,"Good, but answers are too short. Write complete sentences and follow word limits."
+S03,Rohan Verma,7,Half-Yearly,English,27.0,40,2,Good ideas. Use full stops and capital letters. Spelling is improving.
+S04,Ananya Iyer,7,Half-Yearly,English,38,40,4,A delight to read. Watch the word limit in the diary.
+S05,Kabir Singh,7,Half-Yearly,English,14.5,40,2,"You are trying, keep it up. Learn the notice and diary formats. Attempt all questions."
+S06,Meera Joshi,7,Half-Yearly,English,28.0,40,3,Neat and correct grammar. Read literature questions carefully; don't write everything you know.
+S07,Arjun Reddy,7,Half-Yearly,English,26.5,40,2,You know the answers but could not finish the paper. Plan your time: long answers first?
+S08,Sneha Patil,7,Half-Yearly,English,31.0,40,3,Good effort. Revise the present perfect tense and use articles.
+S09,Vihaan Gupta,7,Half-Yearly,English,8.0,40,2,Try to write full answers. We will practise in the remedial class.
+S10,Ishita Banerjee,7,Half-Yearly,English,34.5,40,3,Rich language! But stick to word limits and manage your time.
+S01,Aarav Sharma,7,Half-Yearly,Science,38.5,40,3,Excellent! Mention all observations in activities.
+S02,Priya Nair,7,Half-Yearly,Science,29.5,40,2,"You know the concepts, but explain WHY. Long answers need detail."
+S03,Rohan Verma,7,Half-Yearly,Science,27.0,40,2,Good understanding! Write in proper sentences and learn spellings of terms.
+S04,Ananya Iyer,7,Half-Yearly,Science,32.0,40,3,Good. Revise sea and land breeze and anaerobic respiration in yeast.
+S05,Kabir Singh,7,Half-Yearly,Science,13.0,40,1,Learn the important terms. Write full sentences in correct grammar.
+S06,Meera Joshi,7,Half-Yearly,Science,29.5,40,3,Definitions are excellent. Practise 'why' questions: explain the reason.
+S07,Arjun Reddy,7,Half-Yearly,Science,24.5,40,1,Good knowledge but incomplete paper. Avoid symbols and short forms in answers.
+S08,Sneha Patil,7,Half-Yearly,Science,33.0,40,3,Very good science. Finish the last answer and check grammar.
+S09,Vihaan Gupta,7,Half-Yearly,Science,5.0,40,1,Learn the key words. Come to the remedial class.
+S10,Ishita Banerjee,7,Half-Yearly,Science,33.5,40,3,Very good concepts. Cut the stories and finish all questions.
+S01,Aarav Sharma,7,Half-Yearly,Maths,39.5,40,2,Excellent paper! Write the final statement in word problems.
+S02,Priya Nair,7,Half-Yearly,Maths,31.0,40,2,"Good method, careless slips. Check your answers before submitting."
+S03,Rohan Verma,7,Half-Yearly,Maths,27.5,40,2,"Remember: when a term moves across '=', its sign changes. Check decimal places."
+S04,Ananya Iyer,7,Half-Yearly,Maths,26.0,40,2,Geometry is excellent! Still revise signs and converting mixed fractions.
+S05,Kabir Singh,7,Half-Yearly,Maths,13.5,40,1,Practise decimals and show every step.
+S06,Meera Joshi,7,Half-Yearly,Maths,28,40,2,Very good with sums. Read word problems carefully to choose the operation.
+S07,Arjun Reddy,7,Half-Yearly,Maths,26.0,40,1,Mostly correct answers but steps missing. You lose marks for that.
+S08,Sneha Patil,7,Half-Yearly,Maths,34.0,40,2,"Careful and neat. Check addition, and speed up to finish."
+S09,Vihaan Gupta,7,Half-Yearly,Maths,4.0,40,1,Learn your tables and signs. Remedial class every Thursday.
+S10,Ishita Banerjee,7,Half-Yearly,Maths,34,40,2,Well explained. Same sign mistake again in transposing; please practise.
+S01,Aarav Sharma,7,UT-1,English,19,20,2,Excellent work. Avoid repeating 'very'.
+S02,Priya Nair,7,UT-1,English,16.0,20,2,Good. Read tense clues carefully and write complete answers.
+S03,Rohan Verma,7,UT-1,English,12.5,20,2,Ideas are good. Work on spelling and capital letters. Use full stops instead of 'and'.
+S04,Ananya Iyer,7,UT-1,English,19.0,20,2,Beautifully written! Keep within the word limit.
+S05,Kabir Singh,7,UT-1,English,6.0,20,1,Attempt all questions. Write the correct question number. Practise verb forms.
+S06,Meera Joshi,7,UT-1,English,14.0,20,2,Good grammar. Read the question carefully. Write from your own experience.
+S07,Arjun Reddy,7,UT-1,English,13,20,2,You know the answers. Write neatly and manage your time.
+S08,Sneha Patil,7,UT-1,English,14,20,2,"Good effort. Use articles (a, an, the) and keep one tense."
+S09,Vihaan Gupta,7,UT-1,English,5.0,20,1,Try to write full sentences. Practise b and d. Meet me for extra practice.
+S10,Ishita Banerjee,7,UT-1,English,16.5,20,2,"Lovely vocabulary, but stay on topic and within the word limit."
+S01,Aarav Sharma,7,UT-1,Science,19.0,20,2,Very good. Explain the role of the sun clearly.
+S02,Priya Nair,7,UT-1,Science,15.5,20,1,"Good, but check MCQs and write complete answers."
+S03,Rohan Verma,7,UT-1,Science,13.0,20,2,Learn spellings of scientific words. Explain in proper sentences.
+S04,Ananya Iyer,7,UT-1,Science,16.0,20,2,Well expressed. Revise where bile acts.
+S05,Kabir Singh,7,UT-1,Science,6.5,20,1,Learn the answers and attempt every question.
+S06,Meera Joshi,7,UT-1,Science,12.5,20,2,Read the question carefully. Q6 asked about mouth and stomach.
+S07,Arjun Reddy,7,UT-1,Science,12.5,20,1,"Good knowledge. Write full words, not short forms, and finish the paper."
+S08,Sneha Patil,7,UT-1,Science,16.0,20,2,Good science. Take care of grammar while writing answers.
+S09,Vihaan Gupta,7,UT-1,Science,4.0,20,1,Learn the key words. Come for extra class.
+S10,Ishita Banerjee,7,UT-1,Science,17.0,20,2,Good understanding. Answer only what is asked.
+S01,Aarav Sharma,7,UT-1,Maths,19.5,20,2,Excellent! Always write the unit.
+S02,Priya Nair,7,UT-1,Maths,15.0,20,1,Careless mistakes! Check decimal places and write units.
+S03,Rohan Verma,7,UT-1,Maths,12.5,20,1,Revise addition of fractions and decimal multiplication.
+S04,Ananya Iyer,7,UT-1,Maths,9.5,20,1,Revise rules for signs of integers and converting mixed fractions. Meet me.
+S05,Kabir Singh,7,UT-1,Maths,6.5,20,1,Practise fractions. Show your working.
+S06,Meera Joshi,7,UT-1,Maths,12,20,2,Good at sums. Read word problems carefully: what operation is needed?
+S07,Arjun Reddy,7,UT-1,Maths,13.0,20,1,Show all steps. Steps carry marks!
+S08,Sneha Patil,7,UT-1,Maths,16,20,2,Neat working. Check calculations once more.
+S09,Vihaan Gupta,7,UT-1,Maths,2,20,1,Learn which operation to use. Practise with me after school.
+S10,Ishita Banerjee,7,UT-1,Maths,17,20,2,Good reasoning. Be careful with signs and finish every answer.
+S01,Aarav Sharma,7,UT-2,English,19.5,20,2,Excellent. In exams write 'ABC' instead of your own name in letters.
+S02,Priya Nair,7,UT-2,English,15.5,20,2,Letter needs a subject line. Check 'its' and 'it's'.
+S03,Rohan Verma,7,UT-2,English,13.0,20,2,Better spellings than last time! Keep practising. Use capital letters.
+S04,Ananya Iyer,7,UT-2,English,19,20,3,Superb letter and answers. Keep it up!
+S05,Kabir Singh,7,UT-2,English,7.0,20,2,"Good, you attempted more questions this time. Learn the letter format."
+S06,Meera Joshi,7,UT-2,English,14.0,20,2,Good format. Answer exactly what is asked; don't retell the story.
+S07,Arjun Reddy,7,UT-2,English,13.5,20,1,Good answers but you didn't finish again. Plan your time.
+S08,Sneha Patil,7,UT-2,English,15.0,20,2,Nice letter. Revise past tense and comparatives.
+S09,Vihaan Gupta,7,UT-2,English,5.0,20,1,Try to write more. Practise b and d with me.
+S10,Ishita Banerjee,7,UT-2,English,16.5,20,2,"Lovely writing, but a letter should be short and to the point."
+S01,Aarav Sharma,7,UT-2,Science,19.5,20,2,Excellent. Check the range of a laboratory thermometer.
+S02,Priya Nair,7,UT-2,Science,15.0,20,1,"Give explanations, not just examples."
+S03,Rohan Verma,7,UT-2,Science,13.5,20,1,Good understanding. Learn the spelling of scientific words.
+S04,Ananya Iyer,7,UT-2,Science,16.0,20,2,Well written. Revise the kink and how radiation travels.
+S05,Kabir Singh,7,UT-2,Science,7.0,20,1,Learn the definitions. Write full sentences.
+S06,Meera Joshi,7,UT-2,Science,14.0,20,2,Definitions are good. Think and apply them to the question.
+S07,Arjun Reddy,7,UT-2,Science,12.5,20,1,Knows the content. Finish all questions and avoid short forms.
+S08,Sneha Patil,7,UT-2,Science,17.0,20,2,Good science! Watch your tenses.
+S09,Vihaan Gupta,7,UT-2,Science,3.5,20,1,Learn the key words. Come for extra class.
+S10,Ishita Banerjee,7,UT-2,Science,17.0,20,2,Good knowledge. Keep answers focused on the question.
+S01,Aarav Sharma,7,UT-2,Maths,19.5,20,2,Excellent! Don't forget to check your answer when asked.
+S02,Priya Nair,7,UT-2,Maths,15.0,20,1,Careless addition. Always do the 'check' and write 'Let'.
+S03,Rohan Verma,7,UT-2,Maths,13.0,20,1,"When you move a number to the other side, its sign changes. Arrange data first."
+S04,Ananya Iyer,7,UT-2,Maths,12.0,20,2,Data handling is good! Revise transposing (change of sign).
+S05,Kabir Singh,7,UT-2,Maths,7,20,1,Show your steps. Range = highest - lowest.
+S06,Meera Joshi,7,UT-2,Maths,14,20,2,Good method. Practise forming equations from word problems.
+S07,Arjun Reddy,7,UT-2,Maths,12,20,1,"Correct answers, but no steps. Steps carry marks!"
+S08,Sneha Patil,7,UT-2,Maths,16.5,20,2,"Neat, careful work. Speed up a little to finish."
+S09,Vihaan Gupta,7,UT-2,Maths,3,20,1,"Learn mean, median and mode. Come for extra practice."
+S10,Ishita Banerjee,7,UT-2,Maths,17.0,20,2,Good explanations. Careful with signs when transposing.
+S01,Aarav Sharma,7,UT-3,English,19.5,20,2,Excellent story with a lovely twist!
+S02,Priya Nair,7,UT-3,English,16.0,20,2,Good. Read prepositions of time carefully. Stories need more detail.
+S03,Rohan Verma,7,UT-3,English,15.5,20,2,Nice imagination! Watch spelling and punctuation.
+S04,Ananya Iyer,7,UT-3,English,19.5,20,2,Beautifully written story. Well done!
+S05,Kabir Singh,7,UT-3,English,8.0,20,1,Good effort. Write the story with a title and more sentences.
+S06,Meera Joshi,7,UT-3,English,13.5,20,2,Correct grammar. Use your own imagination in stories.
+S07,Arjun Reddy,7,UT-3,English,13.5,20,1,Nice ideas. Finish your story and the last answer!
+S08,Sneha Patil,7,UT-3,English,17.5,20,2,Good story. Use the past tense throughout.
+S09,Vihaan Gupta,7,UT-3,English,4.5,20,1,Write more sentences. Good try with prepositions!
+S10,Ishita Banerjee,7,UT-3,English,18.0,20,2,Imaginative! But the story should be within 100 words.
+S01,Aarav Sharma,7,UT-3,Science,19.5,20,2,Excellent work!
+S02,Priya Nair,7,UT-3,Science,15.5,20,1,Good. Give examples where asked.
+S03,Rohan Verma,7,UT-3,Science,14.5,20,1,Good understanding. Learn the spellings of terms.
+S04,Ananya Iyer,7,UT-3,Science,18,20,2,Very good. Revise the definition of pollination.
+S05,Kabir Singh,7,UT-3,Science,7.0,20,1,Learn the answers. Try every question.
+S06,Meera Joshi,7,UT-3,Science,16,20,2,Good definitions. Q7 asks WHY; think and answer.
+S07,Arjun Reddy,7,UT-3,Science,15.0,20,1,"Good knowledge. Explain, don't just list. Finish the paper."
+S08,Sneha Patil,7,UT-3,Science,18,20,2,Very good! Mind your grammar.
+S09,Vihaan Gupta,7,UT-3,Science,2.5,20,1,Learn key words with me in remedial class.
+S10,Ishita Banerjee,7,UT-3,Science,19.0,20,2,"Good, but keep answers to the point."
+S01,Aarav Sharma,7,UT-3,Maths,20,20,1,Perfect! Keep it up.
+S02,Priya Nair,7,UT-3,Maths,17.0,20,1,Careless in Q5. Write Rs and % with answers.
+S03,Rohan Verma,7,UT-3,Maths,15.5,20,1,Good! Remember profit % is calculated on CP.
+S04,Ananya Iyer,7,UT-3,Maths,15.5,20,1,Good progress! Remember: percentage change and profit % are on the original/cost price.
+S05,Kabir Singh,7,UT-3,Maths,7.0,20,1,Good try! Learn the SI formula.
+S06,Meera Joshi,7,UT-3,Maths,15.5,20,1,Good with formulas. Read word problems carefully.
+S07,Arjun Reddy,7,UT-3,Maths,13,20,1,"Correct, but show steps! Finish Q7."
+S08,Sneha Patil,7,UT-3,Maths,18.5,20,2,Neat work. Check your multiplication.
+S09,Vihaan Gupta,7,UT-3,Maths,3.5,20,1,Practise percentages with me after school.
+S10,Ishita Banerjee,7,UT-3,Maths,19,20,1,Very good. Read each option carefully.
+S01,Aarav Sharma,7,UT-4,English,20,20,2,"Excellent, as always."
+S02,Priya Nair,7,UT-4,English,16.0,20,1,Good. Your message needs a date and time.
+S03,Rohan Verma,7,UT-4,English,16.0,20,2,Well done! Spellings are much better. Keep going.
+S04,Ananya Iyer,7,UT-4,English,20,20,2,"Excellent message, crisp and complete."
+S05,Kabir Singh,7,UT-4,English,8.5,20,1,Better than before! Learn the message format.
+S06,Meera Joshi,7,UT-4,English,17.5,20,2,Good grammar. Answer the second part of Q6.
+S07,Arjun Reddy,7,UT-4,English,16.0,20,1,"Good, and you finished! Keep it up."
+S08,Sneha Patil,7,UT-4,English,17.0,20,2,Good message! Revise subject-verb agreement.
+S09,Vihaan Gupta,7,UT-4,English,6.0,20,1,Good try. Practise writing full sentences.
+S10,Ishita Banerjee,7,UT-4,English,18.5,20,2,"Good, but a message must be brief!"
+S01,Aarav Sharma,7,UT-4,Science,20,20,2,Excellent!
+S02,Priya Nair,7,UT-4,Science,16.0,20,1,Good. Explain the AMBULANCE reason fully.
+S03,Rohan Verma,7,UT-4,Science,16.0,20,1,Good answers! Write in proper sentences.
+S04,Ananya Iyer,7,UT-4,Science,19,20,2,Very good. Revise the cell symbol.
+S05,Kabir Singh,7,UT-4,Science,6.5,20,1,Learn the answers properly. Good attempt.
+S06,Meera Joshi,7,UT-4,Science,13,20,2,Good definitions. Q5 and Q7 need reasons.
+S07,Arjun Reddy,7,UT-4,Science,17.0,20,1,Good knowledge. Complete sentences please.
+S08,Sneha Patil,7,UT-4,Science,19,20,2,"Very good science, Sneha!"
+S09,Vihaan Gupta,7,UT-4,Science,3,20,1,Good try in MCQs. Write more next time.
+S10,Ishita Banerjee,7,UT-4,Science,18,20,2,Good. Finish Q7 before writing extra facts.
+S01,Aarav Sharma,7,UT-4,Maths,20,20,1,Excellent!
+S02,Priya Nair,7,UT-4,Maths,17.0,20,1,Good. Units! cm vs cm².
+S03,Rohan Verma,7,UT-4,Maths,16.0,20,1,"Good. Remember: area = cm², perimeter = cm."
+S04,Ananya Iyer,7,UT-4,Maths,17,20,2,Very good in mensuration. Signs in rational numbers need care.
+S05,Kabir Singh,7,UT-4,Maths,5.5,20,1,Good try in Q6! Learn formulas of area.
+S06,Meera Joshi,7,UT-4,Maths,13.5,20,1,Formulas are strong. Think about what the wire's length means in Q7.
+S07,Arjun Reddy,7,UT-4,Maths,14.5,20,1,"Answers right, steps missing. You finished, well done!"
+S08,Sneha Patil,7,UT-4,Maths,19,20,2,"Neat and correct. Well done, Sneha!"
+S09,Vihaan Gupta,7,UT-4,Maths,2.5,20,1,Learn formulas with me. Good that you tried Q6.
+S10,Ishita Banerjee,7,UT-4,Maths,19,20,1,Very good. Watch the sign in standard form.
+S01,Aarav Sharma,8,Final,English,40,40,3,"Outstanding year, Aarav. Promoted to Class IX."
+S02,Priya Nair,8,Final,English,31.0,40,2,"Good year, Priya! You've become more careful. Write longer answers in literature."
+S03,Rohan Verma,8,Final,English,30.0,40,3,"Big improvement this year, Rohan! Your story was lovely."
+S04,Ananya Iyer,8,Final,English,39.5,40,4,"A brilliant year, Ananya."
+S05,Kabir Singh,8,Final,English,13.5,40,2,"You have tried hard this year, Kabir. Keep practising."
+S06,Meera Joshi,8,Final,English,26.0,40,3,"Very good grammar, Meera. Next year, practise creative writing and literature answers in your own words."
+S07,Arjun Reddy,8,Final,English,26.5,40,2,"Good year, Arjun. Work on finishing the paper and writing in full sentences."
+S08,Sneha Patil,8,Final,English,38.5,40,3,"A wonderful year, Sneha! Your English has improved remarkably."
+S09,Vihaan Gupta,8,Final,English,8.0,40,2,"You tried more this year, Vihaan. Keep going!"
+S10,Ishita Banerjee,8,Final,English,39,40,3,"Superb year, Ishita. You're learning to be concise!"
+S01,Aarav Sharma,8,Final,Science,40,40,3,"Excellent year in Science, Aarav!"
+S02,Priya Nair,8,Final,Science,33.5,40,2,"Very good year, Priya."
+S03,Rohan Verma,8,Final,Science,34.0,40,2,"Great progress this year, Rohan!"
+S04,Ananya Iyer,8,Final,Science,38.5,40,3,"An excellent year, Ananya."
+S05,Kabir Singh,8,Final,Science,11.5,40,1,"Kabir, you have attempted more questions this year. Keep it up!"
+S06,Meera Joshi,8,Final,Science,30.0,40,2,"Strong recall, Meera. Focus on what each question is asking."
+S07,Arjun Reddy,8,Final,Science,29.5,40,1,"You know your Science well, Arjun. Long answers need planning."
+S08,Sneha Patil,8,Final,Science,39,40,3,"Excellent, Sneha. Science is your strength."
+S09,Vihaan Gupta,8,Final,Science,6.0,40,1,"Vihaan, small steps of progress this year. Keep it up!"
+S10,Ishita Banerjee,8,Final,Science,40,40,2,"Excellent year, Ishita!"
+S01,Aarav Sharma,8,Final,Maths,40,40,2,Perfect score! Excellent year.
+S02,Priya Nair,8,Final,Maths,35.0,40,2,"Super year, Priya. Hardly any careless errors now!"
+S03,Rohan Verma,8,Final,Maths,31.5,40,2,"Good progress, Rohan. Careful with negative signs."
+S04,Ananya Iyer,8,Final,Maths,31.0,40,2,"Big improvement in Maths this year, Ananya! Factorisation needs more practice."
+S05,Kabir Singh,8,Final,Maths,9.5,40,1,"Kabir, you've improved in direct sums. Practise algebra."
+S06,Meera Joshi,8,Final,Maths,28.5,40,2,"Very good with standard questions, Meera. Word problems need thought."
+S07,Arjun Reddy,8,Final,Maths,27.0,40,1,"Good, Arjun. Steps matter, and finish the paper!"
+S08,Sneha Patil,8,Final,Maths,40,40,3,"A perfect year in Maths, Sneha. Very neat work!"
+S09,Vihaan Gupta,8,Final,Maths,4,40,1,"Keep practising basics in the holidays, Vihaan."
+S10,Ishita Banerjee,8,Final,Maths,40,40,2,"Excellent, Ishita! Signs were all correct this time."
+S01,Aarav Sharma,8,Half-Yearly,English,40,40,4,"Excellent paper, Aarav."
+S02,Priya Nair,8,Half-Yearly,English,31.0,40,2,Good. Your letter needs more detail.
+S03,Rohan Verma,8,Half-Yearly,English,29.5,40,3,"Good effort, Rohan. Break long sentences with full stops."
+S04,Ananya Iyer,8,Half-Yearly,English,39.5,40,5,"Outstanding answers, Ananya."
+S05,Kabir Singh,8,Half-Yearly,English,13.0,40,2,"Better effort, Kabir. Learn the formats."
+S06,Meera Joshi,8,Half-Yearly,English,31.5,40,3,Good grammar and format. Answer the question that is asked.
+S07,Arjun Reddy,8,Half-Yearly,English,26.0,40,2,"You know the stories well, Arjun. Again you could not finish."
+S08,Sneha Patil,8,Half-Yearly,English,35.5,40,4,"Very good paper, Sneha. Your grammar has improved a lot."
+S09,Vihaan Gupta,8,Half-Yearly,English,7.5,40,2,"Vihaan, good to see you attempt more questions."
+S10,Ishita Banerjee,8,Half-Yearly,English,35.5,40,4,Rich writing! Try to be crisp and finish on time.
+S01,Aarav Sharma,8,Half-Yearly,Science,40,40,3,"Excellent, Aarav!"
+S02,Priya Nair,8,Half-Yearly,Science,32.5,40,2,Good. Develop answers with explanation.
+S03,Rohan Verma,8,Half-Yearly,Science,33.5,40,2,"Good knowledge, Rohan. Improve your sentences."
+S04,Ananya Iyer,8,Half-Yearly,Science,40,40,3,"Very good, Ananya."
+S05,Kabir Singh,8,Half-Yearly,Science,13.0,40,1,"Keep trying, Kabir. Learn definitions."
+S06,Meera Joshi,8,Half-Yearly,Science,32.5,40,2,"Excellent recall, Meera. Practise reasoning questions."
+S07,Arjun Reddy,8,Half-Yearly,Science,29,40,1,"Good knowledge, Arjun, but Q9 and Q10 are long answers worth 12 marks. Plan time!"
+S08,Sneha Patil,8,Half-Yearly,Science,38,40,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,8,Half-Yearly,Science,5.0,40,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,8,Half-Yearly,Science,36,40,2,Very good. Time management needed for long answers.
+S01,Aarav Sharma,8,Half-Yearly,Maths,40,40,2,Excellent!
+S02,Priya Nair,8,Half-Yearly,Maths,35.5,40,2,"Very good, Priya. Carelessness is reducing!"
+S03,Rohan Verma,8,Half-Yearly,Maths,32.0,40,2,Good work. Practise word problems on digits.
+S04,Ananya Iyer,8,Half-Yearly,Maths,29.5,40,2,Geometry and data are excellent. Algebra needs practice: forming equations.
+S05,Kabir Singh,8,Half-Yearly,Maths,8.0,40,2,Good effort. Learn the basic formulas.
+S06,Meera Joshi,8,Half-Yearly,Maths,29,40,2,Strong in standard sums. Practise forming equations from words.
+S07,Arjun Reddy,8,Half-Yearly,Maths,28.0,40,1,"Correct answers, but you skipped steps and did not finish Q10."
+S08,Sneha Patil,8,Half-Yearly,Maths,36,40,3,"Excellent and very neat, Sneha!"
+S09,Vihaan Gupta,8,Half-Yearly,Maths,4.0,40,1,"We'll work on basics together, Vihaan."
+S10,Ishita Banerjee,8,Half-Yearly,Maths,37,40,2,"Very good reasoning, Ishita!"
+S01,Aarav Sharma,8,UT-1,English,20,20,2,Excellent start to Class VIII!
+S02,Priya Nair,8,UT-1,English,15.5,20,2,Good. Remember to change 'tomorrow' in reported speech.
+S03,Rohan Verma,8,UT-1,English,14.5,20,2,Good letter! Use full stops to break long sentences.
+S04,Ananya Iyer,8,UT-1,English,20,20,2,"Superb letter, Ananya."
+S05,Kabir Singh,8,UT-1,English,7.0,20,1,"Good try, Kabir. Learn the rules of reported speech."
+S06,Meera Joshi,8,UT-1,English,13.5,20,2,Good grammar. Make your letter personal and lively.
+S07,Arjun Reddy,8,UT-1,English,15.0,20,2,Good answers. Write full sentences and finish the paper.
+S08,Sneha Patil,8,UT-1,English,19.0,20,2,"Your grammar is improving well, Sneha. Lovely letter."
+S09,Vihaan Gupta,8,UT-1,English,4.0,20,1,"Vihaan, you wrote more this time. Well done! Keep practising."
+S10,Ishita Banerjee,8,UT-1,English,18.5,20,2,"Vivid letter, Ishita! Keep to the word limit."
+S01,Aarav Sharma,8,UT-1,Science,20,20,2,Excellent!
+S02,Priya Nair,8,UT-1,Science,16.5,20,1,Good. Write three points when asked.
+S03,Rohan Verma,8,UT-1,Science,15.0,20,1,Good! Learn spellings of scientific names.
+S04,Ananya Iyer,8,UT-1,Science,19,20,2,"Very good, Ananya."
+S05,Kabir Singh,8,UT-1,Science,6.5,20,1,Learn the textbook answers. Good try in MCQs.
+S06,Meera Joshi,8,UT-1,Science,17.0,20,2,Good knowledge. Remember the correct order of steps.
+S07,Arjun Reddy,8,UT-1,Science,14.0,20,1,"Good knowledge but finish the paper, Arjun."
+S08,Sneha Patil,8,UT-1,Science,19.5,20,2,"Very good, Sneha!"
+S09,Vihaan Gupta,8,UT-1,Science,4.0,20,1,Learn the key words with me.
+S10,Ishita Banerjee,8,UT-1,Science,19,20,2,Very good. Keep extra facts for the end.
+S01,Aarav Sharma,8,UT-1,Maths,20,20,2,Excellent!
+S02,Priya Nair,8,UT-1,Maths,18.0,20,1,Much more careful this time! Well done.
+S03,Rohan Verma,8,UT-1,Maths,15.5,20,1,Good! Careful when cross-multiplying.
+S04,Ananya Iyer,8,UT-1,Maths,15,20,2,Signs are much better now! Practise cross-multiplication.
+S05,Kabir Singh,8,UT-1,Maths,3.5,20,1,"Good attempt, Kabir. Practise equations daily."
+S06,Meera Joshi,8,UT-1,Maths,16.5,20,1,"Very good, Meera. Practise age problems."
+S07,Arjun Reddy,8,UT-1,Maths,15.5,20,1,Correct but show steps. Finish Q7!
+S08,Sneha Patil,8,UT-1,Maths,19,20,2,"Neat, careful work. Very good!"
+S09,Vihaan Gupta,8,UT-1,Maths,2,20,1,"Good try, Vihaan. Let's practise equations together."
+S10,Ishita Banerjee,8,UT-1,Maths,19,20,2,"Very good, Ishita. Check your rational numbers lie between the given values."
+S01,Aarav Sharma,8,UT-2,English,20,20,2,Excellent article!
+S02,Priya Nair,8,UT-2,English,16.0,20,1,Good. Your article needs more ideas.
+S03,Rohan Verma,8,UT-2,English,15.0,20,2,Good article ideas. Use capital letters and shorter sentences.
+S04,Ananya Iyer,8,UT-2,English,20,20,2,"A thoughtful, well-crafted article."
+S05,Kabir Singh,8,UT-2,English,7.5,20,1,Good effort. Learn passive voice rules.
+S06,Meera Joshi,8,UT-2,English,15.0,20,2,"Neat grammar. Article needs your own ideas, not memorised lines."
+S07,Arjun Reddy,8,UT-2,English,14.5,20,1,"Good, but complete the last answer and avoid abbreviations."
+S08,Sneha Patil,8,UT-2,English,19.0,20,2,"Very good article, Sneha. Grammar is much better!"
+S09,Vihaan Gupta,8,UT-2,English,4,20,1,"Good that you tried the article, Vihaan!"
+S10,Ishita Banerjee,8,UT-2,English,19,20,2,"Eloquent, Ishita, but stick to 120 words."
+S01,Aarav Sharma,8,UT-2,Science,19.5,20,2,Excellent!
+S02,Priya Nair,8,UT-2,Science,15,20,1,Good. Give examples where asked.
+S03,Rohan Verma,8,UT-2,Science,14.5,20,1,Good answers. Improve sentence structure.
+S04,Ananya Iyer,8,UT-2,Science,19,20,2,"Very good, Ananya!"
+S05,Kabir Singh,8,UT-2,Science,5.0,20,1,Learn properties of metals. Good try.
+S06,Meera Joshi,8,UT-2,Science,14.5,20,2,"Very good definitions, Meera. Explain the observations in Q5."
+S07,Arjun Reddy,8,UT-2,Science,15,20,1,Good knowledge. Finish the last question!
+S08,Sneha Patil,8,UT-2,Science,19.5,20,2,"Excellent science, Sneha."
+S09,Vihaan Gupta,8,UT-2,Science,3.0,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,8,UT-2,Science,18.5,20,2,"Very good, Ishita."
+S01,Aarav Sharma,8,UT-2,Maths,20,20,2,Perfect!
+S02,Priya Nair,8,UT-2,Maths,16.5,20,1,Very good! Much fewer careless mistakes.
+S03,Rohan Verma,8,UT-2,Maths,16,20,1,Good. Read Q7 carefully: 'extra plants needed'.
+S04,Ananya Iyer,8,UT-2,Maths,20,20,2,"Very good, Ananya. Your maths has really improved!"
+S05,Kabir Singh,8,UT-2,Maths,2,20,1,"Learn squares up to 30, Kabir."
+S06,Meera Joshi,8,UT-2,Maths,17,20,2,Excellent method. Think about what Q7 is asking.
+S07,Arjun Reddy,8,UT-2,Maths,15.0,20,1,Correct answers. Show long division steps.
+S08,Sneha Patil,8,UT-2,Maths,20,20,2,Excellent and neat!
+S09,Vihaan Gupta,8,UT-2,Maths,1.5,20,1,We will practise squares together.
+S10,Ishita Banerjee,8,UT-2,Maths,19,20,1,"Very good, Ishita. Practise units digits of squares."
+S01,Aarav Sharma,8,UT-3,English,20,20,2,A powerful speech. Excellent!
+S02,Priya Nair,8,UT-3,English,16.5,20,1,Good. A speech should have a greeting and a closing line.
+S03,Rohan Verma,8,UT-3,English,16.5,20,2,"Good speech ideas, Rohan! Use full stops."
+S04,Ananya Iyer,8,UT-3,English,20,20,2,"A well-structured, persuasive speech."
+S05,Kabir Singh,8,UT-3,English,7.5,20,1,"Good try, Kabir."
+S06,Meera Joshi,8,UT-3,English,13,20,2,Good grammar. Make speeches lively with your own ideas.
+S07,Arjun Reddy,8,UT-3,English,15.5,20,1,"Good speech, Arjun. Complete your answers."
+S08,Sneha Patil,8,UT-3,English,19.0,20,2,"Very good speech, Sneha!"
+S09,Vihaan Gupta,8,UT-3,English,6,20,1,"Good, Vihaan. Try to write in sentences."
+S10,Ishita Banerjee,8,UT-3,English,19,20,2,"Inspiring speech, but keep it within 120 words."
+S01,Aarav Sharma,8,UT-3,Science,20,20,2,Excellent!
+S02,Priya Nair,8,UT-3,Science,17.0,20,1,Good. Explain the differences fully.
+S03,Rohan Verma,8,UT-3,Science,15.0,20,1,Good answers. Watch your spellings.
+S04,Ananya Iyer,8,UT-3,Science,20,20,2,"Very good, Ananya."
+S05,Kabir Singh,8,UT-3,Science,6.5,20,1,"Learn definitions, Kabir."
+S06,Meera Joshi,8,UT-3,Science,17.5,20,2,"Excellent definitions, Meera."
+S07,Arjun Reddy,8,UT-3,Science,15,20,1,"Good, Arjun. Finish all answers."
+S08,Sneha Patil,8,UT-3,Science,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,8,UT-3,Science,4,20,1,"Keep going, Vihaan."
+S10,Ishita Banerjee,8,UT-3,Science,20,20,2,"Very good, Ishita. Nicely concise this time!"
+S01,Aarav Sharma,8,UT-3,Maths,20,20,2,Perfect!
+S02,Priya Nair,8,UT-3,Maths,18.5,20,1,Very good! You are writing units now.
+S03,Rohan Verma,8,UT-3,Maths,13.0,20,1,Good! Careful with signs when removing brackets.
+S04,Ananya Iyer,8,UT-3,Maths,12.0,20,1,Commercial maths is very good. Practise identities daily.
+S05,Kabir Singh,8,UT-3,Maths,4.0,20,1,"Learn the three identities, Kabir."
+S06,Meera Joshi,8,UT-3,Maths,18.5,20,2,Very good with identities. Read Q5 carefully.
+S07,Arjun Reddy,8,UT-3,Maths,13.5,20,1,"Correct, but too few steps."
+S08,Sneha Patil,8,UT-3,Maths,20,20,2,Excellent and very neat!
+S09,Vihaan Gupta,8,UT-3,Maths,1,20,1,"Practise with me, Vihaan."
+S10,Ishita Banerjee,8,UT-3,Maths,20,20,1,"Very good, Ishita. Signs were perfect this time!"
+S01,Aarav Sharma,8,UT-4,English,20,20,2,"Excellent report, well structured."
+S02,Priya Nair,8,UT-4,English,14.0,20,1,Good. A report needs more details.
+S03,Rohan Verma,8,UT-4,English,15.5,20,2,"Good report, Rohan. Watch long sentences."
+S04,Ananya Iyer,8,UT-4,English,20,20,2,"A polished, magazine-ready report."
+S05,Kabir Singh,8,UT-4,English,6.0,20,1,"Learn the format of a report, Kabir."
+S06,Meera Joshi,8,UT-4,English,14.5,20,2,Good grammar. Write the report with real details.
+S07,Arjun Reddy,8,UT-4,English,15.5,20,1,Good report! But finish Q6.
+S08,Sneha Patil,8,UT-4,English,18.5,20,2,"Very good report, Sneha!"
+S09,Vihaan Gupta,8,UT-4,English,5.0,20,1,"Good try, Vihaan."
+S10,Ishita Banerjee,8,UT-4,English,20,20,2,"Lovely report, and nearly within the word limit. Improving!"
+S01,Aarav Sharma,8,UT-4,Science,20,20,2,Excellent!
+S02,Priya Nair,8,UT-4,Science,17.5,20,1,Good. Explain answers fully.
+S03,Rohan Verma,8,UT-4,Science,16.0,20,1,"Good, Rohan."
+S04,Ananya Iyer,8,UT-4,Science,20,20,2,"Very good, Ananya."
+S05,Kabir Singh,8,UT-4,Science,5.5,20,1,Good attempt at MCQs. Learn the reasons.
+S06,Meera Joshi,8,UT-4,Science,15.0,20,1,Good definitions. Apply your knowledge in Q3 and Q7.
+S07,Arjun Reddy,8,UT-4,Science,18.5,20,1,"Good knowledge, Arjun. You finished this time, well done!"
+S08,Sneha Patil,8,UT-4,Science,20,20,2,Excellent work!
+S09,Vihaan Gupta,8,UT-4,Science,3,20,1,"Learn key terms, Vihaan."
+S10,Ishita Banerjee,8,UT-4,Science,20,20,2,"Excellent and concise, Ishita!"
+S01,Aarav Sharma,8,UT-4,Maths,20,20,1,Excellent!
+S02,Priya Nair,8,UT-4,Maths,18.0,20,1,Very good. Write units in every answer.
+S03,Rohan Verma,8,UT-4,Maths,14,20,1,Good! Learn the rules of negative exponents.
+S04,Ananya Iyer,8,UT-4,Maths,15.5,20,1,Mensuration is excellent! Exponents need more practice.
+S05,Kabir Singh,8,UT-4,Maths,3.5,20,1,"Learn formulas of volume and area, Kabir."
+S06,Meera Joshi,8,UT-4,Maths,19,20,2,"Very good, Meera!"
+S07,Arjun Reddy,8,UT-4,Maths,14.0,20,1,Correct answers; show the formula.
+S08,Sneha Patil,8,UT-4,Maths,20,20,2,"Excellent, neat working."
+S09,Vihaan Gupta,8,UT-4,Maths,1,20,1,"Good try, Vihaan."
+S10,Ishita Banerjee,8,UT-4,Maths,20,20,1,"Excellent, Ishita!"
+S01,Aarav Sharma,9,Final,English,40,40,4,"A brilliant year, Aarav. Promoted to Class X."
+S02,Priya Nair,9,Final,English,31,40,2,"Good year, Priya. Your answers are complete but could be fuller."
+S03,Rohan Verma,9,Final,English,34.0,40,3,"Wonderful progress over three years, Rohan! Keep it up in Class X."
+S04,Ananya Iyer,9,Final,English,39.5,40,4,"Three years of exceptional writing, Ananya. Well done!"
+S05,Kabir Singh,9,Final,English,18.5,40,2,"Kabir, you have improved steadily and attempted every question this year. Well done!"
+S06,Meera Joshi,9,Final,English,25.5,40,2,"Very good grammar, Meera. Practise expressing ideas in your own words in Class X."
+S07,Arjun Reddy,9,Final,English,35.5,40,3,"What a turnaround this year, Arjun: you now finish every paper! Keep working on neatness."
+S08,Sneha Patil,9,Final,English,40,40,4,"An outstanding year, Sneha. Your English has transformed since Class VII!"
+S09,Vihaan Gupta,9,Final,English,11.0,40,2,"Vihaan, you have made steady progress. Fewer b/d mix-ups and longer answers. Keep going!"
+S10,Ishita Banerjee,9,Final,English,40,40,3,"Ishita, you've mastered concise, elegant writing. A superb journey from Class VII!"
+S01,Aarav Sharma,9,Final,Science,40,40,3,"Excellent year in Science, Aarav!"
+S02,Priya Nair,9,Final,Science,34.0,40,2,"Very good year, Priya. You now write units consistently!"
+S03,Rohan Verma,9,Final,Science,33.5,40,2,"Very good progress, Rohan!"
+S04,Ananya Iyer,9,Final,Science,40,40,3,"Excellent, Ananya!"
+S05,Kabir Singh,9,Final,Science,16.5,40,1,"Kabir, steady progress this year. Keep it up in Class X!"
+S06,Meera Joshi,9,Final,Science,27.5,40,3,"Very good knowledge, Meera. Keep applying it to new questions."
+S07,Arjun Reddy,9,Final,Science,38,40,2,"Arjun, finishing every paper this year shows real growth. Excellent!"
+S08,Sneha Patil,9,Final,Science,40,40,3,"A perfect finish to Class IX, Sneha!"
+S09,Vihaan Gupta,9,Final,Science,8,40,1,"Vihaan, you attempted more this year. Keep working with your remedial teacher."
+S10,Ishita Banerjee,9,Final,Science,40,40,3,"Outstanding, Ishita. Precise and complete!"
+S01,Aarav Sharma,9,Final,Maths,40,40,2,"A perfect finish, Aarav!"
+S02,Priya Nair,9,Final,Maths,35.5,40,2,"Excellent year, Priya. You've become precise and careful!"
+S03,Rohan Verma,9,Final,Maths,30.0,40,2,"Good progress, Rohan. Practise identities and proofs for Class X."
+S04,Ananya Iyer,9,Final,Maths,36.5,40,3,"Big growth since Class VII, Ananya! Geometry is excellent; keep polishing algebra."
+S05,Kabir Singh,9,Final,Maths,16.5,40,2,"Kabir, you attempted much more this year. Keep practising for Class X."
+S06,Meera Joshi,9,Final,Maths,34,40,2,"Very strong in standard problems, Meera. Work on reasoning questions in Class X."
+S07,Arjun Reddy,9,Final,Maths,37.0,40,1,"Great work this year, Arjun! You finish papers now. Show more steps in Class X."
+S08,Sneha Patil,9,Final,Maths,40,40,3,"A flawless year, Sneha. Wonderful!"
+S09,Vihaan Gupta,9,Final,Maths,7,40,1,"Vihaan, keep practising basics. You have shown effort this year."
+S10,Ishita Banerjee,9,Final,Maths,40,40,2,"A perfect paper to end Class IX, Ishita. Brilliant!"
+S01,Aarav Sharma,9,Half-Yearly,English,40,40,4,"Outstanding, Aarav."
+S02,Priya Nair,9,Half-Yearly,English,31.0,40,2,"Good, Priya. Develop your letter and literature answers."
+S03,Rohan Verma,9,Half-Yearly,English,34.0,40,3,"Very good, Rohan! Your writing has really improved."
+S04,Ananya Iyer,9,Half-Yearly,English,40,40,4,"Excellent, Ananya."
+S05,Kabir Singh,9,Half-Yearly,English,15.5,40,2,"Good, Kabir. You attempted every question this time!"
+S06,Meera Joshi,9,Half-Yearly,English,24.5,40,3,"Very good grammar, Meera. Literature answers must be explained."
+S07,Arjun Reddy,9,Half-Yearly,English,35.0,40,3,"Very well done, Arjun! You finished the paper this time. Neatness next!"
+S08,Sneha Patil,9,Half-Yearly,English,40,40,4,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,Half-Yearly,English,8.5,40,2,"Vihaan, you wrote more this time. Keep it up!"
+S10,Ishita Banerjee,9,Half-Yearly,English,40,40,3,"Superb, Ishita. Concise, elegant writing!"
+S01,Aarav Sharma,9,Half-Yearly,Science,40,40,3,"Excellent, Aarav."
+S02,Priya Nair,9,Half-Yearly,Science,33.5,40,2,"Good, Priya."
+S03,Rohan Verma,9,Half-Yearly,Science,32.0,40,2,"Good, Rohan."
+S04,Ananya Iyer,9,Half-Yearly,Science,40,40,3,"Excellent, Ananya."
+S05,Kabir Singh,9,Half-Yearly,Science,14.0,40,1,"Good effort, Kabir."
+S06,Meera Joshi,9,Half-Yearly,Science,31.5,40,3,"Very good knowledge, Meera. Read each question carefully."
+S07,Arjun Reddy,9,Half-Yearly,Science,38.5,40,2,"Very good, Arjun! Complete paper."
+S08,Sneha Patil,9,Half-Yearly,Science,40,40,3,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,Half-Yearly,Science,6.0,40,1,"Small progress, Vihaan. Keep at it."
+S10,Ishita Banerjee,9,Half-Yearly,Science,40,40,2,"Excellent, Ishita!"
+S01,Aarav Sharma,9,Half-Yearly,Maths,40,40,3,Excellent!
+S02,Priya Nair,9,Half-Yearly,Maths,34.5,40,2,"Very good, Priya. Write 'Given/To prove' in proofs."
+S03,Rohan Verma,9,Half-Yearly,Maths,29.5,40,2,"Good, Rohan. Practise proofs and middle-term splitting."
+S04,Ananya Iyer,9,Half-Yearly,Maths,32.0,40,3,Geometry is excellent! Algebra (polynomials) needs regular practice.
+S05,Kabir Singh,9,Half-Yearly,Maths,10.5,40,1,"Keep trying, Kabir. You attempted more this time."
+S06,Meera Joshi,9,Half-Yearly,Maths,29.5,40,2,"Very good algebra, Meera. Learn how to write proofs in your own steps."
+S07,Arjun Reddy,9,Half-Yearly,Maths,35.0,40,1,"Very good, Arjun! You finished. Show steps in proofs."
+S08,Sneha Patil,9,Half-Yearly,Maths,40,40,3,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,Half-Yearly,Maths,5.5,40,1,"Vihaan, practise basic algebra with me."
+S10,Ishita Banerjee,9,Half-Yearly,Maths,40,40,2,"Excellent, Ishita!"
+S01,Aarav Sharma,9,UT-1,English,20,20,2,"Excellent start to Class IX, Aarav."
+S02,Priya Nair,9,UT-1,English,16.5,20,1,"Good, Priya. Add examples in descriptive writing."
+S03,Rohan Verma,9,UT-1,English,17.5,20,2,"Very good, Rohan! Your writing is much clearer now."
+S04,Ananya Iyer,9,UT-1,English,20,20,2,A beautiful description. Excellent!
+S05,Kabir Singh,9,UT-1,English,8.0,20,1,"Good, Kabir! You attempted every question."
+S06,Meera Joshi,9,UT-1,English,13.0,20,2,"Good grammar, Meera. Describe with your own observations."
+S07,Arjun Reddy,9,UT-1,English,17,20,1,"Well done, Arjun, you finished the paper! Write in full sentences."
+S08,Sneha Patil,9,UT-1,English,20,20,2,"Very good, Sneha. Lovely description."
+S09,Vihaan Gupta,9,UT-1,English,5.5,20,1,"Vihaan, good effort. Fewer b/d mistakes this time!"
+S10,Ishita Banerjee,9,UT-1,English,20,20,2,Vivid and well within the word limit. Great improvement!
+S01,Aarav Sharma,9,UT-1,Science,20,20,2,Excellent!
+S02,Priya Nair,9,UT-1,Science,17,20,1,Good. Explain answers fully.
+S03,Rohan Verma,9,UT-1,Science,15.5,20,1,"Good work, Rohan."
+S04,Ananya Iyer,9,UT-1,Science,20,20,2,"Very good, Ananya."
+S05,Kabir Singh,9,UT-1,Science,8.0,20,1,"Good, Kabir! You attempted all questions."
+S06,Meera Joshi,9,UT-1,Science,16.0,20,2,Good definitions. Explain the 'why' in Q5.
+S07,Arjun Reddy,9,UT-1,Science,19.0,20,1,"Good, Arjun. Finished in time!"
+S08,Sneha Patil,9,UT-1,Science,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-1,Science,4.0,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,9,UT-1,Science,20,20,2,Excellent and concise!
+S01,Aarav Sharma,9,UT-1,Maths,20,20,2,Excellent!
+S02,Priya Nair,9,UT-1,Maths,18.5,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-1,Maths,14,20,1,"Good, Rohan. Watch the middle term in identities."
+S04,Ananya Iyer,9,UT-1,Maths,14.5,20,2,Number systems are good. Polynomials need practice.
+S05,Kabir Singh,9,UT-1,Maths,7,20,1,"Good try, Kabir. Learn the identities."
+S06,Meera Joshi,9,UT-1,Maths,20,20,2,"Very good, Meera."
+S07,Arjun Reddy,9,UT-1,Maths,15,20,1,Right answers. Show steps!
+S08,Sneha Patil,9,UT-1,Maths,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-1,Maths,1.5,20,1,"Vihaan, let's practise together."
+S10,Ishita Banerjee,9,UT-1,Maths,20,20,1,"Perfect, Ishita!"
+S01,Aarav Sharma,9,UT-2,English,20,20,2,"Excellent, a touching story!"
+S02,Priya Nair,9,UT-2,English,15.5,20,1,"Good, Priya. Your story needs more detail."
+S03,Rohan Verma,9,UT-2,English,17.0,20,2,"Lovely story, Rohan. Good improvement!"
+S04,Ananya Iyer,9,UT-2,English,20,20,2,Beautiful story. Excellent work!
+S05,Kabir Singh,9,UT-2,English,10.0,20,1,"Good, Kabir. You tried every question!"
+S06,Meera Joshi,9,UT-2,English,13.5,20,2,Good grammar. Use your imagination in stories.
+S07,Arjun Reddy,9,UT-2,English,18.5,20,2,"Good story, Arjun! Neater handwriting please."
+S08,Sneha Patil,9,UT-2,English,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-2,English,6,20,1,"Vihaan, you wrote a few full sentences. Well done!"
+S10,Ishita Banerjee,9,UT-2,English,20,20,2,A gem of a story. Concise and moving!
+S01,Aarav Sharma,9,UT-2,Science,20,20,2,Excellent!
+S02,Priya Nair,9,UT-2,Science,18.5,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-2,Science,14.5,20,1,"Good, Rohan. Learn the valency table."
+S04,Ananya Iyer,9,UT-2,Science,20,20,2,"Excellent, Ananya!"
+S05,Kabir Singh,9,UT-2,Science,8.5,20,1,"Keep going, Kabir."
+S06,Meera Joshi,9,UT-2,Science,16.0,20,2,"Good, Meera. Calculate carefully."
+S07,Arjun Reddy,9,UT-2,Science,19.5,20,1,"Very good, Arjun!"
+S08,Sneha Patil,9,UT-2,Science,20,20,2,"Perfect, Sneha!"
+S09,Vihaan Gupta,9,UT-2,Science,3,20,1,"Keep practising, Vihaan."
+S10,Ishita Banerjee,9,UT-2,Science,20,20,1,Excellent!
+S01,Aarav Sharma,9,UT-2,Maths,20,20,2,Perfect!
+S02,Priya Nair,9,UT-2,Maths,19.5,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-2,Maths,15.5,20,1,"Good, Rohan."
+S04,Ananya Iyer,9,UT-2,Maths,13.5,20,2,Coordinates are fine. Practise linear equations in two variables.
+S05,Kabir Singh,9,UT-2,Maths,6.5,20,1,"Keep practising, Kabir."
+S06,Meera Joshi,9,UT-2,Maths,17,20,1,"Very good, Meera. Q7 needed a little more thought."
+S07,Arjun Reddy,9,UT-2,Maths,18.5,20,1,Good. Define your variables!
+S08,Sneha Patil,9,UT-2,Maths,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-2,Maths,3.5,20,1,"Practise with me, Vihaan."
+S10,Ishita Banerjee,9,UT-2,Maths,20,20,1,"Perfect, Ishita!"
+S01,Aarav Sharma,9,UT-3,English,20,20,2,Excellent!
+S02,Priya Nair,9,UT-3,English,16,20,1,"Good, Priya. Add sensory detail to descriptions."
+S03,Rohan Verma,9,UT-3,English,18.0,20,2,"Very good, Rohan!"
+S04,Ananya Iyer,9,UT-3,English,20,20,2,"Exquisite description, Ananya."
+S05,Kabir Singh,9,UT-3,English,9.5,20,1,"Good, Kabir. You attempted all questions!"
+S06,Meera Joshi,9,UT-3,English,13.0,20,2,Good grammar. Describe with your own observations.
+S07,Arjun Reddy,9,UT-3,English,19.0,20,2,"Good, Arjun. Nice description of the football ground!"
+S08,Sneha Patil,9,UT-3,English,20,20,2,"Excellent, Sneha. Very vivid!"
+S09,Vihaan Gupta,9,UT-3,English,7.0,20,1,"Good effort, Vihaan. Your sentences are improving."
+S10,Ishita Banerjee,9,UT-3,English,20,20,2,"Lyrical and precise, Ishita!"
+S01,Aarav Sharma,9,UT-3,Science,20,20,2,Excellent!
+S02,Priya Nair,9,UT-3,Science,18.0,20,1,"Very good, Priya. Units are correct now!"
+S03,Rohan Verma,9,UT-3,Science,15.5,20,1,"Good work, Rohan."
+S04,Ananya Iyer,9,UT-3,Science,20,20,2,"Excellent, Ananya!"
+S05,Kabir Singh,9,UT-3,Science,8.5,20,1,"Good try, Kabir. Learn the formulas."
+S06,Meera Joshi,9,UT-3,Science,14.5,20,2,"Good definitions, Meera. Apply them to explain situations."
+S07,Arjun Reddy,9,UT-3,Science,19.5,20,1,"Excellent, Arjun!"
+S08,Sneha Patil,9,UT-3,Science,20,20,2,"Perfect, Sneha!"
+S09,Vihaan Gupta,9,UT-3,Science,3.5,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,9,UT-3,Science,20,20,1,"Excellent, Ishita!"
+S01,Aarav Sharma,9,UT-3,Maths,20,20,2,Perfect!
+S02,Priya Nair,9,UT-3,Maths,17,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-3,Maths,13.5,20,1,"Good, Rohan. Learn the circle theorems."
+S04,Ananya Iyer,9,UT-3,Maths,19,20,2,"Excellent geometry, Ananya!"
+S05,Kabir Singh,9,UT-3,Maths,6.5,20,1,"Good effort, Kabir."
+S06,Meera Joshi,9,UT-3,Maths,14.5,20,2,"Good, Meera. Practise writing proofs step by step."
+S07,Arjun Reddy,9,UT-3,Maths,16.5,20,1,"Good, Arjun. Write reasons in geometry."
+S08,Sneha Patil,9,UT-3,Maths,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-3,Maths,2,20,1,"Keep practising, Vihaan."
+S10,Ishita Banerjee,9,UT-3,Maths,20,20,2,"Perfect, Ishita!"
+S01,Aarav Sharma,9,UT-4,English,20,20,2,"Excellent letter, Aarav."
+S02,Priya Nair,9,UT-4,English,17,20,2,"Good, Priya. Make your letter warmer."
+S03,Rohan Verma,9,UT-4,English,18.5,20,2,"Very good, Rohan! Lovely letter."
+S04,Ananya Iyer,9,UT-4,English,20,20,2,"A heartfelt, well-written letter."
+S05,Kabir Singh,9,UT-4,English,10.5,20,1,"Good, Kabir. You are improving!"
+S06,Meera Joshi,9,UT-4,English,14.5,20,2,"Good grammar, Meera. Write about real feelings in letters."
+S07,Arjun Reddy,9,UT-4,English,18.5,20,2,"Very good letter, Arjun!"
+S08,Sneha Patil,9,UT-4,English,20,20,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,9,UT-4,English,7.5,20,1,"Good, Vihaan! You wrote the letter format correctly."
+S10,Ishita Banerjee,9,UT-4,English,20,20,2,"Warm, witty and concise. Superb, Ishita!"
+S01,Aarav Sharma,9,UT-4,Science,20,20,2,Excellent!
+S02,Priya Nair,9,UT-4,Science,18.0,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-4,Science,17.0,20,1,"Good work, Rohan."
+S04,Ananya Iyer,9,UT-4,Science,20,20,2,"Excellent, Ananya!"
+S05,Kabir Singh,9,UT-4,Science,7.5,20,1,"Good try, Kabir."
+S06,Meera Joshi,9,UT-4,Science,16.5,20,2,"Very good definitions, Meera. Explain the example in Q7."
+S07,Arjun Reddy,9,UT-4,Science,19.5,20,1,"Excellent, Arjun!"
+S08,Sneha Patil,9,UT-4,Science,20,20,2,"Perfect, Sneha!"
+S09,Vihaan Gupta,9,UT-4,Science,2.5,20,1,"Keep practising formulas, Vihaan."
+S10,Ishita Banerjee,9,UT-4,Science,20,20,1,"Excellent, Ishita!"
+S01,Aarav Sharma,9,UT-4,Maths,20,20,1,Perfect!
+S02,Priya Nair,9,UT-4,Maths,18.5,20,1,"Very good, Priya."
+S03,Rohan Verma,9,UT-4,Maths,14.5,20,1,"Good, Rohan. Learn the formulas thoroughly."
+S04,Ananya Iyer,9,UT-4,Maths,18.5,20,2,"Excellent mensuration, Ananya!"
+S05,Kabir Singh,9,UT-4,Maths,6.5,20,1,"Good effort, Kabir."
+S06,Meera Joshi,9,UT-4,Maths,19,20,1,"Very good, Meera!"
+S07,Arjun Reddy,9,UT-4,Maths,17,20,1,"Good, Arjun. Write formulas."
+S08,Sneha Patil,9,UT-4,Maths,20,20,2,"Perfect, Sneha!"
+S09,Vihaan Gupta,9,UT-4,Maths,1,20,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,9,UT-4,Maths,20,20,1,"Perfect, Ishita!"

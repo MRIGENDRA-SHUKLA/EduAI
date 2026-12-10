@@ -1,0 +1,1281 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,9,Final,English,Q1,6,6,,"(a) Because of power cuts on winter nights.
+(b) There were no city lights to dim them.
+(c) An old telescope and a star map.
+(d) She recorded the positions of the planets.
+(e) Tourists come to see the dark skies, and villagers earn money as guides.
+(f) She means that the darkness, which they saw as a problem, became a source of opportunity and income.","(a) Because of power cuts on winter nights.
+(b) There were no city lights to dim them.
+(c) An old telescope and a star map.
+(d) She recorded the positions of the planets.
+(e) Tourists come to see the dark skies, and villagers earn money as guides.
+(f) She means that the darkness, which they saw as a problem, became a source of opportunity and income.",True
+S01,Aarav Sharma,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S01,Aarav Sharma,9,Final,English,Q3,4,4,,"(a) don't → doesn't
+(b) have seen → saw
+(c) are → is
+(d) senior than → senior to","(a) don't → doesn't
+(b) have seen → saw
+(c) are → is
+(d) senior than → senior to",True
+S01,Aarav Sharma,9,Final,English,Q4,4,4,,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S01,Aarav Sharma,9,Final,English,Q5,4,4,,"Saturday, 13 February 2027
+10:00 p.m.
+Dear Diary,
+Today I will never forget. Our school team won the inter-school science quiz! We were trailing by ten points before the last round. Then I answered the final question about black holes correctly, and the whole auditorium cheered. My hands were shaking when we lifted the trophy. Mrs. Kapoor hugged us and said she was proud. I am too excited to sleep.
+Aarav","Saturday, 13 February 2027
+10:00 p.m.
+Dear Diary,
+Today I will never forget. Our school team won the inter-school science quiz! We were trailing by ten points before the last round. Then I answered the final question about black holes correctly, and the whole auditorium cheered. My hands were shaking when we lifted the trophy. Mrs. Kapoor hugged us and said she was proud. I am too excited to sleep.
+Aarav",True
+S01,Aarav Sharma,9,Final,English,Q6,6,6,,"The Honest Choice
+On his way to school, Arun found a wallet full of money lying on the road. He picked it up and counted: five thousand rupees. For a moment he thought of the new cricket bat he had always wanted. Then he noticed an ID card inside. It belonged to an old auto-rickshaw driver, Ramesh Kumar, whose address was printed on it. After school, Arun walked two kilometres to the address. The old man's eyes filled with tears. The money was for his granddaughter's school fees. He tried to give Arun a reward, but Arun refused. The next day, Ramesh drove Arun to school for free, smiling all the way. Arun knew he had made the right choice.","The Honest Choice
+On his way to school, Arun found a wallet full of money lying on the road. He picked it up and counted: five thousand rupees. For a moment he thought of the new cricket bat he had always wanted. Then he noticed an ID card inside. It belonged to an old auto-rickshaw driver, Ramesh Kumar, whose address was printed on it. After school, Arun walked two kilometres to the address. The old man's eyes filled with tears. The money was for his granddaughter's school fees. He tried to give Arun a reward, but Arun refused. The next day, Ramesh drove Arun to school for free, smiling all the way. Arun knew he had made the right choice.",True
+S01,Aarav Sharma,9,Final,English,Q7,3,3,,"Jimmy Wells was loyal and punctual, as he came to the meeting place exactly after twenty years to keep his promise. He was an honest and dutiful policeman who would not let a criminal escape, even an old friend. At the same time, he was sensitive and kind, so he could not arrest Bob himself and sent another officer instead.","Jimmy Wells was loyal and punctual, as he came to the meeting place exactly after twenty years to keep his promise. He was an honest and dutiful policeman who would not let a criminal escape, even an old friend. At the same time, he was sensitive and kind, so he could not arrest Bob himself and sent another officer instead.",True
+S01,Aarav Sharma,9,Final,English,Q8,3,3,,"Rikki-tikki was very brave, as he fought three deadly snakes without fear. He was curious and quick, always ready to find out about everything. He was also loyal to the family who had saved his life, and protected them with all his strength.","Rikki-tikki was very brave, as he fought three deadly snakes without fear. He was curious and quick, always ready to find out about everything. He was also loyal to the family who had saved his life, and protected them with all his strength.",True
+S01,Aarav Sharma,9,Final,English,Q9,3,3,,"Sergeant-Major Morris said that an old fakir had put a spell on the paw to show that fate rules people's lives and that those who interfere with it do so to their sorrow. He said three separate men could each have three wishes from it. He himself had had his wishes, and the first owner's third wish had been for death.","Sergeant-Major Morris said that an old fakir had put a spell on the paw to show that fate rules people's lives and that those who interfere with it do so to their sorrow. He said three separate men could each have three wishes from it. He himself had had his wishes, and the first owner's third wish had been for death.",True
+S01,Aarav Sharma,9,Final,English,Q10,5,5,,"Mr White's first wish was for two hundred pounds to pay off his house. The next day, his son Herbert was killed in an accident at the factory, and the company gave them two hundred pounds as compensation. In her grief, Mrs White forced her husband to make the second wish: that Herbert should come back alive. Late that night there was a loud knocking at the door. Terrified that his mangled son had returned from the grave, Mr White used the third wish to send him back. The knocking stopped, and the road outside was empty.","Mr White's first wish was for two hundred pounds to pay off his house. The next day, his son Herbert was killed in an accident at the factory, and the company gave them two hundred pounds as compensation. In her grief, Mrs White forced her husband to make the second wish: that Herbert should come back alive. Late that night there was a loud knocking at the door. Terrified that his mangled son had returned from the grave, Mr White used the third wish to send him back. The knocking stopped, and the road outside was empty.",True
+S02,Priya Nair,9,Final,English,Q1,6,6,,"(a) Power cuts.
+(b) No city lights.
+(c) Telescope and star map.
+(d) Positions of planets.
+(e) Tourists come and villagers become guides.
+(f) The darkness became useful.","(a) Power cuts.
+(b) No city lights.
+(c) Telescope and star map.
+(d) Positions of planets.
+(e) Tourists come and villagers become guides.
+(f) The darkness became useful.",True
+S02,Priya Nair,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S02,Priya Nair,9,Final,English,Q3,3,4,senior to,"(a) doesn't
+(b) saw
+(c) is
+(d) [[seniorer]]","(a) doesn't
+(b) saw
+(c) is
+(d) seniorer",True
+S02,Priya Nair,9,Final,English,Q4,3,4,imperative passive: Let the door be closed,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) [[The door should be closed.]]","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) The door should be closed.",True
+S02,Priya Nair,9,Final,English,Q5,3,4,below word limit; time missing,"13 Feb 2027
+Dear Diary,
+Today was my birthday. My friends gave me a surprise party at school. I was very happy. My mother made my favourite cake. It was the best day.
+Priya","13 Feb 2027
+Dear Diary,
+Today was my birthday. My friends gave me a surprise party at school. I was very happy. My mother made my favourite cake. It was the best day.
+Priya",True
+S02,Priya Nair,9,Final,English,Q6,4,6,below word limit; little detail,"The Wallet
+On his way to school, Arun found a wallet full of money lying on the road. He looked inside and found an address. After school he went to the address and returned the wallet to an old man. The old man was very happy and blessed him. Arun felt proud of himself.","The Wallet
+On his way to school, Arun found a wallet full of money lying on the road. He looked inside and found an address. After school he went to the address and returned the wallet to an old man. The old man was very happy and blessed him. Arun felt proud of himself.",True
+S02,Priya Nair,9,Final,English,Q7,2,3,sensitive nature not mentioned,Jimmy was loyal because he came after 20 years. He was an honest policeman.,Jimmy was loyal because he came after 20 years. He was an honest policeman.,True
+S02,Priya Nair,9,Final,English,Q8,2,3,no examples,"He was brave, curious and loyal.","He was brave, curious and loyal.",True
+S02,Priya Nair,9,Final,English,Q9,2,3,purpose of the spell missing,A fakir put a spell on it. Three men could have three wishes.,A fakir put a spell on it. Three men could have three wishes.,True
+S02,Priya Nair,9,Final,English,Q10,4,5,below word limit; third wish not explained,"First wish was 200 pounds, their son died and they got 200 pounds. Second wish son comes back alive, someone knocked. Third wish, knocking stopped.","First wish was 200 pounds, their son died and they got 200 pounds. Second wish son comes back alive, someone knocked. Third wish, knocking stopped.",True
+S03,Rohan Verma,9,Final,English,Q1,6,6,,"(a) Because there were power cuts.
+(b) Because there were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come and villagers earn money as guides.
+(f) It means the darkness which was a problem became good for them.","(a) Because there were power cuts.
+(b) Because there were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come and villagers earn money as guides.
+(f) It means the darkness which was a problem became good for them.",True
+S03,Rohan Verma,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S03,Rohan Verma,9,Final,English,Q3,3,4,senior to,"(a) doesn't
+(b) saw
+(c) is
+(d) [[more senior]]","(a) doesn't
+(b) saw
+(c) is
+(d) more senior",True
+S03,Rohan Verma,9,Final,English,Q4,3,4,word order in reported question,"(a) She said that she could swim.
+(b) He asked me why [[was I]] late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why was I late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S03,Rohan Verma,9,Final,English,Q5,3.5,4,time missing,"Sunday, 14 February 2027
+Dear Diary,
+Today I will never forget because I scored my first century in a cricket match. I was very nervous when I went to bat but I hit three sixes and fourteen fours. When I reached 100, all my teammates ran onto the field. My father was watching and he hugged me. I can't stop smiling.
+Rohan","Sunday, 14 February 2027
+Dear Diary,
+Today I will never forget because I scored my first century in a cricket match. I was very nervous when I went to bat but I hit three sixes and fourteen fours. When I reached 100, all my teammates ran onto the field. My father was watching and he hugged me. I can't stop smiling.
+Rohan",True
+S03,Rohan Verma,9,Final,English,Q6,4.5,6,one long sentence,"The Right Thing
+On his way to school, Arun found a wallet full of money lying on the road. He was surprised because there was a lot of money. He thought about buying new shoes. But then he saw a photo of a small girl in the wallet and he thought that maybe her father needs the money. He took the wallet to the police station near his school. In the evening a man came to his house to thank him. He said the money was for his daughter's operation. Arun felt very happy that he did the right thing. His parents were proud of him.","The Right Thing
+On his way to school, Arun found a wallet full of money lying on the road. He was surprised because there was a lot of money. He thought about buying new shoes. But then he saw a photo of a small girl in the wallet and he thought that maybe her father needs the money. He took the wallet to the police station near his school. In the evening a man came to his house to thank him. He said the money was for his daughter's operation. Arun felt very happy that he did the right thing. His parents were proud of him.",True
+S03,Rohan Verma,9,Final,English,Q7,3,3,,Jimmy was a loyal friend because he came to meet Bob after twenty years. He was also honest because he did his duty and got Bob arrested. But he did not arrest Bob himself because he was his friend.,Jimmy was a loyal friend because he came to meet Bob after twenty years. He was also honest because he did his duty and got Bob arrested. But he did not arrest Bob himself because he was his friend.,True
+S03,Rohan Verma,9,Final,English,Q8,2.5,3,brief,Rikki was brave because he fought with the snakes. He was clever and he was loyal to the family.,Rikki was brave because he fought with the snakes. He was clever and he was loyal to the family.,True
+S03,Rohan Verma,9,Final,English,Q9,2.5,3,sorrow of interfering not mentioned,He said that a fakir put a spell on it to show that fate rules people's life. Three people can have three wishes.,He said that a fakir put a spell on it to show that fate rules people's life. Three people can have three wishes.,True
+S03,Rohan Verma,9,Final,English,Q10,4,5,third wish content not stated clearly; run-on sentences,The first wish was for two hundred pounds and the next day their son Herbert died in the factory and the company gave them two hundred pounds. Then Mrs White told her husband to wish for Herbert to come back and then someone knocked on the door at night. Mr White was scared so he made the third wish and the knocking stopped.,The first wish was for two hundred pounds and the next day their son Herbert died in the factory and the company gave them two hundred pounds. Then Mrs White told her husband to wish for Herbert to come back and then someone knocked on the door at night. Mr White was scared so he made the third wish and the knocking stopped.,True
+S04,Ananya Iyer,9,Final,English,Q1,6,6,,"(a) Power cuts plunged it into darkness.
+(b) There were no city lights to outshine them.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists visit for the dark skies, and villagers earn a living as guides.
+(f) What they once saw as a hardship turned into their greatest asset.","(a) Power cuts plunged it into darkness.
+(b) There were no city lights to outshine them.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists visit for the dark skies, and villagers earn a living as guides.
+(f) What they once saw as a hardship turned into their greatest asset.",True
+S04,Ananya Iyer,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S04,Ananya Iyer,9,Final,English,Q3,4,4,,"(a) doesn't
+(b) saw
+(c) is
+(d) senior to","(a) doesn't
+(b) saw
+(c) is
+(d) senior to",True
+S04,Ananya Iyer,9,Final,English,Q4,4,4,,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S04,Ananya Iyer,9,Final,English,Q5,4,4,,"Friday, 12 February 2027
+9:30 p.m.
+Dear Diary,
+Today I performed my Bharatanatyam arangetram, the debut I have trained for since I was six. As the curtains opened, I saw Paati in the front row, clutching her handkerchief. For two hours, I forgot everything except the rhythm. When I bowed at the end, the applause felt like rain after a long summer. Paati whispered, 'Your grandfather would have cried.' I did.
+Ananya","Friday, 12 February 2027
+9:30 p.m.
+Dear Diary,
+Today I performed my Bharatanatyam arangetram, the debut I have trained for since I was six. As the curtains opened, I saw Paati in the front row, clutching her handkerchief. For two hours, I forgot everything except the rhythm. When I bowed at the end, the applause felt like rain after a long summer. Paati whispered, 'Your grandfather would have cried.' I did.
+Ananya",True
+S04,Ananya Iyer,9,Final,English,Q6,5.5,6,slightly over word limit,"Five Thousand Reasons
+On his way to school, Arun found a wallet full of money lying on the road. Five thousand rupees, more than his father earned in a week. His heart raced. He could buy the school trip ticket he had told everyone he 'didn't want'. Then a folded paper slipped out: a hospital bill with a name, Lakshmi Amma, and an address. Arun was late for school that day. He found Lakshmi Amma outside the hospital, searching the pavement in tears. When he handed her the wallet, she held his face in both hands and blessed him. At home, he said nothing. But a week later, his class teacher read out a letter of thanks from the hospital at assembly.","Five Thousand Reasons
+On his way to school, Arun found a wallet full of money lying on the road. Five thousand rupees, more than his father earned in a week. His heart raced. He could buy the school trip ticket he had told everyone he 'didn't want'. Then a folded paper slipped out: a hospital bill with a name, Lakshmi Amma, and an address. Arun was late for school that day. He found Lakshmi Amma outside the hospital, searching the pavement in tears. When he handed her the wallet, she held his face in both hands and blessed him. At home, he said nothing. But a week later, his class teacher read out a letter of thanks from the hospital at assembly.",True
+S04,Ananya Iyer,9,Final,English,Q7,3,3,,"Jimmy Wells was deeply loyal and punctual: he kept a promise made twenty years earlier to the very minute. He was a principled policeman who could not let a wanted criminal escape, even an old friend. Yet he was also sensitive; unable to arrest Bob himself, he sent a plainclothes officer with a gentle note.","Jimmy Wells was deeply loyal and punctual: he kept a promise made twenty years earlier to the very minute. He was a principled policeman who could not let a wanted criminal escape, even an old friend. Yet he was also sensitive; unable to arrest Bob himself, he sent a plainclothes officer with a gentle note.",True
+S04,Ananya Iyer,9,Final,English,Q8,3,3,,"Rikki-tikki was fearless, taking on three deadly snakes despite his small size. His insatiable curiosity and lightning reflexes made him a skilled fighter. Above all, he was fiercely loyal to the family who had saved his life, risking everything to protect them.","Rikki-tikki was fearless, taking on three deadly snakes despite his small size. His insatiable curiosity and lightning reflexes made him a skilled fighter. Above all, he was fiercely loyal to the family who had saved his life, risking everything to protect them.",True
+S04,Ananya Iyer,9,Final,English,Q9,3,3,,"Morris explained that an old fakir, a very holy man, had put a spell on the paw to show that fate ruled people's lives and that those who interfered with it did so to their sorrow. Three separate men could each have three wishes from it, and the results were never happy.","Morris explained that an old fakir, a very holy man, had put a spell on the paw to show that fate ruled people's lives and that those who interfered with it did so to their sorrow. Three separate men could each have three wishes from it, and the results were never happy.",True
+S04,Ananya Iyer,9,Final,English,Q10,5,5,,"Half in jest, Mr White wished for two hundred pounds to clear his mortgage. The next day, their son Herbert was crushed in the factory machinery, and the company offered exactly two hundred pounds as compensation. Overcome by grief, Mrs White forced her husband to wish Herbert alive again. That night, a knocking began at the door. Imagining the mutilated body that had been buried ten days earlier, Mr White frantically made the third wish, presumably for Herbert to rest in peace. The knocking ceased, leaving only an empty, lamp-lit road.","Half in jest, Mr White wished for two hundred pounds to clear his mortgage. The next day, their son Herbert was crushed in the factory machinery, and the company offered exactly two hundred pounds as compensation. Overcome by grief, Mrs White forced her husband to wish Herbert alive again. That night, a knocking began at the door. Imagining the mutilated body that had been buried ten days earlier, Mr White frantically made the third wish, presumably for Herbert to rest in peace. The knocking ceased, leaving only an empty, lamp-lit road.",True
+S05,Kabir Singh,9,Final,English,Q1,4.5,6,incomplete answers,"(a) power cut
+(b) no city lights
+(c) telescope
+(d) planets
+(e) tourists come
+(f) darkness is good","(a) power cut
+(b) no city lights
+(c) telescope
+(d) planets
+(e) tourists come
+(f) darkness is good",True
+S05,Kabir Singh,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S05,Kabir Singh,9,Final,English,Q3,2,4,past tense; senior to,"(a) doesn't
+(b) [[seen]]
+(c) is
+(d) [[senior from]]","(a) doesn't
+(b) seen
+(c) is
+(d) senior from",True
+S05,Kabir Singh,9,Final,English,Q4,1,4,tense in reported speech; blank,"(a) She said she [[can]] swim.
+(b) He asked me why I [[am]] late.
+(c) The bridge will be completed by workers next year.
+(d)","(a) She said she can swim.
+(b) He asked me why I am late.
+(c) The bridge will be completed by workers next year.
+(d)",True
+S05,Kabir Singh,9,Final,English,Q5,2,4,Hindi-influenced structure; below word limit,"14 Feb
+Dear Diary
+Today my cousin's wedding [[was there]]. We danced a lot in baraat. Food was very tasty. I will never forget.
+Kabir","14 Feb
+Dear Diary
+Today my cousin's wedding was there. We danced a lot in baraat. Food was very tasty. I will never forget.
+Kabir",True
+S05,Kabir Singh,9,Final,English,Q6,2.5,6,below word limit; little detail,"Honest Arun
+Arun found a wallet. There [[was]] lot of money. He [[gave]] it to the police. Police found the owner. Owner gave him chocolates. Arun was happy.","Honest Arun
+Arun found a wallet. There was lot of money. He gave it to the police. Police found the owner. Owner gave him chocolates. Arun was happy.",True
+S05,Kabir Singh,9,Final,English,Q7,1,3,not explained,Jimmy was good friend and good policeman.,Jimmy was good friend and good policeman.,True
+S05,Kabir Singh,9,Final,English,Q8,1,3,incomplete,Rikki was brave.,Rikki was brave.,True
+S05,Kabir Singh,9,Final,English,Q9,1,3,incomplete,Three wishes.,Three wishes.,True
+S05,Kabir Singh,9,Final,English,Q10,1.5,5,second and third wishes missing,First wish was money. Son died.,First wish was money. Son died.,True
+S06,Meera Joshi,9,Final,English,Q1,5,6,"(f) copied, not explained","(a) Power cuts plunged her village into darkness.
+(b) There were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come to her village to see the dark skies, and the villagers earn money as guides.
+(f) 'We always thought darkness was our problem. It turned out to be our treasure.'","(a) Power cuts plunged her village into darkness.
+(b) There were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come to her village to see the dark skies, and the villagers earn money as guides.
+(f) 'We always thought darkness was our problem. It turned out to be our treasure.'",True
+S06,Meera Joshi,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S06,Meera Joshi,9,Final,English,Q3,4,4,,"(a) doesn't
+(b) saw
+(c) is
+(d) senior to","(a) doesn't
+(b) saw
+(c) is
+(d) senior to",True
+S06,Meera Joshi,9,Final,English,Q4,4,4,,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S06,Meera Joshi,9,Final,English,Q5,1.5,4,no events described; below word limit,"13th February, 2027
+Saturday
+Dear Diary,
+[[Today was a memorable day. I enjoyed it very much. I will remember this day for the rest of my life.]]
+Meera","13th February, 2027
+Saturday
+Dear Diary,
+Today was a memorable day. I enjoyed it very much. I will remember this day for the rest of my life.
+Meera",True
+S06,Meera Joshi,9,Final,English,Q6,2.5,6,moralising instead of narrating; below word limit,"Honesty is the Best Policy
+On his way to school, Arun found a wallet full of money lying on the road. [[Honesty is a great virtue. An honest man is respected by all. Mahatma Gandhi always spoke the truth.]] Arun returned the wallet to its owner. Moral: Honesty is the best policy.","Honesty is the Best Policy
+On his way to school, Arun found a wallet full of money lying on the road. Honesty is a great virtue. An honest man is respected by all. Mahatma Gandhi always spoke the truth. Arun returned the wallet to its owner. Moral: Honesty is the best policy.",True
+S06,Meera Joshi,9,Final,English,Q7,1,3,character traits not discussed,Jimmy Wells was a policeman. He came to the restaurant at ten o'clock. He was tall.,Jimmy Wells was a policeman. He came to the restaurant at ten o'clock. He was tall.,True
+S06,Meera Joshi,9,Final,English,Q8,1.5,3,qualities not clearly identified,Rikki-tikki was a mongoose. He was a true friend of Teddy's family. He killed Nag and Nagaina.,Rikki-tikki was a mongoose. He was a true friend of Teddy's family. He killed Nag and Nagaina.,True
+S06,Meera Joshi,9,Final,English,Q9,3,3,,Sergeant-Major Morris said that an old fakir had put a spell on it. He wanted to show that fate ruled people's lives and those who interfered with it did so to their sorrow. Three separate men could each have three wishes from it.,Sergeant-Major Morris said that an old fakir had put a spell on it. He wanted to show that fate ruled people's lives and those who interfered with it did so to their sorrow. Three separate men could each have three wishes from it.,True
+S06,Meera Joshi,9,Final,English,Q10,1,5,wishes and consequences not described,"[[The story 'The Monkey's Paw' was written by W. W. Jacobs. Mr White, Mrs White and their son Herbert lived in a small house called Laburnum Villa.]] They made three wishes.","The story 'The Monkey's Paw' was written by W. W. Jacobs. Mr White, Mrs White and their son Herbert lived in a small house called Laburnum Villa. They made three wishes.",True
+S07,Arjun Reddy,9,Final,English,Q1,5.5,6,note form,"(a) power cuts
+(b) no city lights
+(c) old telescope + star map
+(d) positions of planets
+(e) tourism: villagers work as guides
+(f) their 'problem' (darkness) became their best asset","(a) power cuts
+(b) no city lights
+(c) old telescope + star map
+(d) positions of planets
+(e) tourism: villagers work as guides
+(f) their 'problem' (darkness) became their best asset",True
+S07,Arjun Reddy,9,Final,English,Q2,2,2,,(a) curiosity (b) astronomer,(a) curiosity (b) astronomer,True
+S07,Arjun Reddy,9,Final,English,Q3,4,4,,(a) doesn't (b) saw (c) is (d) senior to,(a) doesn't (b) saw (c) is (d) senior to,True
+S07,Arjun Reddy,9,Final,English,Q4,4,4,,(a) She said that she could swim. (b) He asked me why I was late. (c) The bridge will be completed by the workers next year. (d) Let the door be closed.,(a) She said that she could swim. (b) He asked me why I was late. (c) The bridge will be completed by the workers next year. (d) Let the door be closed.,True
+S07,Arjun Reddy,9,Final,English,Q5,3,4,informal; abbreviations,"Sat, 13 Feb 2027
+Dear Diary,
+We WON the inter-school football final 2-1! I scored the winner in the 88th minute with a header. The whole team ~~jum~~ jumped on me. Coach said it was the best goal he's seen from a student. Dad recorded it. I've watched it 20 times already!
+Arjun","Sat, 13 Feb 2027
+Dear Diary,
+We WON the inter-school football final 2-1! I scored the winner in the 88th minute with a header. The whole team jum jumped on me. Coach said it was the best goal he's seen from a student. Dad recorded it. I've watched it 20 times already!
+Arjun",True
+S07,Arjun Reddy,9,Final,English,Q6,4.5,6,crossings-out,"The Real Treasure
+On his way to school, Arun found a wallet full of money lying on the road. There was ₹8,000 and a driving licence. Arun's friend said, 'Keep it, nobody will know.' But Arun ~~thou~~ thought, 'I'll know.' He took it to the school office. The principal called the number in the wallet. It belonged to a delivery boy who had lost his whole month's salary. When he came to collect it, he was almost crying. He gave Arun a pen as thanks. Arun still uses it.","The Real Treasure
+On his way to school, Arun found a wallet full of money lying on the road. There was ₹8,000 and a driving licence. Arun's friend said, 'Keep it, nobody will know.' But Arun thou thought, 'I'll know.' He took it to the school office. The principal called the number in the wallet. It belonged to a delivery boy who had lost his whole month's salary. When he came to collect it, he was almost crying. He gave Arun a pen as thanks. Arun still uses it.",True
+S07,Arjun Reddy,9,Final,English,Q7,2.5,3,abbreviations,"Jimmy was loyal (kept promise after 20 yrs), honest (did his duty as a cop) and sensitive (couldn't arrest his friend himself, sent someone else).","Jimmy was loyal (kept promise after 20 yrs), honest (did his duty as a cop) and sensitive (couldn't arrest his friend himself, sent someone else).",True
+S07,Arjun Reddy,9,Final,English,Q8,2.5,3,note form,"brave (fought 3 snakes), curious, quick, loyal to the family","brave (fought 3 snakes), curious, quick, loyal to the family",True
+S07,Arjun Reddy,9,Final,English,Q9,3,3,,an old fakir put a spell on it to show fate rules lives and interfering brings sorrow. 3 men could each get 3 wishes,an old fakir put a spell on it to show fate rules lives and interfering brings sorrow. 3 men could each get 3 wishes,True
+S07,Arjun Reddy,9,Final,English,Q10,4.5,5,note form,"1st wish: £200 → next day Herbert died in factory machinery, company paid £200 compensation.
+2nd wish: Mrs White made him wish Herbert alive → loud knocking at door at night.
+3rd wish: Mr White, scared of what Herbert looked like now, wished him gone → knocking stopped, road empty.","1st wish: £200 → next day Herbert died in factory machinery, company paid £200 compensation.
+2nd wish: Mrs White made him wish Herbert alive → loud knocking at door at night.
+3rd wish: Mr White, scared of what Herbert looked like now, wished him gone → knocking stopped, road empty.",True
+S08,Sneha Patil,9,Final,English,Q1,6,6,,"(a) Because of power cuts.
+(b) Because there were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come to see the dark sky and villagers earn money as guides.
+(f) It means the darkness, which they thought was a problem, became a source of income and pride.","(a) Because of power cuts.
+(b) Because there were no city lights.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come to see the dark sky and villagers earn money as guides.
+(f) It means the darkness, which they thought was a problem, became a source of income and pride.",True
+S08,Sneha Patil,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S08,Sneha Patil,9,Final,English,Q3,4,4,,"(a) doesn't
+(b) saw
+(c) is
+(d) senior to","(a) doesn't
+(b) saw
+(c) is
+(d) senior to",True
+S08,Sneha Patil,9,Final,English,Q4,4,4,,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S08,Sneha Patil,9,Final,English,Q5,4,4,,"Sunday, 14 February 2027
+9:00 p.m.
+Dear Diary,
+Today I will never forget. I went with my grandmother to her village for the first time. She showed me the small school where she studied till Class IV and the well where she used to fetch water. Her old friends hugged her and cried. I realised how much she had sacrificed for our family. I felt closer to her than ever before.
+Sneha","Sunday, 14 February 2027
+9:00 p.m.
+Dear Diary,
+Today I will never forget. I went with my grandmother to her village for the first time. She showed me the small school where she studied till Class IV and the well where she used to fetch water. Her old friends hugged her and cried. I realised how much she had sacrificed for our family. I felt closer to her than ever before.
+Sneha",True
+S08,Sneha Patil,9,Final,English,Q6,6,6,,"The Real Reward
+On his way to school, Arun found a wallet full of money lying on the road. Inside there was ten thousand rupees and a photo of an old couple. Arun was tempted, as his family was struggling to pay his school fees. But he remembered his mother's words: 'What is not ours never brings happiness.' He found an address card and went there after school. An elderly man opened the door. The money was his pension for the whole month. He thanked Arun again and again. When he learnt about Arun's school fees, he told the principal, who arranged a scholarship for him. Arun realised that honesty always finds its reward.","The Real Reward
+On his way to school, Arun found a wallet full of money lying on the road. Inside there was ten thousand rupees and a photo of an old couple. Arun was tempted, as his family was struggling to pay his school fees. But he remembered his mother's words: 'What is not ours never brings happiness.' He found an address card and went there after school. An elderly man opened the door. The money was his pension for the whole month. He thanked Arun again and again. When he learnt about Arun's school fees, he told the principal, who arranged a scholarship for him. Arun realised that honesty always finds its reward.",True
+S08,Sneha Patil,9,Final,English,Q7,3,3,,"Jimmy Wells was loyal and punctual because he came to meet his friend after twenty years as promised. He was an honest and dutiful policeman who could not ignore that Bob was a criminal. But he was also sensitive, so he did not arrest Bob himself and sent another officer.","Jimmy Wells was loyal and punctual because he came to meet his friend after twenty years as promised. He was an honest and dutiful policeman who could not ignore that Bob was a criminal. But he was also sensitive, so he did not arrest Bob himself and sent another officer.",True
+S08,Sneha Patil,9,Final,English,Q8,3,3,,"Rikki-tikki was very brave because he fought three dangerous snakes. He was curious and quick, which helped him in fights. He was loyal to the family who saved his life and protected them.","Rikki-tikki was very brave because he fought three dangerous snakes. He was curious and quick, which helped him in fights. He was loyal to the family who saved his life and protected them.",True
+S08,Sneha Patil,9,Final,English,Q9,3,3,,Sergeant-Major Morris said that an old fakir put a spell on the paw. He wanted to show that fate rules people's lives and those who interfere with it get sorrow. Three separate men could each have three wishes from it.,Sergeant-Major Morris said that an old fakir put a spell on the paw. He wanted to show that fate rules people's lives and those who interfere with it get sorrow. Three separate men could each have three wishes from it.,True
+S08,Sneha Patil,9,Final,English,Q10,5,5,,"Mr White first wished for two hundred pounds. The next day, their son Herbert died in an accident at the factory, and the company gave them two hundred pounds as compensation. Mrs White was very sad and forced her husband to wish that Herbert would come back alive. At night, someone started knocking at the door loudly. Mr White was afraid that Herbert's body would be badly damaged, so he made the third wish to send him back. The knocking stopped and the road was empty.","Mr White first wished for two hundred pounds. The next day, their son Herbert died in an accident at the factory, and the company gave them two hundred pounds as compensation. Mrs White was very sad and forced her husband to wish that Herbert would come back alive. At night, someone started knocking at the door loudly. Mr White was afraid that Herbert's body would be badly damaged, so he made the third wish to send him back. The knocking stopped and the road was empty.",True
+S09,Vihaan Gupta,9,Final,English,Q1,3.5,6,incomplete; blanks,"(a) power cut
+(b) no lights
+(c) telescope
+(d) planets
+(e)
+(f)","(a) power cut
+(b) no lights
+(c) telescope
+(d) planets
+(e)
+(f)",True
+S09,Vihaan Gupta,9,Final,English,Q2,1,2,blank,"(a)
+(b) astronomer","(a)
+(b) astronomer",True
+S09,Vihaan Gupta,9,Final,English,Q3,2,4,blanks,"(a) doesn't
+(b)
+(c) is
+(d)","(a) doesn't
+(b)
+(c) is
+(d)",True
+S09,Vihaan Gupta,9,Final,English,Q4,0,4,tense; blanks,"(a) she said she [[can]] swim
+(b)
+(c)
+(d)","(a) she said she can swim
+(b)
+(c)
+(d)",True
+S09,Vihaan Gupta,9,Final,English,Q5,1.5,4,no capital letters; below word limit,"14 feb
+dear diary
+today i went to the zoo. i saw a tiger and elephant. it was fun.
+vihaan","14 feb
+dear diary
+today i went to the zoo. i saw a tiger and elephant. it was fun.
+vihaan",True
+S09,Vihaan Gupta,9,Final,English,Q6,1.5,6,far below word limit; no capital letters,"the wallet
+arun found a wallet. he gave it to the teacher. the teacher said good boy.","the wallet
+arun found a wallet. he gave it to the teacher. the teacher said good boy.",True
+S09,Vihaan Gupta,9,Final,English,Q7,0.5,3,incomplete,jimmy was a police,jimmy was a police,True
+S09,Vihaan Gupta,9,Final,English,Q8,1,3,incomplete,rikki was brave,rikki was brave,True
+S09,Vihaan Gupta,9,Final,English,Q9,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,English,Q10,0,5,not attempted,,,False
+S10,Ishita Banerjee,9,Final,English,Q1,6,6,,"(a) Power cuts plunged it into darkness.
+(b) No city lights dimmed them.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come for the dark skies, and villagers earn as guides.
+(f) The darkness they once resented became their greatest asset.","(a) Power cuts plunged it into darkness.
+(b) No city lights dimmed them.
+(c) An old telescope and a star map.
+(d) The positions of the planets.
+(e) Tourists come for the dark skies, and villagers earn as guides.
+(f) The darkness they once resented became their greatest asset.",True
+S10,Ishita Banerjee,9,Final,English,Q2,2,2,,"(a) curiosity
+(b) astronomer","(a) curiosity
+(b) astronomer",True
+S10,Ishita Banerjee,9,Final,English,Q3,4,4,,"(a) doesn't
+(b) saw
+(c) is
+(d) senior to","(a) doesn't
+(b) saw
+(c) is
+(d) senior to",True
+S10,Ishita Banerjee,9,Final,English,Q4,4,4,,"(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.","(a) She said that she could swim.
+(b) He asked me why I was late.
+(c) The bridge will be completed by the workers next year.
+(d) Let the door be closed.",True
+S10,Ishita Banerjee,9,Final,English,Q5,4,4,,"Saturday, 13 February 2027
+11 p.m.
+Dear Diary,
+Today, at the book fair, I met Ruskin Bond's illustrator, who signed my battered copy of 'The Blue Umbrella'. She asked what I write, and I nervously showed her my notebook. She read one poem, smiled and said, 'Keep going.' Two words, but they feel like a key to a door I've been knocking on for years.
+Ishita","Saturday, 13 February 2027
+11 p.m.
+Dear Diary,
+Today, at the book fair, I met Ruskin Bond's illustrator, who signed my battered copy of 'The Blue Umbrella'. She asked what I write, and I nervously showed her my notebook. She read one poem, smiled and said, 'Keep going.' Two words, but they feel like a key to a door I've been knocking on for years.
+Ishita",True
+S10,Ishita Banerjee,9,Final,English,Q6,6,6,,"The Weight of a Wallet
+On his way to school, Arun found a wallet full of money lying on the road. It felt heavier than it looked. Inside were crisp notes, a tram pass and a faded photograph of a boy in a school uniform, smiling. On the back: 'For Baba, who never gave up.' Arun missed the first period, tracing the address to a tiny tea stall near the station. The owner, an old man with trembling hands, had been saving for his grandson's college admission. He didn't cry; he simply poured Arun a cup of tea and said, 'Now you are family.' Arun still visits every Sunday.","The Weight of a Wallet
+On his way to school, Arun found a wallet full of money lying on the road. It felt heavier than it looked. Inside were crisp notes, a tram pass and a faded photograph of a boy in a school uniform, smiling. On the back: 'For Baba, who never gave up.' Arun missed the first period, tracing the address to a tiny tea stall near the station. The owner, an old man with trembling hands, had been saving for his grandson's college admission. He didn't cry; he simply poured Arun a cup of tea and said, 'Now you are family.' Arun still visits every Sunday.",True
+S10,Ishita Banerjee,9,Final,English,Q7,3,3,,"Jimmy Wells was steadfastly loyal, arriving punctually after twenty years to honour a promise. As a policeman, he was incorruptible and could not overlook Bob's crimes. Yet he was compassionate; unable to arrest his friend himself, he sent a plainclothes officer with a gentle note.","Jimmy Wells was steadfastly loyal, arriving punctually after twenty years to honour a promise. As a policeman, he was incorruptible and could not overlook Bob's crimes. Yet he was compassionate; unable to arrest his friend himself, he sent a plainclothes officer with a gentle note.",True
+S10,Ishita Banerjee,9,Final,English,Q8,3,3,,"Rikki-tikki was courageous, facing three deadly snakes without hesitation. His boundless curiosity and lightning-quick reflexes made him a formidable fighter, and his fierce loyalty to the family who had saved him drove him to risk his life for them.","Rikki-tikki was courageous, facing three deadly snakes without hesitation. His boundless curiosity and lightning-quick reflexes made him a formidable fighter, and his fierce loyalty to the family who had saved him drove him to risk his life for them.",True
+S10,Ishita Banerjee,9,Final,English,Q9,3,3,,Morris said that an old fakir had cast a spell on the paw to show that fate rules people's lives and that those who interfere with it do so to their sorrow. Three separate men could each have three wishes from it.,Morris said that an old fakir had cast a spell on the paw to show that fate rules people's lives and that those who interfere with it do so to their sorrow. Three separate men could each have three wishes from it.,True
+S10,Ishita Banerjee,9,Final,English,Q10,5,5,,"Mr White first wished for two hundred pounds. The next day, Herbert was killed in the factory machinery, and the company paid exactly two hundred pounds in compensation. Mad with grief, Mrs White made her husband wish their son alive. That night, a relentless knocking began at the door. Dreading the mangled figure outside, Mr White frantically made the third wish to undo the second. The knocking ceased, and the lamp-lit road lay empty: fate, as Morris warned, had exacted its price.","Mr White first wished for two hundred pounds. The next day, Herbert was killed in the factory machinery, and the company paid exactly two hundred pounds in compensation. Mad with grief, Mrs White made her husband wish their son alive. That night, a relentless knocking began at the door. Dreading the mangled figure outside, Mr White frantically made the third wish to undo the second. The knocking ceased, and the lamp-lit road lay empty: fate, as Morris warned, had exacted its price.",True
+S01,Aarav Sharma,9,Final,Science,Q1,6,6,,"(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt","(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt",True
+S01,Aarav Sharma,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S01,Aarav Sharma,9,Final,Science,Q3,3,3,,"An echo is the repetition of sound caused by reflection of sound from a surface such as a wall or cliff.
+The sensation of sound persists in our brain for about 0.1 s. In 0.1 s, sound (at 344 m/s) travels 34.4 m. Since the sound has to go to the obstacle and come back, the minimum distance must be half of this, i.e. 17.2 m.","An echo is the repetition of sound caused by reflection of sound from a surface such as a wall or cliff.
+The sensation of sound persists in our brain for about 0.1 s. In 0.1 s, sound (at 344 m/s) travels 34.4 m. Since the sound has to go to the obstacle and come back, the minimum distance must be half of this, i.e. 17.2 m.",True
+S01,Aarav Sharma,9,Final,Science,Q4,3,3,,"1. In mixed cropping, seeds of two crops are mixed before sowing; in intercropping, crops are sown in separate rows.
+2. Mixed cropping has no set pattern; intercropping follows a definite row pattern.
+3. In mixed cropping, harvesting and applying fertilisers separately is difficult; in intercropping it is easy.","1. In mixed cropping, seeds of two crops are mixed before sowing; in intercropping, crops are sown in separate rows.
+2. Mixed cropping has no set pattern; intercropping follows a definite row pattern.
+3. In mixed cropping, harvesting and applying fertilisers separately is difficult; in intercropping it is easy.",True
+S01,Aarav Sharma,9,Final,Science,Q5,3,3,,"An iron nail is solid and its density is greater than that of water, so the buoyant force is less than its weight and it sinks. A ship is hollow and shaped so that it displaces a very large volume of water. The upthrust from this displaced water equals the weight of the ship, so it floats.","An iron nail is solid and its density is greater than that of water, so the buoyant force is less than its weight and it sinks. A ship is hollow and shaped so that it displaces a very large volume of water. The upthrust from this displaced water equals the weight of the ship, so it floats.",True
+S01,Aarav Sharma,9,Final,Science,Q6,3,3,,"(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) By the law of conservation of energy, KE just before hitting the ground = 2000 J
+(c) ½mv² = 2000 → ½ x 10 x v² = 2000 → v² = 400 → v = 20 m/s","(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) By the law of conservation of energy, KE just before hitting the ground = 2000 J
+(c) ½mv² = 2000 → ½ x 10 x v² = 2000 → v² = 400 → v = 20 m/s",True
+S01,Aarav Sharma,9,Final,Science,Q7,3,3,,"SONAR stands for Sound Navigation And Ranging. It uses ultrasonic waves to measure the distance, direction and speed of underwater objects.
+Uses: 1. To find the depth of the sea. 2. To locate submarines, shipwrecks and icebergs.","SONAR stands for Sound Navigation And Ranging. It uses ultrasonic waves to measure the distance, direction and speed of underwater objects.
+Uses: 1. To find the depth of the sea. 2. To locate submarines, shipwrecks and icebergs.",True
+S01,Aarav Sharma,9,Final,Science,Q8,3,3,,"1. Grains should be properly dried in the sun before storage to remove moisture.
+2. Storage places should be cleaned and fumigated with chemicals to kill pests.
+3. Grains should be stored in airtight, moisture-proof containers.","1. Grains should be properly dried in the sun before storage to remove moisture.
+2. Storage places should be cleaned and fumigated with chemicals to kill pests.
+3. Grains should be stored in airtight, moisture-proof containers.",True
+S01,Aarav Sharma,9,Final,Science,Q9,6,6,,"When an object vibrates, it pushes the air particles in front of it, creating a region of high pressure called a compression. When it moves back, it creates a region of low pressure called a rarefaction. As the object keeps vibrating, a series of compressions and rarefactions travel through the air. The air particles only oscillate about their mean positions; it is the energy that travels. Sound is therefore a longitudinal wave.
+Wavelength: the distance between two consecutive compressions or rarefactions.
+Frequency: the number of oscillations per second, measured in hertz.
+Amplitude: the maximum disturbance of the particles from their mean position.","When an object vibrates, it pushes the air particles in front of it, creating a region of high pressure called a compression. When it moves back, it creates a region of low pressure called a rarefaction. As the object keeps vibrating, a series of compressions and rarefactions travel through the air. The air particles only oscillate about their mean positions; it is the energy that travels. Sound is therefore a longitudinal wave.
+Wavelength: the distance between two consecutive compressions or rarefactions.
+Frequency: the number of oscillations per second, measured in hertz.
+Amplitude: the maximum disturbance of the particles from their mean position.",True
+S01,Aarav Sharma,9,Final,Science,Q10,6,6,,"1. Crop variety improvement: Selecting and breeding varieties with higher yield, better quality, disease resistance and tolerance to drought or salinity, often through hybridisation.
+2. Crop production management: Providing proper nutrients through manure and fertilisers, ensuring timely irrigation, and following cropping patterns such as mixed cropping, intercropping and crop rotation.
+3. Crop protection management: Protecting crops from weeds, insect pests and diseases using methods such as weeding, pesticides, resistant varieties and proper storage.","1. Crop variety improvement: Selecting and breeding varieties with higher yield, better quality, disease resistance and tolerance to drought or salinity, often through hybridisation.
+2. Crop production management: Providing proper nutrients through manure and fertilisers, ensuring timely irrigation, and following cropping patterns such as mixed cropping, intercropping and crop rotation.
+3. Crop protection management: Protecting crops from weeds, insect pests and diseases using methods such as weeding, pesticides, resistant varieties and proper storage.",True
+S02,Priya Nair,9,Final,Science,Q1,6,6,,"(a) iii
+(b) ii
+(c) iii
+(d) iii
+(e) ii
+(f) iii","(a) iii
+(b) ii
+(c) iii
+(d) iii
+(e) ii
+(f) iii",True
+S02,Priya Nair,9,Final,Science,Q2,3,4,one mole of O atoms = 16 g,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) [[32]]","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 32",True
+S02,Priya Nair,9,Final,Science,Q3,2.5,3,calculation not shown,Reflection of sound. 17.2 m because sound lasts 0.1 s in our brain.,Reflection of sound. 17.2 m because sound lasts 0.1 s in our brain.,True
+S02,Priya Nair,9,Final,Science,Q4,3,3,,"Mixed - seeds mixed, no pattern. Intercropping - rows, definite pattern, easy harvesting.","Mixed - seeds mixed, no pattern. Intercropping - rows, definite pattern, easy harvesting.",True
+S02,Priya Nair,9,Final,Science,Q5,2,3,buoyant force not explained,"Ship displaces more water, so it floats. Nail is dense, so it sinks.","Ship displaces more water, so it floats. Nail is dense, so it sinks.",True
+S02,Priya Nair,9,Final,Science,Q6,2.5,3,working not shown,"(a) 2000 J
+(b) 2000 J
+(c) 20 m/s","(a) 2000 J
+(b) 2000 J
+(c) 20 m/s",True
+S02,Priya Nair,9,Final,Science,Q7,3,3,,"Sound Navigation And Ranging. Find depth of sea, locate submarines.","Sound Navigation And Ranging. Find depth of sea, locate submarines.",True
+S02,Priya Nair,9,Final,Science,Q8,3,3,,"Dry grains, clean store, airtight containers.","Dry grains, clean store, airtight containers.",True
+S02,Priya Nair,9,Final,Science,Q9,5,6,mechanism brief,"Vibrating object makes compressions and rarefactions in air.
+Wavelength - distance between two compressions.
+Frequency - oscillations per second.
+Amplitude - maximum displacement.","Vibrating object makes compressions and rarefactions in air.
+Wavelength - distance between two compressions.
+Frequency - oscillations per second.
+Amplitude - maximum displacement.",True
+S02,Priya Nair,9,Final,Science,Q10,4,6,not explained in detail,"1. Variety improvement - better seeds.
+2. Production management - fertilisers, irrigation.
+3. Crop protection - pesticides, weeding.","1. Variety improvement - better seeds.
+2. Production management - fertilisers, irrigation.
+3. Crop protection - pesticides, weeding.",True
+S03,Rohan Verma,9,Final,Science,Q1,5,6,Sahiwal is Indian breed,"(a) iii
+(b) ii
+(c) [[i]]
+(d) iii
+(e) ii
+(f) iii","(a) iii
+(b) ii
+(c) i
+(d) iii
+(e) ii
+(f) iii",True
+S03,Rohan Verma,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S03,Rohan Verma,9,Final,Science,Q3,2.5,3,calculation not shown,echo is when sound comes back after hitting a wall. the distance should be 17.2 m because the sound stays in our brain for 0.1 second,echo is when sound comes back after hitting a wall. the distance should be 17.2 m because the sound stays in our brain for 0.1 second,True
+S03,Rohan Verma,9,Final,Science,Q4,2,3,only two differences,in mixed cropping the seeds are mixed and sown together but in intercropping they are sown in rows. in intercropping it is easy to harvest,in mixed cropping the seeds are mixed and sown together but in intercropping they are sown in rows. in intercropping it is easy to harvest,True
+S03,Rohan Verma,9,Final,Science,Q5,2.5,3,density not mentioned,because the ship is hollow and pushes a lot of water so the water pushes it up. the nail is small and heavy so it sinks,because the ship is hollow and pushes a lot of water so the water pushes it up. the nail is small and heavy so it sinks,True
+S03,Rohan Verma,9,Final,Science,Q6,2.5,3,working for (c) not shown,"(a) PE = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J
+(c) v = 20 m/s","(a) PE = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J
+(c) v = 20 m/s",True
+S03,Rohan Verma,9,Final,Science,Q7,3,3,,sonar is sound navigation and ranging. it is used to find how deep the sea is and to find fish,sonar is sound navigation and ranging. it is used to find how deep the sea is and to find fish,True
+S03,Rohan Verma,9,Final,Science,Q8,3,3,,dry the grains in sun and keep them in air tight containers and put neem leaves,dry the grains in sun and keep them in air tight containers and put neem leaves,True
+S03,Rohan Verma,9,Final,Science,Q9,4.5,6,energy transfer and longitudinal nature not mentioned,"when something vibrates it pushes air and makes compressions and when it comes back it makes rarefactions. this moves through air and we hear sound.
+wavelength is the distance between two compressions. frequency is how many vibrations in one second. amplitude is how much the particles move","when something vibrates it pushes air and makes compressions and when it comes back it makes rarefactions. this moves through air and we hear sound.
+wavelength is the distance between two compressions. frequency is how many vibrations in one second. amplitude is how much the particles move",True
+S03,Rohan Verma,9,Final,Science,Q10,4.5,6,details brief,"1. crop variety improvement - using better seeds that give more crop
+2. crop production management - giving manure and water at right time
+3. crop protection - removing weeds and using pesticides","1. crop variety improvement - using better seeds that give more crop
+2. crop production management - giving manure and water at right time
+3. crop protection - removing weeds and using pesticides",True
+S04,Ananya Iyer,9,Final,Science,Q1,6,6,,"(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt","(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt",True
+S04,Ananya Iyer,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S04,Ananya Iyer,9,Final,Science,Q3,3,3,,"An echo is a sound heard after reflection from a distant surface. Since the impression of sound persists for 0.1 s, the reflected sound must arrive at least 0.1 s later. At 344 m/s, sound covers 34.4 m in this time, so the reflecting surface must be at least 17.2 m away.","An echo is a sound heard after reflection from a distant surface. Since the impression of sound persists for 0.1 s, the reflected sound must arrive at least 0.1 s later. At 344 m/s, sound covers 34.4 m in this time, so the reflecting surface must be at least 17.2 m away.",True
+S04,Ananya Iyer,9,Final,Science,Q4,3,3,,"In mixed cropping, seeds of two crops are mixed and sown together without any pattern, whereas in intercropping they are sown in separate rows in a definite pattern. Mixed cropping aims to reduce the risk of crop failure, while intercropping aims to increase productivity. Harvesting and fertilising each crop separately is easy only in intercropping.","In mixed cropping, seeds of two crops are mixed and sown together without any pattern, whereas in intercropping they are sown in separate rows in a definite pattern. Mixed cropping aims to reduce the risk of crop failure, while intercropping aims to increase productivity. Harvesting and fertilising each crop separately is easy only in intercropping.",True
+S04,Ananya Iyer,9,Final,Science,Q5,3,3,,"A nail is denser than water; the buoyant force on it is less than its weight, so it sinks. A ship is hollow and displaces a large volume of water, so its average density is less than water, and the buoyant force equals its weight. Hence it floats (Archimedes' principle).","A nail is denser than water; the buoyant force on it is less than its weight, so it sinks. A ship is hollow and displaces a large volume of water, so its average density is less than water, and the buoyant force equals its weight. Hence it floats (Archimedes' principle).",True
+S04,Ananya Iyer,9,Final,Science,Q6,3,3,,"(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J (all PE is converted to KE)
+(c) ½mv² = 2000 → v² = 400 → v = 20 m/s","(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J (all PE is converted to KE)
+(c) ½mv² = 2000 → v² = 400 → v = 20 m/s",True
+S04,Ananya Iyer,9,Final,Science,Q7,3,3,,"SONAR (Sound Navigation And Ranging) is a device that sends ultrasonic waves and detects their reflections to locate underwater objects. It is used to measure ocean depth and to detect submarines, shipwrecks and shoals of fish.","SONAR (Sound Navigation And Ranging) is a device that sends ultrasonic waves and detects their reflections to locate underwater objects. It is used to measure ocean depth and to detect submarines, shipwrecks and shoals of fish.",True
+S04,Ananya Iyer,9,Final,Science,Q8,3,3,,"Grains should be thoroughly sun-dried, storage areas cleaned and fumigated, and grains stored in moisture-proof, airtight bins.","Grains should be thoroughly sun-dried, storage areas cleaned and fumigated, and grains stored in moisture-proof, airtight bins.",True
+S04,Ananya Iyer,9,Final,Science,Q9,6,6,,"A vibrating object pushes the adjacent air, compressing it into a region of high pressure and density called a compression. As it moves back, it leaves a region of low pressure called a rarefaction. These alternating compressions and rarefactions travel outward while the air particles merely oscillate to and fro along the direction of propagation, making sound a longitudinal wave that transfers energy, not matter.
+Wavelength (λ): distance between two consecutive compressions or rarefactions.
+Frequency (ν): number of complete oscillations per second (Hz).
+Amplitude (A): maximum displacement of particles from their mean position.","A vibrating object pushes the adjacent air, compressing it into a region of high pressure and density called a compression. As it moves back, it leaves a region of low pressure called a rarefaction. These alternating compressions and rarefactions travel outward while the air particles merely oscillate to and fro along the direction of propagation, making sound a longitudinal wave that transfers energy, not matter.
+Wavelength (λ): distance between two consecutive compressions or rarefactions.
+Frequency (ν): number of complete oscillations per second (Hz).
+Amplitude (A): maximum displacement of particles from their mean position.",True
+S04,Ananya Iyer,9,Final,Science,Q10,6,6,,"Crop variety improvement involves breeding high-yielding, disease-resistant and climate-tolerant varieties through hybridisation. Crop production management includes nutrient management with manure and fertilisers, timely irrigation, and cropping patterns like intercropping and crop rotation. Crop protection management controls weeds, pests and diseases through mechanical, chemical and biological methods, and includes safe storage of grains.","Crop variety improvement involves breeding high-yielding, disease-resistant and climate-tolerant varieties through hybridisation. Crop production management includes nutrient management with manure and fertilisers, timely irrigation, and cropping patterns like intercropping and crop rotation. Crop protection management controls weeds, pests and diseases through mechanical, chemical and biological methods, and includes safe storage of grains.",True
+S05,Kabir Singh,9,Final,Science,Q1,3,6,MCQ errors,"(a) iii
+(b) ii
+(c) [[iv]]
+(d) [[iv]]
+(e) ii
+(f) [[i]]","(a) iii
+(b) ii
+(c) iv
+(d) iv
+(e) ii
+(f) i",True
+S05,Kabir Singh,9,Final,Science,Q2,2,4,blanks,"(a) 20,000
+(b)
+(c) 1
+(d)","(a) 20,000
+(b)
+(c) 1
+(d)",True
+S05,Kabir Singh,9,Final,Science,Q3,1.5,3,reason missing,Echo is sound [[coming]] back. 17 m.,Echo is sound coming back. 17 m.,True
+S05,Kabir Singh,9,Final,Science,Q4,1,3,only one difference,Mixed seeds together. Intercropping in rows.,Mixed seeds together. Intercropping in rows.,True
+S05,Kabir Singh,9,Final,Science,Q5,1,3,incomplete,Ship [[is]] hollow.,Ship is hollow.,True
+S05,Kabir Singh,9,Final,Science,Q6,1,3,"unit missing; (b), (c) not attempted",(a) 10 x 10 x 20 = 2000,(a) 10 x 10 x 20 = 2000,True
+S05,Kabir Singh,9,Final,Science,Q7,1,3,full form missing,Sonar [[is]] for sea depth.,Sonar is for sea depth.,True
+S05,Kabir Singh,9,Final,Science,Q8,2,3,only two measures,Dry grains. Keep in drum.,Dry grains. Keep in drum.,True
+S05,Kabir Singh,9,Final,Science,Q9,1.5,6,incomplete,Sound [[is going]] in air. Frequency is vibrations.,Sound is going in air. Frequency is vibrations.,True
+S05,Kabir Singh,9,Final,Science,Q10,2.5,6,not explained,"Good seeds, fertilisers, pesticides.","Good seeds, fertilisers, pesticides.",True
+S06,Meera Joshi,9,Final,Science,Q1,6,6,,"(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt","(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt",True
+S06,Meera Joshi,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S06,Meera Joshi,9,Final,Science,Q3,1,3,minimum distance and reason not given,"If we shout or clap near a suitable reflecting object such as a tall building or a mountain, we will hear the same sound again a little later. This sound which we hear is called an echo.","If we shout or clap near a suitable reflecting object such as a tall building or a mountain, we will hear the same sound again a little later. This sound which we hear is called an echo.",True
+S06,Meera Joshi,9,Final,Science,Q4,1.5,3,definitions instead of three differences,"Mixed cropping: growing two or more crops simultaneously on the same piece of land.
+Intercropping: growing two or more crops simultaneously on the same field in a definite pattern.","Mixed cropping: growing two or more crops simultaneously on the same piece of land.
+Intercropping: growing two or more crops simultaneously on the same field in a definite pattern.",True
+S06,Meera Joshi,9,Final,Science,Q5,1,3,not applied to ship and nail,Objects of density less than that of a liquid float on the liquid. Objects of density greater than that of a liquid sink in the liquid.,Objects of density less than that of a liquid float on the liquid. Objects of density greater than that of a liquid sink in the liquid.,True
+S06,Meera Joshi,9,Final,Science,Q6,3,3,,"(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J
+(c) KE = ½mv²
+2000 = ½ x 10 x v²
+v = 20 m/s","(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J
+(c) KE = ½mv²
+2000 = ½ x 10 x v²
+v = 20 m/s",True
+S06,Meera Joshi,9,Final,Science,Q7,3,3,,"The acronym SONAR stands for Sound Navigation And Ranging. Sonar is a device that uses ultrasonic waves to measure the distance, direction and speed of underwater objects. It is used to find the depth of the sea and to locate underwater hills, valleys, submarines, icebergs and sunken ships.","The acronym SONAR stands for Sound Navigation And Ranging. Sonar is a device that uses ultrasonic waves to measure the distance, direction and speed of underwater objects. It is used to find the depth of the sea and to locate underwater hills, valleys, submarines, icebergs and sunken ships.",True
+S06,Meera Joshi,9,Final,Science,Q8,3,3,,"Preventive measures include proper treatment of the produce before storage, use of clean as well as dry produce, and fumigation using chemicals.","Preventive measures include proper treatment of the produce before storage, use of clean as well as dry produce, and fumigation using chemicals.",True
+S06,Meera Joshi,9,Final,Science,Q9,3,6,propagation through compressions and rarefactions not explained,"Wavelength: The distance between two consecutive compressions or two consecutive rarefactions is called the wavelength.
+Frequency: The number of oscillations per unit time is the frequency of the sound wave.
+Amplitude: The magnitude of the maximum disturbance in the medium on either side of the mean value is called the amplitude.","Wavelength: The distance between two consecutive compressions or two consecutive rarefactions is called the wavelength.
+Frequency: The number of oscillations per unit time is the frequency of the sound wave.
+Amplitude: The magnitude of the maximum disturbance in the medium on either side of the mean value is called the amplitude.",True
+S06,Meera Joshi,9,Final,Science,Q10,2,6,approaches named but not described,"The major groups of activities for improving crop yields can be classified as: crop variety improvement, crop production improvement and crop protection management.","The major groups of activities for improving crop yields can be classified as: crop variety improvement, crop production improvement and crop protection management.",True
+S07,Arjun Reddy,9,Final,Science,Q1,6,6,,(a) iii (b) ii (c) iii (d) iii (e) ii (f) iii,(a) iii (b) ii (c) iii (d) iii (e) ii (f) iii,True
+S07,Arjun Reddy,9,Final,Science,Q2,4,4,,"(a) 20,000 (b) pisciculture (c) 1 (d) 16","(a) 20,000 (b) pisciculture (c) 1 (d) 16",True
+S07,Arjun Reddy,9,Final,Science,Q3,3,3,,echo = reflected sound. sound lasts 0.1 s in brain → travels 344 x 0.1 = 34.4 m (to & fro) → min distance 17.2 m,echo = reflected sound. sound lasts 0.1 s in brain → travels 344 x 0.1 = 34.4 m (to & fro) → min distance 17.2 m,True
+S07,Arjun Reddy,9,Final,Science,Q4,3,3,,"mixed - seeds mixed, no pattern, hard to harvest separately
+inter - rows, definite pattern, easy to harvest/fertilise","mixed - seeds mixed, no pattern, hard to harvest separately
+inter - rows, definite pattern, easy to harvest/fertilise",True
+S07,Arjun Reddy,9,Final,Science,Q5,3,3,,"nail: denser than water → sinks. ship: hollow, displaces lots of water → upthrust = weight → floats","nail: denser than water → sinks. ship: hollow, displaces lots of water → upthrust = weight → floats",True
+S07,Arjun Reddy,9,Final,Science,Q6,3,3,,"(a) 2000 J (b) 2000 J (energy conserved) (c) ½ x 10 x v² = 2000, v = 20 m/s","(a) 2000 J (b) 2000 J (energy conserved) (c) ½ x 10 x v² = 2000, v = 20 m/s",True
+S07,Arjun Reddy,9,Final,Science,Q7,3,3,,"Sound Navigation And Ranging. uses ultrasound. sea depth, find ~~ships~~ submarines","Sound Navigation And Ranging. uses ultrasound. sea depth, find ships submarines",True
+S07,Arjun Reddy,9,Final,Science,Q8,3,3,,"dry grains, fumigate storage, airtight bins","dry grains, fumigate storage, airtight bins",True
+S07,Arjun Reddy,9,Final,Science,Q9,5,6,note form,"vibrating object pushes air → compression (high pressure), pulls back → rarefaction (low pressure). these travel as longitudinal wave, particles just oscillate.
+λ = dist. between 2 compressions
+frequency = oscillations/sec (Hz)
+amplitude = max displacement","vibrating object pushes air → compression (high pressure), pulls back → rarefaction (low pressure). these travel as longitudinal wave, particles just oscillate.
+λ = dist. between 2 compressions
+frequency = oscillations/sec (Hz)
+amplitude = max displacement",True
+S07,Arjun Reddy,9,Final,Science,Q10,5,6,note form,"1. variety improvement - hybrids, high yield, disease resistant
+2. production mgmt - fertilisers, irrigation, intercropping/rotation
+3. protection - weeds, pests, diseases control","1. variety improvement - hybrids, high yield, disease resistant
+2. production mgmt - fertilisers, irrigation, intercropping/rotation
+3. protection - weeds, pests, diseases control",True
+S08,Sneha Patil,9,Final,Science,Q1,6,6,,"(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt","(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt",True
+S08,Sneha Patil,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S08,Sneha Patil,9,Final,Science,Q3,3,3,,"Echo is the repetition of sound due to reflection from a surface.
+The sensation of sound stays in our brain for 0.1 s. Speed of sound = 344 m/s. Distance travelled in 0.1 s = 34.4 m. This is the total distance to the wall and back, so minimum distance = 34.4/2 = 17.2 m.","Echo is the repetition of sound due to reflection from a surface.
+The sensation of sound stays in our brain for 0.1 s. Speed of sound = 344 m/s. Distance travelled in 0.1 s = 34.4 m. This is the total distance to the wall and back, so minimum distance = 34.4/2 = 17.2 m.",True
+S08,Sneha Patil,9,Final,Science,Q4,3,3,,"1. Mixed cropping: seeds are mixed before sowing. Intercropping: crops are sown in separate rows.
+2. Mixed cropping: no definite pattern. Intercropping: definite pattern of rows.
+3. Mixed cropping: harvesting is difficult. Intercropping: each crop can be harvested easily.","1. Mixed cropping: seeds are mixed before sowing. Intercropping: crops are sown in separate rows.
+2. Mixed cropping: no definite pattern. Intercropping: definite pattern of rows.
+3. Mixed cropping: harvesting is difficult. Intercropping: each crop can be harvested easily.",True
+S08,Sneha Patil,9,Final,Science,Q5,3,3,,"An iron nail has density more than water. The buoyant force on it is less than its weight, so it sinks. A ship is hollow and displaces a large amount of water. The buoyant force becomes equal to its weight, so it floats.","An iron nail has density more than water. The buoyant force on it is less than its weight, so it sinks. A ship is hollow and displaces a large amount of water. The buoyant force becomes equal to its weight, so it floats.",True
+S08,Sneha Patil,9,Final,Science,Q6,3,3,,"m = 10 kg, h = 20 m, g = 10 m/s²
+(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) By conservation of energy, KE = PE = 2000 J
+(c) KE = ½mv²
+2000 = ½ x 10 x v²
+v² = 400
+v = 20 m/s","m = 10 kg, h = 20 m, g = 10 m/s²
+(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) By conservation of energy, KE = PE = 2000 J
+(c) KE = ½mv²
+2000 = ½ x 10 x v²
+v² = 400
+v = 20 m/s",True
+S08,Sneha Patil,9,Final,Science,Q7,3,3,,"SONAR means Sound Navigation And Ranging. It uses ultrasonic waves to find distance and direction of objects under water.
+Uses: 1. To find depth of the sea. 2. To find submarines and shipwrecks.","SONAR means Sound Navigation And Ranging. It uses ultrasonic waves to find distance and direction of objects under water.
+Uses: 1. To find depth of the sea. 2. To find submarines and shipwrecks.",True
+S08,Sneha Patil,9,Final,Science,Q8,3,3,,"1. Dry the grains properly in the sun.
+2. Clean and fumigate the storage area.
+3. Store grains in airtight and moisture-proof containers.","1. Dry the grains properly in the sun.
+2. Clean and fumigate the storage area.
+3. Store grains in airtight and moisture-proof containers.",True
+S08,Sneha Patil,9,Final,Science,Q9,6,6,,"When an object vibrates, it pushes nearby air particles and forms a high-pressure region called compression. When it moves back, it forms a low-pressure region called rarefaction. Many compressions and rarefactions are formed one after another and travel through air. The particles only move back and forth; only energy travels. So sound is a longitudinal wave.
+Wavelength: distance between two consecutive compressions or rarefactions.
+Frequency: number of oscillations per second. Unit: hertz.
+Amplitude: maximum displacement of particles from mean position.","When an object vibrates, it pushes nearby air particles and forms a high-pressure region called compression. When it moves back, it forms a low-pressure region called rarefaction. Many compressions and rarefactions are formed one after another and travel through air. The particles only move back and forth; only energy travels. So sound is a longitudinal wave.
+Wavelength: distance between two consecutive compressions or rarefactions.
+Frequency: number of oscillations per second. Unit: hertz.
+Amplitude: maximum displacement of particles from mean position.",True
+S08,Sneha Patil,9,Final,Science,Q10,6,6,,"1. Crop variety improvement: Developing varieties with high yield, good quality and resistance to diseases, by hybridisation.
+2. Crop production management: Giving proper nutrients by manure and fertilisers, timely irrigation, and using cropping patterns like mixed cropping, intercropping and crop rotation.
+3. Crop protection management: Controlling weeds, insects and diseases by weeding, pesticides and resistant varieties.","1. Crop variety improvement: Developing varieties with high yield, good quality and resistance to diseases, by hybridisation.
+2. Crop production management: Giving proper nutrients by manure and fertilisers, timely irrigation, and using cropping patterns like mixed cropping, intercropping and crop rotation.
+3. Crop protection management: Controlling weeds, insects and diseases by weeding, pesticides and resistant varieties.",True
+S09,Vihaan Gupta,9,Final,Science,Q1,3,6,MCQ errors,"(a) iii
+(b) [[i]]
+(c) [[i]]
+(d) iii
+(e) ii
+(f) [[i]]","(a) iii
+(b) i
+(c) i
+(d) iii
+(e) ii
+(f) i",True
+S09,Vihaan Gupta,9,Final,Science,Q2,1,4,blanks,"(a)
+(b)
+(c) 1
+(d)","(a)
+(b)
+(c) 1
+(d)",True
+S09,Vihaan Gupta,9,Final,Science,Q3,1,3,distance not given,echo is sound comes back,echo is sound comes back,True
+S09,Vihaan Gupta,9,Final,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Science,Q5,0,3,incorrect reasoning,ship is big,ship is big,True
+S09,Vihaan Gupta,9,Final,Science,Q6,1,3,unit missing; incomplete,(a) 10 x 10 x 20 = 2000,(a) 10 x 10 x 20 = 2000,True
+S09,Vihaan Gupta,9,Final,Science,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Science,Q8,1,3,only one measure,dry grains,dry grains,True
+S09,Vihaan Gupta,9,Final,Science,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Science,Q10,1,6,incomplete,"good seeds, water","good seeds, water",True
+S10,Ishita Banerjee,9,Final,Science,Q1,6,6,,"(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt","(a) (iii) steel
+(b) (ii) decibel
+(c) (iii) Jersey
+(d) (iii) 8
+(e) (ii) phloem
+(f) (iii) watt",True
+S10,Ishita Banerjee,9,Final,Science,Q2,4,4,,"(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16","(a) 20,000
+(b) pisciculture
+(c) 1
+(d) 16",True
+S10,Ishita Banerjee,9,Final,Science,Q3,3,3,,"An echo is the repetition of sound caused by reflection. Since the sensation of sound persists for 0.1 s, and sound travels 34.4 m in that time at 344 m/s, the reflecting surface must be at least 34.4/2 = 17.2 m away.","An echo is the repetition of sound caused by reflection. Since the sensation of sound persists for 0.1 s, and sound travels 34.4 m in that time at 344 m/s, the reflecting surface must be at least 34.4/2 = 17.2 m away.",True
+S10,Ishita Banerjee,9,Final,Science,Q4,3,3,,Mixed cropping sows mixed seeds with no pattern; intercropping sows crops in separate rows in a definite pattern. Mixed cropping aims to reduce risk; intercropping aims to increase productivity. Separate harvesting and fertilising is easy only in intercropping.,Mixed cropping sows mixed seeds with no pattern; intercropping sows crops in separate rows in a definite pattern. Mixed cropping aims to reduce risk; intercropping aims to increase productivity. Separate harvesting and fertilising is easy only in intercropping.,True
+S10,Ishita Banerjee,9,Final,Science,Q5,3,3,,"A nail is denser than water, so its weight exceeds the buoyant force and it sinks. A ship's hollow shape displaces a large volume of water, making the buoyant force equal to its weight (its average density is less than water's), so it floats.","A nail is denser than water, so its weight exceeds the buoyant force and it sinks. A ship's hollow shape displaces a large volume of water, making the buoyant force equal to its weight (its average density is less than water's), so it floats.",True
+S10,Ishita Banerjee,9,Final,Science,Q6,3,3,,"(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J, by conservation of energy
+(c) ½ x 10 x v² = 2000, so v = 20 m/s","(a) PE = mgh = 10 x 10 x 20 = 2000 J
+(b) KE = 2000 J, by conservation of energy
+(c) ½ x 10 x v² = 2000, so v = 20 m/s",True
+S10,Ishita Banerjee,9,Final,Science,Q7,3,3,,SONAR (Sound Navigation And Ranging) uses ultrasonic waves and their echoes to locate underwater objects. It is used to measure ocean depth and to detect submarines and shipwrecks.,SONAR (Sound Navigation And Ranging) uses ultrasonic waves and their echoes to locate underwater objects. It is used to measure ocean depth and to detect submarines and shipwrecks.,True
+S10,Ishita Banerjee,9,Final,Science,Q8,3,3,,"Sun-dry grains thoroughly, clean and fumigate the storage area, and store grains in airtight, moisture-proof containers.","Sun-dry grains thoroughly, clean and fumigate the storage area, and store grains in airtight, moisture-proof containers.",True
+S10,Ishita Banerjee,9,Final,Science,Q9,6,6,,"A vibrating object compresses the air in front of it, creating a high-pressure compression; moving back, it creates a low-pressure rarefaction. Successive compressions and rarefactions travel outward as a longitudinal wave, while air particles merely oscillate about their mean positions, transferring energy, not matter.
+Wavelength: distance between consecutive compressions (or rarefactions).
+Frequency: number of oscillations per second (Hz).
+Amplitude: maximum displacement of particles from their mean position.","A vibrating object compresses the air in front of it, creating a high-pressure compression; moving back, it creates a low-pressure rarefaction. Successive compressions and rarefactions travel outward as a longitudinal wave, while air particles merely oscillate about their mean positions, transferring energy, not matter.
+Wavelength: distance between consecutive compressions (or rarefactions).
+Frequency: number of oscillations per second (Hz).
+Amplitude: maximum displacement of particles from their mean position.",True
+S10,Ishita Banerjee,9,Final,Science,Q10,6,6,,"1. Crop variety improvement: breeding high-yielding, disease-resistant, climate-tolerant varieties through hybridisation.
+2. Crop production management: nutrient management with manure and fertilisers, timely irrigation, and cropping patterns such as intercropping and crop rotation.
+3. Crop protection management: controlling weeds, pests and diseases through mechanical, chemical and biological methods.","1. Crop variety improvement: breeding high-yielding, disease-resistant, climate-tolerant varieties through hybridisation.
+2. Crop production management: nutrient management with manure and fertilisers, timely irrigation, and cropping patterns such as intercropping and crop rotation.
+3. Crop protection management: controlling weeds, pests and diseases through mechanical, chemical and biological methods.",True
+S01,Aarav Sharma,9,Final,Maths,Q1,6,6,,"(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal","(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal",True
+S01,Aarav Sharma,9,Final,Maths,Q2,4,4,,"(a) 5√2
+(b) 7
+(c) 5
+(d) 15","(a) 5√2
+(b) 7
+(c) 5
+(d) 15",True
+S01,Aarav Sharma,9,Final,Maths,Q3,3,3,,"Sum = 12 + 15 + 18 + 20 + 25 = 90
+Mean = 90/5 = 18","Sum = 12 + 15 + 18 + 20 + 25 = 90
+Mean = 90/5 = 18",True
+S01,Aarav Sharma,9,Final,Maths,Q4,3,3,,"2(2) + 3(1) = k → k = 7
+Equation: 2x + 3y = 7
+Other solutions: x = 5, y = -1 → (5, -1); x = -1, y = 3 → (-1, 3)","2(2) + 3(1) = k → k = 7
+Equation: 2x + 3y = 7
+Other solutions: x = 5, y = -1 → (5, -1); x = -1, y = 3 → (-1, 3)",True
+S01,Aarav Sharma,9,Final,Maths,Q5,3,3,,"(x + 2y + 3z)² = x² + (2y)² + (3z)² + 2(x)(2y) + 2(2y)(3z) + 2(3z)(x)
+= x² + 4y² + 9z² + 4xy + 12yz + 6xz","(x + 2y + 3z)² = x² + (2y)² + (3z)² + 2(x)(2y) + 2(2y)(3z) + 2(3z)(x)
+= x² + 4y² + 9z² + 4xy + 12yz + 6xz",True
+S01,Aarav Sharma,9,Final,Maths,Q6,3,3,,"s = (10 + 10 + 10)/2 = 15 cm
+Area = √(15 x 5 x 5 x 5) = √(3 x 5 x 5 x 5 x 5) = 25√3 cm² ≈ 43.3 cm²","s = (10 + 10 + 10)/2 = 15 cm
+Area = √(15 x 5 x 5 x 5) = √(3 x 5 x 5 x 5 x 5) = 25√3 cm² ≈ 43.3 cm²",True
+S01,Aarav Sharma,9,Final,Maths,Q7,3,3,,V = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 22 x 12 = 264 cm³,V = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 22 x 12 = 264 cm³,True
+S01,Aarav Sharma,9,Final,Maths,Q8,3,3,,"∠BDC = ∠BAC = 30° (angles in the same segment)
+In ΔBCD, ∠BCD = 180° - (∠DBC + ∠BDC) = 180° - (70° + 30°) = 80°","∠BDC = ∠BAC = 30° (angles in the same segment)
+In ΔBCD, ∠BCD = 180° - (∠DBC + ∠BDC) = 180° - (70° + 30°) = 80°",True
+S01,Aarav Sharma,9,Final,Maths,Q9,6,6,,"p(x) = x³ + 3x² - 4x - 12
+p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing p(x) by (x - 2): quotient = x² + 5x + 6
+x² + 5x + 6 = x² + 2x + 3x + 6 = (x + 2)(x + 3)
+So x³ + 3x² - 4x - 12 = (x - 2)(x + 2)(x + 3)","p(x) = x³ + 3x² - 4x - 12
+p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing p(x) by (x - 2): quotient = x² + 5x + 6
+x² + 5x + 6 = x² + 2x + 3x + 6 = (x + 2)(x + 3)
+So x³ + 3x² - 4x - 12 = (x - 2)(x + 2)(x + 3)",True
+S01,Aarav Sharma,9,Final,Maths,Q10,6,6,,"Marks (x) | Students (f) | fx
+10 | 2 | 20
+20 | 4 | 80
+30 | 8 | 240
+40 | 4 | 160
+50 | 2 | 100
+Σf = 20, Σfx = 600
+Mean = Σfx/Σf = 600/20 = 30
+Median: n = 20, so median = average of 10th and 11th values. Cumulative frequencies: 2, 6, 14, ... Both the 10th and 11th values are 30. Median = 30
+Mode = 30 (highest frequency, 8)","Marks (x) | Students (f) | fx
+10 | 2 | 20
+20 | 4 | 80
+30 | 8 | 240
+40 | 4 | 160
+50 | 2 | 100
+Σf = 20, Σfx = 600
+Mean = Σfx/Σf = 600/20 = 30
+Median: n = 20, so median = average of 10th and 11th values. Cumulative frequencies: 2, 6, 14, ... Both the 10th and 11th values are 30. Median = 30
+Mode = 30 (highest frequency, 8)",True
+S02,Priya Nair,9,Final,Maths,Q1,6,6,,"(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) ii
+(f) iii","(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) ii
+(f) iii",True
+S02,Priya Nair,9,Final,Maths,Q2,4,4,,"(a) 5√2
+(b) 7
+(c) 5
+(d) 15","(a) 5√2
+(b) 7
+(c) 5
+(d) 15",True
+S02,Priya Nair,9,Final,Maths,Q3,2.5,3,division step not shown,"Sum = 90, Mean = 18","Sum = 90, Mean = 18",True
+S02,Priya Nair,9,Final,Maths,Q4,3,3,,"k = 4 + 3 = 7
+(5, -1), (-1, 3)","k = 4 + 3 = 7
+(5, -1), (-1, 3)",True
+S02,Priya Nair,9,Final,Maths,Q5,2.5,3,identity not shown,x² + 4y² + 9z² + 4xy + 12yz + 6xz,x² + 4y² + 9z² + 4xy + 12yz + 6xz,True
+S02,Priya Nair,9,Final,Maths,Q6,3,3,,"s = 15
+√(15 x 5 x 5 x 5) = 25√3 cm²","s = 15
+√(15 x 5 x 5 x 5) = 25√3 cm²",True
+S02,Priya Nair,9,Final,Maths,Q7,3,3,,1/3 x 22/7 x 36 x 7 = 264 cm³,1/3 x 22/7 x 36 x 7 = 264 cm³,True
+S02,Priya Nair,9,Final,Maths,Q8,2,3,reason not given,"∠BDC = 30°
+∠BCD = 180 - 100 = 80°","∠BDC = 30°
+∠BCD = 180 - 100 = 80°",True
+S02,Priya Nair,9,Final,Maths,Q9,5,6,division not shown,"p(2) = 0
+Quotient = x² + 5x + 6 = (x + 2)(x + 3)
+Answer: (x - 2)(x + 2)(x + 3)","p(2) = 0
+Quotient = x² + 5x + 6 = (x + 2)(x + 3)
+Answer: (x - 2)(x + 2)(x + 3)",True
+S02,Priya Nair,9,Final,Maths,Q10,4.5,6,table and median working not shown,"Σfx = 600, Σf = 20
+Mean = 30
+Median = 30
+Mode = 30","Σfx = 600, Σf = 20
+Mean = 30
+Median = 30
+Mode = 30",True
+S03,Rohan Verma,9,Final,Maths,Q1,4,6,zeroes of linear polynomial; TSA of hemisphere,"(a) ii
+(b) [[iii]]
+(c) ii
+(d) ii
+(e) [[i]]
+(f) iii","(a) ii
+(b) iii
+(c) ii
+(d) ii
+(e) i
+(f) iii",True
+S03,Rohan Verma,9,Final,Maths,Q2,2,4,(x + 1/x)² - 2; median: arrange data first,"(a) 5√2
+(b) [[9]]
+(c) [[7]]
+(d) 15","(a) 5√2
+(b) 9
+(c) 7
+(d) 15",True
+S03,Rohan Verma,9,Final,Maths,Q3,3,3,,"12 + 15 + 18 + 20 + 25 = 90
+mean = 90/5 = 18","12 + 15 + 18 + 20 + 25 = 90
+mean = 90/5 = 18",True
+S03,Rohan Verma,9,Final,Maths,Q4,2,3,"(2, 1) is the given solution, not a new one","2 x 2 + 3 x 1 = 7
+k = 7
+(5, -1) and (2, 1)","2 x 2 + 3 x 1 = 7
+k = 7
+(5, -1) and (2, 1)",True
+S03,Rohan Verma,9,Final,Maths,Q5,1,3,product terms missing,[[x² + 4y² + 9z²]],x² + 4y² + 9z²,True
+S03,Rohan Verma,9,Final,Maths,Q6,3,3,,"s = 15
+area = √(15 x 5 x 5 x 5) = 25√3 cm²","s = 15
+area = √(15 x 5 x 5 x 5) = 25√3 cm²",True
+S03,Rohan Verma,9,Final,Maths,Q7,3,3,,1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,True
+S03,Rohan Verma,9,Final,Maths,Q8,2,3,reason not given; degree symbol missing,"∠BDC = 30
+∠BCD = 180 - 70 - 30 = 80","∠BDC = 30
+∠BCD = 180 - 70 - 30 = 80",True
+S03,Rohan Verma,9,Final,Maths,Q9,5.5,6,division steps brief,"p(2) = 8 + 12 - 8 - 12 = 0
+so x - 2 is a factor
+x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6)
+= (x - 2)(x + 2)(x + 3)","p(2) = 8 + 12 - 8 - 12 = 0
+so x - 2 is a factor
+x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6)
+= (x - 2)(x + 2)(x + 3)",True
+S03,Rohan Verma,9,Final,Maths,Q10,4.5,6,median not found,"fx = 20, 80, 240, 160, 100
+Σfx = 600
+mean = 600/20 = 30
+mode = 30","fx = 20, 80, 240, 160, 100
+Σfx = 600
+mean = 600/20 = 30
+mode = 30",True
+S04,Ananya Iyer,9,Final,Maths,Q1,6,6,,"(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal","(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal",True
+S04,Ananya Iyer,9,Final,Maths,Q2,3,4,(x + 1/x)² = x² + 1/x² + 2,"(a) 5√2
+(b) [[9]]
+(c) 5
+(d) 15","(a) 5√2
+(b) 9
+(c) 5
+(d) 15",True
+S04,Ananya Iyer,9,Final,Maths,Q3,3,3,,"Sum of observations = 90
+Number of observations = 5
+Mean = 90/5 = 18","Sum of observations = 90
+Number of observations = 5
+Mean = 90/5 = 18",True
+S04,Ananya Iyer,9,Final,Maths,Q4,2,3,transposition sign error in second solution,"Substituting x = 2, y = 1: 2(2) + 3(1) = k, so k = 7.
+The equation is 2x + 3y = 7.
+When x = 0, 3y = 7, y = 7/3: (0, 7/3)
+When y = 3, 2x = 7 [[+ 9]] = 16, x = 8: (8, 3)","Substituting x = 2, y = 1: 2(2) + 3(1) = k, so k = 7.
+The equation is 2x + 3y = 7.
+When x = 0, 3y = 7, y = 7/3: (0, 7/3)
+When y = 3, 2x = 7 + 9 = 16, x = 8: (8, 3)",True
+S04,Ananya Iyer,9,Final,Maths,Q5,1.5,3,"2ab terms: 4xy, 12yz, 6xz",(x + 2y + 3z)² = x² + 4y² + 9z² + 2xy + 6yz + 3xz,(x + 2y + 3z)² = x² + 4y² + 9z² + 2xy + 6yz + 3xz,True
+S04,Ananya Iyer,9,Final,Maths,Q6,3,3,,"s = 30/2 = 15 cm
+Area = √(s(s - a)(s - b)(s - c)) = √(15 x 5 x 5 x 5) = √(5⁴ x 3) = 25√3 cm²","s = 30/2 = 15 cm
+Area = √(s(s - a)(s - b)(s - c)) = √(15 x 5 x 5 x 5) = √(5⁴ x 3) = 25√3 cm²",True
+S04,Ananya Iyer,9,Final,Maths,Q7,3,3,,Volume of cone = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,Volume of cone = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,True
+S04,Ananya Iyer,9,Final,Maths,Q8,3,3,,"Angles in the same segment are equal, so ∠BDC = ∠BAC = 30°.
+In ΔBCD, ∠BCD = 180° - 70° - 30° = 80°.","Angles in the same segment are equal, so ∠BDC = ∠BAC = 30°.
+In ΔBCD, ∠BCD = 180° - 70° - 30° = 80°.",True
+S04,Ananya Iyer,9,Final,Maths,Q9,6,6,,"p(x) = x³ + 3x² - 4x - 12
+p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing: x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6)
+x² + 5x + 6 = x² + 2x + 3x + 6 = (x + 2)(x + 3)
+Hence p(x) = (x - 2)(x + 2)(x + 3)","p(x) = x³ + 3x² - 4x - 12
+p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing: x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6)
+x² + 5x + 6 = x² + 2x + 3x + 6 = (x + 2)(x + 3)
+Hence p(x) = (x - 2)(x + 2)(x + 3)",True
+S04,Ananya Iyer,9,Final,Maths,Q10,6,6,,"x | f | fx
+10 | 2 | 20
+20 | 4 | 80
+30 | 8 | 240
+40 | 4 | 160
+50 | 2 | 100
+Σf = 20, Σfx = 600
+Mean = 600/20 = 30
+Cumulative frequency: 2, 6, 14, 18, 20. The 10th and 11th observations are both 30, so median = 30.
+Mode = 30 (highest frequency 8).","x | f | fx
+10 | 2 | 20
+20 | 4 | 80
+30 | 8 | 240
+40 | 4 | 160
+50 | 2 | 100
+Σf = 20, Σfx = 600
+Mean = 600/20 = 30
+Cumulative frequency: 2, 6, 14, 18, 20. The 10th and 11th observations are both 30, so median = 30.
+Mode = 30 (highest frequency 8).",True
+S05,Kabir Singh,9,Final,Maths,Q1,3,6,MCQ errors,"(a) ii
+(b) [[iii]]
+(c) ii
+(d) ii
+(e) [[iii]]
+(f) [[i]]","(a) ii
+(b) iii
+(c) ii
+(d) ii
+(e) iii
+(f) i",True
+S05,Kabir Singh,9,Final,Maths,Q2,1,4,blanks; median: arrange first,"(a)
+(b)
+(c) [[7]]
+(d) 15","(a)
+(b)
+(c) 7
+(d) 15",True
+S05,Kabir Singh,9,Final,Maths,Q3,3,3,,"12 + 15 + 18 + 20 + 25 = 90
+90 / 5 = 18","12 + 15 + 18 + 20 + 25 = 90
+90 / 5 = 18",True
+S05,Kabir Singh,9,Final,Maths,Q4,1,3,k not stated; solutions missing,2 x 2 + 3 x 1 = 7,2 x 2 + 3 x 1 = 7,True
+S05,Kabir Singh,9,Final,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,9,Final,Maths,Q6,1,3,incomplete,s = 15,s = 15,True
+S05,Kabir Singh,9,Final,Maths,Q7,2.5,3,unit missing,1/3 x 22/7 x 6 x 6 x 7 = 264,1/3 x 22/7 x 6 x 6 x 7 = 264,True
+S05,Kabir Singh,9,Final,Maths,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,9,Final,Maths,Q9,2,6,incomplete,p(2) = 8 + 12 - 8 - 12 = 0,p(2) = 8 + 12 - 8 - 12 = 0,True
+S05,Kabir Singh,9,Final,Maths,Q10,3,6,median and mode not found,"20 + 80 + 240 + 160 + 100 = 600
+600 / 20 = 30","20 + 80 + 240 + 160 + 100 = 600
+600 / 20 = 30",True
+S06,Meera Joshi,9,Final,Maths,Q1,6,6,,"(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal","(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal",True
+S06,Meera Joshi,9,Final,Maths,Q2,4,4,,"(a) 5√2
+(b) 7
+(c) 5
+(d) 15","(a) 5√2
+(b) 7
+(c) 5
+(d) 15",True
+S06,Meera Joshi,9,Final,Maths,Q3,3,3,,Mean = Sum of observations / Number of observations = 90/5 = 18,Mean = Sum of observations / Number of observations = 90/5 = 18,True
+S06,Meera Joshi,9,Final,Maths,Q4,1,3,"(2, 1) is given; (1, 2) does not satisfy 2x + 3y = 7","k = 2(2) + 3(1) = 7
+[[Other solutions: (2, 1), (1, 2)]]","k = 2(2) + 3(1) = 7
+Other solutions: (2, 1), (1, 2)",True
+S06,Meera Joshi,9,Final,Maths,Q5,3,3,,"(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+(x + 2y + 3z)² = x² + 4y² + 9z² + 4xy + 12yz + 6zx","(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+(x + 2y + 3z)² = x² + 4y² + 9z² + 4xy + 12yz + 6zx",True
+S06,Meera Joshi,9,Final,Maths,Q6,3,3,,"s = 15 cm
+Area = √(15 x 5 x 5 x 5) = 25√3 cm²","s = 15 cm
+Area = √(15 x 5 x 5 x 5) = 25√3 cm²",True
+S06,Meera Joshi,9,Final,Maths,Q7,3,3,,Volume of cone = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,Volume of cone = 1/3 πr²h = 1/3 x 22/7 x 6 x 6 x 7 = 264 cm³,True
+S06,Meera Joshi,9,Final,Maths,Q8,1,3,"wrong pair of angles; ∠BDC = 30°, then ∠BCD = 80°","Angles in the same segment of a circle are equal.
+[[∠BCD = ∠BAC = 30°]]","Angles in the same segment of a circle are equal.
+∠BCD = ∠BAC = 30°",True
+S06,Meera Joshi,9,Final,Maths,Q9,6,6,,"p(2) = 8 + 12 - 8 - 12 = 0
+∴ (x - 2) is a factor.
+x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6) = (x - 2)(x + 2)(x + 3)","p(2) = 8 + 12 - 8 - 12 = 0
+∴ (x - 2) is a factor.
+x³ + 3x² - 4x - 12 = (x - 2)(x² + 5x + 6) = (x - 2)(x + 2)(x + 3)",True
+S06,Meera Joshi,9,Final,Maths,Q10,4,6,median method incorrect (answer coincidental),"Mean = Σfx/Σf = 600/20 = 30
+[[Median = (10 + 50)/2 = 30]]
+Mode = 30","Mean = Σfx/Σf = 600/20 = 30
+Median = (10 + 50)/2 = 30
+Mode = 30",True
+S07,Arjun Reddy,9,Final,Maths,Q1,6,6,,"ii, ii, ii, ii, ii, iii","ii, ii, ii, ii, ii, iii",True
+S07,Arjun Reddy,9,Final,Maths,Q2,4,4,,"5√2, 7, 5, 15","5√2, 7, 5, 15",True
+S07,Arjun Reddy,9,Final,Maths,Q3,2.5,3,sum not shown,90/5 = 18,90/5 = 18,True
+S07,Arjun Reddy,9,Final,Maths,Q4,3,3,,"k = 7. (5, -1), (-1, 3)","k = 7. (5, -1), (-1, 3)",True
+S07,Arjun Reddy,9,Final,Maths,Q5,2.5,3,identity not shown,x² + 4y² + 9z² + 4xy + 12yz + 6xz,x² + 4y² + 9z² + 4xy + 12yz + 6xz,True
+S07,Arjun Reddy,9,Final,Maths,Q6,3,3,,"s = 15, A = √(15.5.5.5) = 25√3 cm²","s = 15, A = √(15.5.5.5) = 25√3 cm²",True
+S07,Arjun Reddy,9,Final,Maths,Q7,3,3,,1/3 x 22/7 x 36 x 7 = 264 cm³,1/3 x 22/7 x 36 x 7 = 264 cm³,True
+S07,Arjun Reddy,9,Final,Maths,Q8,3,3,,"∠BDC = ∠BAC = 30° (same seg.), ∠BCD = 180 - 70 - 30 = 80°","∠BDC = ∠BAC = 30° (same seg.), ∠BCD = 180 - 70 - 30 = 80°",True
+S07,Arjun Reddy,9,Final,Maths,Q9,5,6,division not shown,p(2) = 0 → (x-2) factor. ÷ → x²+5x+6 = (x+2)(x+3). ans (x-2)(x+2)(x+3),p(2) = 0 → (x-2) factor. ÷ → x²+5x+6 = (x+2)(x+3). ans (x-2)(x+2)(x+3),True
+S07,Arjun Reddy,9,Final,Maths,Q10,5,6,table not drawn,"Σfx = 600, Σf = 20, mean = 30. median = 30 (10th & 11th). mode = 30","Σfx = 600, Σf = 20, mean = 30. median = 30 (10th & 11th). mode = 30",True
+S08,Sneha Patil,9,Final,Maths,Q1,6,6,,"(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal","(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal",True
+S08,Sneha Patil,9,Final,Maths,Q2,4,4,,"(a) 5√2
+(b) 7
+(c) 5
+(d) 15","(a) 5√2
+(b) 7
+(c) 5
+(d) 15",True
+S08,Sneha Patil,9,Final,Maths,Q3,3,3,,"Sum = 12 + 15 + 18 + 20 + 25 = 90
+Number of observations = 5
+Mean = 90/5 = 18","Sum = 12 + 15 + 18 + 20 + 25 = 90
+Number of observations = 5
+Mean = 90/5 = 18",True
+S08,Sneha Patil,9,Final,Maths,Q4,3,3,,"Put x = 2, y = 1 in 2x + 3y = k
+2(2) + 3(1) = k
+k = 7
+Equation: 2x + 3y = 7
+Put x = 5: 10 + 3y = 7, y = -1 → (5, -1)
+Put x = -1: -2 + 3y = 7, y = 3 → (-1, 3)","Put x = 2, y = 1 in 2x + 3y = k
+2(2) + 3(1) = k
+k = 7
+Equation: 2x + 3y = 7
+Put x = 5: 10 + 3y = 7, y = -1 → (5, -1)
+Put x = -1: -2 + 3y = 7, y = 3 → (-1, 3)",True
+S08,Sneha Patil,9,Final,Maths,Q5,3,3,,"Using (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+(x + 2y + 3z)² = x² + (2y)² + (3z)² + 2(x)(2y) + 2(2y)(3z) + 2(3z)(x)
+= x² + 4y² + 9z² + 4xy + 12yz + 6xz","Using (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+(x + 2y + 3z)² = x² + (2y)² + (3z)² + 2(x)(2y) + 2(2y)(3z) + 2(3z)(x)
+= x² + 4y² + 9z² + 4xy + 12yz + 6xz",True
+S08,Sneha Patil,9,Final,Maths,Q6,3,3,,"a = b = c = 10 cm
+s = 30/2 = 15 cm
+Area = √(15 x 5 x 5 x 5)
+= √(3 x 5 x 5 x 5 x 5)
+= 25√3 cm²","a = b = c = 10 cm
+s = 30/2 = 15 cm
+Area = √(15 x 5 x 5 x 5)
+= √(3 x 5 x 5 x 5 x 5)
+= 25√3 cm²",True
+S08,Sneha Patil,9,Final,Maths,Q7,3,3,,"r = 6 cm, h = 7 cm
+V = 1/3 πr²h
+= 1/3 x 22/7 x 6 x 6 x 7
+= 22 x 2 x 6
+= 264 cm³","r = 6 cm, h = 7 cm
+V = 1/3 πr²h
+= 1/3 x 22/7 x 6 x 6 x 7
+= 22 x 2 x 6
+= 264 cm³",True
+S08,Sneha Patil,9,Final,Maths,Q8,3,3,,"∠BDC = ∠BAC = 30° (angles in the same segment)
+In ΔBCD,
+∠DBC + ∠BDC + ∠BCD = 180°
+70° + 30° + ∠BCD = 180°
+∠BCD = 80°","∠BDC = ∠BAC = 30° (angles in the same segment)
+In ΔBCD,
+∠DBC + ∠BDC + ∠BCD = 180°
+70° + 30° + ∠BCD = 180°
+∠BCD = 80°",True
+S08,Sneha Patil,9,Final,Maths,Q9,6,6,,"p(x) = x³ + 3x² - 4x - 12
+p(2) = 2³ + 3(2)² - 4(2) - 12 = 8 + 12 - 8 - 12 = 0
+∴ (x - 2) is a factor.
+On dividing p(x) by (x - 2), quotient = x² + 5x + 6
+x² + 5x + 6 = x² + 2x + 3x + 6
+= x(x + 2) + 3(x + 2)
+= (x + 2)(x + 3)
+∴ p(x) = (x - 2)(x + 2)(x + 3)","p(x) = x³ + 3x² - 4x - 12
+p(2) = 2³ + 3(2)² - 4(2) - 12 = 8 + 12 - 8 - 12 = 0
+∴ (x - 2) is a factor.
+On dividing p(x) by (x - 2), quotient = x² + 5x + 6
+x² + 5x + 6 = x² + 2x + 3x + 6
+= x(x + 2) + 3(x + 2)
+= (x + 2)(x + 3)
+∴ p(x) = (x - 2)(x + 2)(x + 3)",True
+S08,Sneha Patil,9,Final,Maths,Q10,6,6,,"Marks (x) | f | fx | cf
+10 | 2 | 20 | 2
+20 | 4 | 80 | 6
+30 | 8 | 240 | 14
+40 | 4 | 160 | 18
+50 | 2 | 100 | 20
+Σf = 20, Σfx = 600
+Mean = Σfx/Σf = 600/20 = 30
+Median: n = 20 (even), median = average of 10th and 11th observations = (30 + 30)/2 = 30
+Mode = 30 (maximum frequency)","Marks (x) | f | fx | cf
+10 | 2 | 20 | 2
+20 | 4 | 80 | 6
+30 | 8 | 240 | 14
+40 | 4 | 160 | 18
+50 | 2 | 100 | 20
+Σf = 20, Σfx = 600
+Mean = Σfx/Σf = 600/20 = 30
+Median: n = 20 (even), median = average of 10th and 11th observations = (30 + 30)/2 = 30
+Mode = 30 (maximum frequency)",True
+S09,Vihaan Gupta,9,Final,Maths,Q1,3,6,MCQ errors,"(a) [[i]]
+(b) ii
+(c) ii
+(d) ii
+(e) [[iii]]
+(f) [[i]]","(a) i
+(b) ii
+(c) ii
+(d) ii
+(e) iii
+(f) i",True
+S09,Vihaan Gupta,9,Final,Maths,Q2,1,4,blanks,"(a)
+(b)
+(c)
+(d) 15","(a)
+(b)
+(c)
+(d) 15",True
+S09,Vihaan Gupta,9,Final,Maths,Q3,1,3,did not divide,12 + 15 + 18 + 20 + 25 = 90,12 + 15 + 18 + 20 + 25 = 90,True
+S09,Vihaan Gupta,9,Final,Maths,Q4,1,3,incomplete,4 + 3 = 7,4 + 3 = 7,True
+S09,Vihaan Gupta,9,Final,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Maths,Q7,0,3,formula not used,6 x 7 = [[42]],6 x 7 = 42,True
+S09,Vihaan Gupta,9,Final,Maths,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Maths,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,9,Final,Maths,Q10,1,6,mean and median not found,mode = 30,mode = 30,True
+S10,Ishita Banerjee,9,Final,Maths,Q1,6,6,,"(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal","(a) (ii) non-terminating recurring
+(b) (ii) 1
+(c) (ii) 3
+(d) (ii) (0, 0)
+(e) (ii) 3πr²
+(f) (iii) equal",True
+S10,Ishita Banerjee,9,Final,Maths,Q2,4,4,,"(a) 5√2
+(b) 7
+(c) 5
+(d) 15","(a) 5√2
+(b) 7
+(c) 5
+(d) 15",True
+S10,Ishita Banerjee,9,Final,Maths,Q3,3,3,,"Sum = 90, so mean = 90/5 = 18.","Sum = 90, so mean = 90/5 = 18.",True
+S10,Ishita Banerjee,9,Final,Maths,Q4,3,3,,"2(2) + 3(1) = k, so k = 7.
+Other solutions of 2x + 3y = 7: (5, -1) and (-4, 5).","2(2) + 3(1) = k, so k = 7.
+Other solutions of 2x + 3y = 7: (5, -1) and (-4, 5).",True
+S10,Ishita Banerjee,9,Final,Maths,Q5,3,3,,"Using (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca:
+x² + 4y² + 9z² + 4xy + 12yz + 6xz","Using (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca:
+x² + 4y² + 9z² + 4xy + 12yz + 6xz",True
+S10,Ishita Banerjee,9,Final,Maths,Q6,3,3,,"s = 15 cm, so area = √(15 x 5 x 5 x 5) = 25√3 cm² ≈ 43.3 cm². (It matches the formula √3/4 x a² too!)","s = 15 cm, so area = √(15 x 5 x 5 x 5) = 25√3 cm² ≈ 43.3 cm². (It matches the formula √3/4 x a² too!)",True
+S10,Ishita Banerjee,9,Final,Maths,Q7,3,3,,V = 1/3 πr²h = 1/3 x 22/7 x 36 x 7 = 264 cm³,V = 1/3 πr²h = 1/3 x 22/7 x 36 x 7 = 264 cm³,True
+S10,Ishita Banerjee,9,Final,Maths,Q8,3,3,,"∠BDC = ∠BAC = 30° (angles in the same segment). In ΔBCD, ∠BCD = 180° - 70° - 30° = 80°.","∠BDC = ∠BAC = 30° (angles in the same segment). In ΔBCD, ∠BCD = 180° - 70° - 30° = 80°.",True
+S10,Ishita Banerjee,9,Final,Maths,Q9,6,6,,"p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing gives x² + 5x + 6 = (x + 2)(x + 3).
+Hence x³ + 3x² - 4x - 12 = (x - 2)(x + 2)(x + 3).
+(Alternatively, grouping: x²(x + 3) - 4(x + 3) = (x² - 4)(x + 3).)","p(2) = 8 + 12 - 8 - 12 = 0, so (x - 2) is a factor.
+Dividing gives x² + 5x + 6 = (x + 2)(x + 3).
+Hence x³ + 3x² - 4x - 12 = (x - 2)(x + 2)(x + 3).
+(Alternatively, grouping: x²(x + 3) - 4(x + 3) = (x² - 4)(x + 3).)",True
+S10,Ishita Banerjee,9,Final,Maths,Q10,6,6,,"x | f | fx | cf
+10 | 2 | 20 | 2
+20 | 4 | 80 | 6
+30 | 8 | 240 | 14
+40 | 4 | 160 | 18
+50 | 2 | 100 | 20
+Mean = 600/20 = 30
+Median = average of 10th and 11th values = 30
+Mode = 30 (highest frequency)
+The distribution is symmetric, so mean = median = mode.","x | f | fx | cf
+10 | 2 | 20 | 2
+20 | 4 | 80 | 6
+30 | 8 | 240 | 14
+40 | 4 | 160 | 18
+50 | 2 | 100 | 20
+Mean = 600/20 = 30
+Median = average of 10th and 11th values = 30
+Mode = 30 (highest frequency)
+The distribution is symmetric, so mean = median = mode.",True

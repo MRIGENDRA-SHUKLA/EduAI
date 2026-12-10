@@ -1,0 +1,729 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,8,UT-2,English,Q1,5,5,,"(a) It visits every Saturday.
+(b) There are shelves with more than two thousand books and a corner with cushions.
+(c) She noticed that many village schools had no library at all.
+(d) Two books.
+(e) Read the book and then tell her a story from it.","(a) It visits every Saturday.
+(b) There are shelves with more than two thousand books and a corner with cushions.
+(c) She noticed that many village schools had no library at all.
+(d) Two books.
+(e) Read the book and then tell her a story from it.",True
+S01,Aarav Sharma,8,UT-2,English,Q2,3,3,,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.",True
+S01,Aarav Sharma,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S01,Aarav Sharma,8,UT-2,English,Q4,5,5,,"The Magic of Books
+by Aarav Sharma
+Books are our best friends. They never argue, never leave and always teach us something new. Reading improves our vocabulary, imagination and concentration. A good story lets us travel to faraway lands and live many lives in one. Books like 'The Diary of a Young Girl' teach us courage, while science books explain how the world works. Sadly, today many children spend hours on mobile phones and very little time reading. Schools should have a reading period every day, and parents should read with their children. Even twenty minutes of reading a day can make a big difference. Let us switch off the screen and open a book.","The Magic of Books
+by Aarav Sharma
+Books are our best friends. They never argue, never leave and always teach us something new. Reading improves our vocabulary, imagination and concentration. A good story lets us travel to faraway lands and live many lives in one. Books like 'The Diary of a Young Girl' teach us courage, while science books explain how the world works. Sadly, today many children spend hours on mobile phones and very little time reading. Schools should have a reading period every day, and parents should read with their children. Even twenty minutes of reading a day can make a big difference. Let us switch off the screen and open a book.",True
+S01,Aarav Sharma,8,UT-2,English,Q5,2,2,,"Hughie Erskine was a handsome and charming young man, but he had no profession and very little money. He loved Laura, but her father would not let them marry until Hughie had ten thousand pounds of his own.","Hughie Erskine was a handsome and charming young man, but he had no profession and very little money. He loved Laura, but her father would not let them marry until Hughie had ten thousand pounds of his own.",True
+S01,Aarav Sharma,8,UT-2,English,Q6,3,3,,"Out of pity, Hughie gave his only sovereign to the old 'beggar' who was posing for his friend Alan Trevor. The surprise was that the beggar was actually Baron Hausberg, one of the richest men in Europe. He sent Hughie a cheque for ten thousand pounds as a wedding present.","Out of pity, Hughie gave his only sovereign to the old 'beggar' who was posing for his friend Alan Trevor. The surprise was that the beggar was actually Baron Hausberg, one of the richest men in Europe. He sent Hughie a cheque for ten thousand pounds as a wedding present.",True
+S02,Priya Nair,8,UT-2,English,Q1,5,5,,"(a) Every Saturday
+(b) Book shelves
+(c) Villages had no library
+(d) Two
+(e) Read and tell a story","(a) Every Saturday
+(b) Book shelves
+(c) Villages had no library
+(d) Two
+(e) Read and tell a story",True
+S02,Priya Nair,8,UT-2,English,Q2,2,3,continuous passive: is being written,"(a) The mouse was chased by the cat.
+(b) A letter [[is written]] by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is written by her.
+(c) The work has been finished by them.",True
+S02,Priya Nair,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S02,Priya Nair,8,UT-2,English,Q4,2.5,5,byline missing; far below word limit,"Reading Books
+Reading is a good habit. It gives knowledge and improves vocabulary. It also helps in exams. We should read books daily instead of watching TV.","Reading Books
+Reading is a good habit. It gives knowledge and improves vocabulary. It also helps in exams. We should read books daily instead of watching TV.",True
+S02,Priya Nair,8,UT-2,English,Q5,2,2,,"He was a young man with no money. Laura's father wanted 10,000 pounds.","He was a young man with no money. Laura's father wanted 10,000 pounds.",True
+S02,Priya Nair,8,UT-2,English,Q6,2.5,3,too brief,"He gave a sovereign. The beggar was a rich Baron who gave him 10,000 pounds.","He gave a sovereign. The beggar was a rich Baron who gave him 10,000 pounds.",True
+S03,Rohan Verma,8,UT-2,English,Q1,5,5,no capital letters,"(a) every saturday
+(b) shelves with books and cushions
+(c) because the village schools had no library
+(d) two
+(e) read the book and tell a story","(a) every saturday
+(b) shelves with books and cushions
+(c) because the village schools had no library
+(d) two
+(e) read the book and tell a story",True
+S03,Rohan Verma,8,UT-2,English,Q2,1,3,passive voice forms,"(a) the mouse was chased by the cat
+(b) a letter is [[been]] written by her
+(c) the work [[is]] finished by them","(a) the mouse was chased by the cat
+(b) a letter is been written by her
+(c) the work is finished by them",True
+S03,Rohan Verma,8,UT-2,English,Q3,2,2,,"(a) must
+(b) may","(a) must
+(b) may",True
+S03,Rohan Verma,8,UT-2,English,Q4,3,5,run-on sentences; no capital letters,"why we should read books
+by Rohan
+reading books is very good for us because it gives us knowledge and we learn new words and our english becomes good and we can know about other places and people. i like to read comics and adventure books. now a days kids only play games on mobile and they dont read books and this is not good. we should read at least one book every week and also go to the library.","why we should read books
+by Rohan
+reading books is very good for us because it gives us knowledge and we learn new words and our english becomes good and we can know about other places and people. i like to read comics and adventure books. now a days kids only play games on mobile and they dont read books and this is not good. we should read at least one book every week and also go to the library.",True
+S03,Rohan Verma,8,UT-2,English,Q5,1.5,2,ten thousand pounds condition missing,hughie was a nice young man but he had no money and laura's father did not let him marry her,hughie was a nice young man but he had no money and laura's father did not let him marry her,True
+S03,Rohan Verma,8,UT-2,English,Q6,2.5,3,spelling,he gave the beggar one coin and the beggar was a rich [[baran]] and he gave hughie ten thousand pounds for the wedding,he gave the beggar one coin and the beggar was a rich baran and he gave hughie ten thousand pounds for the wedding,True
+S04,Ananya Iyer,8,UT-2,English,Q1,5,5,,"(a) Every Saturday.
+(b) Shelves holding over two thousand books and a cushioned reading corner.
+(c) She saw that many village schools had no library at all.
+(d) Two books.
+(e) Read the book, then tell her a story from it.","(a) Every Saturday.
+(b) Shelves holding over two thousand books and a cushioned reading corner.
+(c) She saw that many village schools had no library at all.
+(d) Two books.
+(e) Read the book, then tell her a story from it.",True
+S04,Ananya Iyer,8,UT-2,English,Q2,3,3,,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.",True
+S04,Ananya Iyer,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S04,Ananya Iyer,8,UT-2,English,Q4,5,5,,"Why Books Still Matter
+by Ananya Iyer
+In a world of reels and notifications, the quiet act of reading a book has become rare, yet it has never been more important. Reading trains our minds to focus for long periods, something scrolling cannot do. It enriches our vocabulary and sharpens our thinking. More importantly, books build empathy: when we read about a girl hiding in an attic in wartime, or a boy growing up in a Malgudi village, we learn to see the world through other eyes. Schools must protect library periods, and families can set aside a reading hour each evening. A book, after all, is a door that never closes.","Why Books Still Matter
+by Ananya Iyer
+In a world of reels and notifications, the quiet act of reading a book has become rare, yet it has never been more important. Reading trains our minds to focus for long periods, something scrolling cannot do. It enriches our vocabulary and sharpens our thinking. More importantly, books build empathy: when we read about a girl hiding in an attic in wartime, or a boy growing up in a Malgudi village, we learn to see the world through other eyes. Schools must protect library periods, and families can set aside a reading hour each evening. A book, after all, is a door that never closes.",True
+S04,Ananya Iyer,8,UT-2,English,Q5,2,2,,"Hughie Erskine was a delightful, good-looking young man who had tried many professions but succeeded in none. He was in love with Laura Merton, but her father, a retired colonel, refused to allow the marriage until Hughie had ten thousand pounds.","Hughie Erskine was a delightful, good-looking young man who had tried many professions but succeeded in none. He was in love with Laura Merton, but her father, a retired colonel, refused to allow the marriage until Hughie had ten thousand pounds.",True
+S04,Ananya Iyer,8,UT-2,English,Q6,3,3,,"Moved by pity, Hughie gave the ragged old model his only sovereign, though it meant walking home. The 'beggar' turned out to be Baron Hausberg, a millionaire, who sent ten thousand pounds as a wedding gift with a note: 'From an old beggar'.","Moved by pity, Hughie gave the ragged old model his only sovereign, though it meant walking home. The 'beggar' turned out to be Baron Hausberg, a millionaire, who sent ten thousand pounds as a wedding gift with a note: 'From an old beggar'.",True
+S05,Kabir Singh,8,UT-2,English,Q1,3.5,5,incomplete; blank,"(a) Saturday
+(b) books
+(c) no library
+(d) 2
+(e)","(a) Saturday
+(b) books
+(c) no library
+(d) 2
+(e)",True
+S05,Kabir Singh,8,UT-2,English,Q2,0.5,3,tense in passive; blanks,"(a) The mouse [[is chased]] by the cat.
+(b)
+(c)","(a) The mouse is chased by the cat.
+(b)
+(c)",True
+S05,Kabir Singh,8,UT-2,English,Q3,1,2,permission: May,"(a) must
+(b) [[Must]]","(a) must
+(b) Must",True
+S05,Kabir Singh,8,UT-2,English,Q4,1.5,5,byline missing; tense; far below word limit,"Reading books
+Reading books [[is giving]] knowledge. My father [[is reading]] newspaper daily. I [[am liking]] comics. We should read books.","Reading books
+Reading books is giving knowledge. My father is reading newspaper daily. I am liking comics. We should read books.",True
+S05,Kabir Singh,8,UT-2,English,Q5,1,2,incomplete,Hughie [[is having]] no money.,Hughie is having no money.,True
+S05,Kabir Singh,8,UT-2,English,Q6,0,3,not attempted,,,False
+S06,Meera Joshi,8,UT-2,English,Q1,4.5,5,(b) reading corner missing,"(a) The Reading Bus visits the villages every Saturday.
+(b) There are shelves holding more than two thousand books.
+(c) Many village schools had no library at all.
+(d) Children can borrow two books each week.
+(e) 'Read the book, and then tell me a story from it.'","(a) The Reading Bus visits the villages every Saturday.
+(b) There are shelves holding more than two thousand books.
+(c) Many village schools had no library at all.
+(d) Children can borrow two books each week.
+(e) 'Read the book, and then tell me a story from it.'",True
+S06,Meera Joshi,8,UT-2,English,Q2,3,3,,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.",True
+S06,Meera Joshi,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S06,Meera Joshi,8,UT-2,English,Q4,2.5,5,memorised quotations; no development; below word limit,"Importance of Reading Books
+by ABC
+[[Books are our best friends. Reading makes a full man. Books are a storehouse of knowledge. A room without books is like a body without a soul.]] We should read good books.","Importance of Reading Books
+by ABC
+Books are our best friends. Reading makes a full man. Books are a storehouse of knowledge. A room without books is like a body without a soul. We should read good books.",True
+S06,Meera Joshi,8,UT-2,English,Q5,2,2,,Hughie Erskine was a wonderfully good-looking young man. He had no profession. He loved Laura Merton. Her father wanted Hughie to have ten thousand pounds before marriage.,Hughie Erskine was a wonderfully good-looking young man. He had no profession. He loved Laura Merton. Her father wanted Hughie to have ten thousand pounds before marriage.,True
+S06,Meera Joshi,8,UT-2,English,Q6,1,3,surprise ending not explained,Hughie gave the beggar a sovereign.,Hughie gave the beggar a sovereign.,True
+S07,Arjun Reddy,8,UT-2,English,Q1,4.5,5,abbreviations,"(a) every Sat
+(b) shelves, 2000+ books, cushion corner
+(c) village schools had no library
+(d) 2
+(e) read + tell a story","(a) every Sat
+(b) shelves, 2000+ books, cushion corner
+(c) village schools had no library
+(d) 2
+(e) read + tell a story",True
+S07,Arjun Reddy,8,UT-2,English,Q2,3,3,,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.",True
+S07,Arjun Reddy,8,UT-2,English,Q3,2,2,,(a) must (b) May,(a) must (b) May,True
+S07,Arjun Reddy,8,UT-2,English,Q4,2.5,5,symbols and abbreviations; below word limit,"Read More!
+by Arjun
+Books > phones. Reading ~~imp~~ improves vocab, focus and imagination. I read Harry Potter in 2 weeks and couldn't stop. Kids today only game. Schools should have ~~lib~~ library periods.","Read More!
+by Arjun
+Books > phones. Reading imp improves vocab, focus and imagination. I read Harry Potter in 2 weeks and couldn't stop. Kids today only game. Schools should have lib library periods.",True
+S07,Arjun Reddy,8,UT-2,English,Q5,1.5,2,not in sentences,"handsome guy, no money, Laura's dad wanted £10,000","handsome guy, no money, Laura's dad wanted £10,000",True
+S07,Arjun Reddy,8,UT-2,English,Q6,1,3,incomplete - ran out of time,gave his last ~~coin~~ sovereign. beggar was,gave his last coin sovereign. beggar was,True
+S08,Sneha Patil,8,UT-2,English,Q1,5,5,,"(a) Every Saturday.
+(b) Shelves with more than two thousand books and a corner with cushions.
+(c) Because many village schools had no library.
+(d) Two books.
+(e) Read the book and tell her a story from it.","(a) Every Saturday.
+(b) Shelves with more than two thousand books and a corner with cushions.
+(c) Because many village schools had no library.
+(d) Two books.
+(e) Read the book and tell her a story from it.",True
+S08,Sneha Patil,8,UT-2,English,Q2,2.5,3,subject-verb agreement,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work [[have]] been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work have been finished by them.",True
+S08,Sneha Patil,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S08,Sneha Patil,8,UT-2,English,Q4,4.5,5,slightly below word limit,"The Joy of Reading
+by Sneha Patil
+Reading books is one of the best habits a person can have. Books give us knowledge about history, science and different cultures. They improve our language and help us express our thoughts. Stories also teach us values like honesty and kindness. When I read Marathi stories with my grandmother, I learn about our traditions. Today many children spend more time on phones than on books. Parents and teachers should encourage reading by gifting books and visiting libraries. Reading even fifteen minutes daily can change our life.","The Joy of Reading
+by Sneha Patil
+Reading books is one of the best habits a person can have. Books give us knowledge about history, science and different cultures. They improve our language and help us express our thoughts. Stories also teach us values like honesty and kindness. When I read Marathi stories with my grandmother, I learn about our traditions. Today many children spend more time on phones than on books. Parents and teachers should encourage reading by gifting books and visiting libraries. Reading even fifteen minutes daily can change our life.",True
+S08,Sneha Patil,8,UT-2,English,Q5,2,2,tense,Hughie Erskine was a handsome young man but he had no job and no money. Laura's father said he can marry her only when he [[has]] ten thousand pounds.,Hughie Erskine was a handsome young man but he had no job and no money. Laura's father said he can marry her only when he has ten thousand pounds.,True
+S08,Sneha Patil,8,UT-2,English,Q6,3,3,,"Hughie gave his only sovereign to the beggar because he felt pity. Later he came to know that the beggar was Baron Hausberg, a very rich man. The Baron sent him ten thousand pounds as wedding gift.","Hughie gave his only sovereign to the beggar because he felt pity. Later he came to know that the beggar was Baron Hausberg, a very rich man. The Baron sent him ten thousand pounds as wedding gift.",True
+S09,Vihaan Gupta,8,UT-2,English,Q1,2,5,b/d reversal; blanks,"(a) saturbay
+(b) books
+(c)
+(d) 2
+(e)","(a) saturbay
+(b) books
+(c)
+(d) 2
+(e)",True
+S09,Vihaan Gupta,8,UT-2,English,Q2,0,3,passive form; blanks,"(a) the mouse [[chase]] by cat
+(b)
+(c)","(a) the mouse chase by cat
+(b)
+(c)",True
+S09,Vihaan Gupta,8,UT-2,English,Q3,1,2,blank,"(a) must
+(b)","(a) must
+(b)",True
+S09,Vihaan Gupta,8,UT-2,English,Q4,1,5,b/d reversal; byline missing; far below word limit,"reading
+books are goob we learn new things i like story books","reading
+books are goob we learn new things i like story books",True
+S09,Vihaan Gupta,8,UT-2,English,Q5,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,8,UT-2,English,Q1,5,5,,"(a) Every Saturday, like clockwork.
+(b) Shelves bursting with over two thousand books, and a cosy cushioned corner.
+(c) She noticed that many village schools had no library at all.
+(d) Two books a week.
+(e) Read the book, then tell her a story from it.","(a) Every Saturday, like clockwork.
+(b) Shelves bursting with over two thousand books, and a cosy cushioned corner.
+(c) She noticed that many village schools had no library at all.
+(d) Two books a week.
+(e) Read the book, then tell her a story from it.",True
+S10,Ishita Banerjee,8,UT-2,English,Q2,3,3,,"(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.","(a) The mouse was chased by the cat.
+(b) A letter is being written by her.
+(c) The work has been finished by them.",True
+S10,Ishita Banerjee,8,UT-2,English,Q3,2,2,,"(a) must
+(b) May","(a) must
+(b) May",True
+S10,Ishita Banerjee,8,UT-2,English,Q4,4,5,over word limit; digression,"Between the Pages
+by Ishita Banerjee
+A book is a passport to a thousand worlds. When I read, I have walked the streets of Victorian London with Sherlock Holmes and sailed the Bay of Bengal with Satyajit Ray's Professor Shonku. Reading nurtures imagination, enriches vocabulary and cultivates empathy. [[Studies have shown that people who read fiction are better at understanding others' emotions. In Finland, which has one of the best education systems in the world, almost every town has a beautiful public library, and children borrow dozens of books each year.]] Unfortunately, screens are stealing our attention. Let us make reading a daily ritual, because a reader lives a thousand lives before he dies.","Between the Pages
+by Ishita Banerjee
+A book is a passport to a thousand worlds. When I read, I have walked the streets of Victorian London with Sherlock Holmes and sailed the Bay of Bengal with Satyajit Ray's Professor Shonku. Reading nurtures imagination, enriches vocabulary and cultivates empathy. Studies have shown that people who read fiction are better at understanding others' emotions. In Finland, which has one of the best education systems in the world, almost every town has a beautiful public library, and children borrow dozens of books each year. Unfortunately, screens are stealing our attention. Let us make reading a daily ritual, because a reader lives a thousand lives before he dies.",True
+S10,Ishita Banerjee,8,UT-2,English,Q5,2,2,,"Hughie Erskine was a charming, handsome young man with a delightful nature, but he was perpetually penniless and had failed at every profession. Laura's father, a retired colonel, declared that Hughie could marry her only when he had ten thousand pounds.","Hughie Erskine was a charming, handsome young man with a delightful nature, but he was perpetually penniless and had failed at every profession. Laura's father, a retired colonel, declared that Hughie could marry her only when he had ten thousand pounds.",True
+S10,Ishita Banerjee,8,UT-2,English,Q6,3,3,,"Filled with compassion, Hughie gave his last sovereign to the wrinkled old 'beggar'. The twist: the beggar was Baron Hausberg, a fabulously wealthy financier who was being painted in rags! He sent ten thousand pounds as a wedding present. Wilde shows that kindness is never wasted.","Filled with compassion, Hughie gave his last sovereign to the wrinkled old 'beggar'. The twist: the beggar was Baron Hausberg, a fabulously wealthy financier who was being painted in rags! He sent ten thousand pounds as a wedding present. Wilde shows that kindness is never wasted.",True
+S01,Aarav Sharma,8,UT-2,Science,Q1,4,4,,"(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle","(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle",True
+S01,Aarav Sharma,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S01,Aarav Sharma,8,UT-2,Science,Q3,2,2,,"1. Plastic is non-biodegradable and remains in the environment for many years.
+2. Animals swallow plastic bags, which can choke them.","1. Plastic is non-biodegradable and remains in the environment for many years.
+2. Animals swallow plastic bags, which can choke them.",True
+S01,Aarav Sharma,8,UT-2,Science,Q4,3,3,,"1. Thermoplastics soften on heating; thermosetting plastics do not.
+2. Thermoplastics can be remoulded; thermosetting plastics cannot.
+3. Examples: PVC, polythene (thermoplastic); bakelite, melamine (thermosetting).","1. Thermoplastics soften on heating; thermosetting plastics do not.
+2. Thermoplastics can be remoulded; thermosetting plastics cannot.
+3. Examples: PVC, polythene (thermoplastic); bakelite, melamine (thermosetting).",True
+S01,Aarav Sharma,8,UT-2,Science,Q5,3,3,,"(a) Sodium reacts vigorously with oxygen and moisture in the air and catches fire, so it is stored in kerosene.
+(b) Iron displaces copper from copper sulphate. The blue solution turns green and a brown coating of copper forms on the nail.","(a) Sodium reacts vigorously with oxygen and moisture in the air and catches fire, so it is stored in kerosene.
+(b) Iron displaces copper from copper sulphate. The blue solution turns green and a brown coating of copper forms on the nail.",True
+S01,Aarav Sharma,8,UT-2,Science,Q6,3,3,,"1. Metals are lustrous; non-metals are dull.
+2. Metals are malleable and ductile; non-metals are brittle.
+3. Metals are good conductors of heat and electricity; non-metals are poor conductors.","1. Metals are lustrous; non-metals are dull.
+2. Metals are malleable and ductile; non-metals are brittle.
+3. Metals are good conductors of heat and electricity; non-metals are poor conductors.",True
+S01,Aarav Sharma,8,UT-2,Science,Q7,2.5,3,recover example vague,"The 4R principle is Reduce, Reuse, Recycle and Recover.
+Reduce: use less plastic.
+Reuse: use glass jars to store things.
+Recycle: send plastic bottles for recycling.
+Recover: [[burn waste]] to get energy.","The 4R principle is Reduce, Reuse, Recycle and Recover.
+Reduce: use less plastic.
+Reuse: use glass jars to store things.
+Recycle: send plastic bottles for recycling.
+Recover: burn waste to get energy.",True
+S02,Priya Nair,8,UT-2,Science,Q1,4,4,,"(a) i
+(b) ii
+(c) ii
+(d) iii","(a) i
+(b) ii
+(c) ii
+(d) iii",True
+S02,Priya Nair,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S02,Priya Nair,8,UT-2,Science,Q3,2,2,,Non-biodegradable. Burning gives toxic gases.,Non-biodegradable. Burning gives toxic gases.,True
+S02,Priya Nair,8,UT-2,Science,Q4,2,3,only two differences,"Thermoplastic softens on heating, thermosetting does not. PVC and bakelite.","Thermoplastic softens on heating, thermosetting does not. PVC and bakelite.",True
+S02,Priya Nair,8,UT-2,Science,Q5,2,3,displacement and copper coating not mentioned,"(a) It catches fire in air.
+(b) Solution turns green.","(a) It catches fire in air.
+(b) Solution turns green.",True
+S02,Priya Nair,8,UT-2,Science,Q6,2,3,only two differences,"Metals shiny, non-metals dull. Metals conduct electricity.","Metals shiny, non-metals dull. Metals conduct electricity.",True
+S02,Priya Nair,8,UT-2,Science,Q7,1,3,examples missing,"Reduce, Reuse, Recycle, Recover.","Reduce, Reuse, Recycle, Recover.",True
+S03,Rohan Verma,8,UT-2,Science,Q1,3,4,non-metals are brittle,"(a) i
+(b) ii
+(c) ii
+(d) [[ii]]","(a) i
+(b) ii
+(c) ii
+(d) ii",True
+S03,Rohan Verma,8,UT-2,Science,Q2,1,2,metal oxides are basic,"(a) bakelite
+(b) [[acidic]]","(a) bakelite
+(b) acidic",True
+S03,Rohan Verma,8,UT-2,Science,Q3,2,2,,plastic does not [[decompose]] and when we burn it it gives bad gases,plastic does not decompose and when we burn it it gives bad gases,True
+S03,Rohan Verma,8,UT-2,Science,Q4,2.5,3,run-on sentence,thermoplastic can be bent when hot and thermosetting can not be bent and example of thermoplastic is bottle and thermosetting is switch,thermoplastic can be bent when hot and thermosetting can not be bent and example of thermoplastic is bottle and thermosetting is switch,True
+S03,Rohan Verma,8,UT-2,Science,Q5,2,3,reasons not explained,"(a) because it catches fire
+(b) the nail becomes brown and the water becomes green","(a) because it catches fire
+(b) the nail becomes brown and the water becomes green",True
+S03,Rohan Verma,8,UT-2,Science,Q6,2,3,conductivity not mentioned,metals are shiny and strong and non metals are not shiny and they break,metals are shiny and strong and non metals are not shiny and they break,True
+S03,Rohan Verma,8,UT-2,Science,Q7,2,3,examples for reduce and recover missing,"reduce reuse recycle recover. reuse old bottles, recycle paper","reduce reuse recycle recover. reuse old bottles, recycle paper",True
+S04,Ananya Iyer,8,UT-2,Science,Q1,4,4,,"(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle","(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle",True
+S04,Ananya Iyer,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S04,Ananya Iyer,8,UT-2,Science,Q3,2,2,,"Plastic bags are non-biodegradable and pollute the soil for centuries. They also clog drains, causing waterlogging.","Plastic bags are non-biodegradable and pollute the soil for centuries. They also clog drains, causing waterlogging.",True
+S04,Ananya Iyer,8,UT-2,Science,Q4,3,3,,"Thermoplastics soften on heating and can be reshaped, while thermosetting plastics remain rigid. Thermoplastics like PVC are used for pipes; thermosetting plastics like bakelite are used for switches because they are poor conductors of heat.","Thermoplastics soften on heating and can be reshaped, while thermosetting plastics remain rigid. Thermoplastics like PVC are used for pipes; thermosetting plastics like bakelite are used for switches because they are poor conductors of heat.",True
+S04,Ananya Iyer,8,UT-2,Science,Q5,3,3,,"(a) Sodium is highly reactive and catches fire when exposed to air, so it is kept in kerosene.
+(b) Iron, being more reactive, displaces copper. The solution changes from blue to green, and a reddish-brown layer of copper deposits on the nail.","(a) Sodium is highly reactive and catches fire when exposed to air, so it is kept in kerosene.
+(b) Iron, being more reactive, displaces copper. The solution changes from blue to green, and a reddish-brown layer of copper deposits on the nail.",True
+S04,Ananya Iyer,8,UT-2,Science,Q6,3,3,,"Metals have a shiny lustre, can be beaten into sheets and are good conductors. Non-metals are dull, brittle and poor conductors (except graphite).","Metals have a shiny lustre, can be beaten into sheets and are good conductors. Non-metals are dull, brittle and poor conductors (except graphite).",True
+S04,Ananya Iyer,8,UT-2,Science,Q7,2,3,plastic cannot be composted,"The 4Rs are Reduce, Reuse, Recycle and Recover. We can reduce by carrying cloth bags, reuse by refilling bottles, recycle by sending paper to recycling units, and recover by [[composting plastic]].","The 4Rs are Reduce, Reuse, Recycle and Recover. We can reduce by carrying cloth bags, reuse by refilling bottles, recycle by sending paper to recycling units, and recover by composting plastic.",True
+S05,Kabir Singh,8,UT-2,Science,Q1,2,4,MCQ errors,"(a) [[ii]]
+(b) ii
+(c) ii
+(d) [[i]]","(a) ii
+(b) ii
+(c) ii
+(d) i",True
+S05,Kabir Singh,8,UT-2,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S05,Kabir Singh,8,UT-2,Science,Q3,1,2,one reason only,Plastic [[is making]] pollution.,Plastic is making pollution.,True
+S05,Kabir Singh,8,UT-2,Science,Q4,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-2,Science,Q5,0.5,3,incomplete,(a) Fire [[is coming]].,(a) Fire is coming.,True
+S05,Kabir Singh,8,UT-2,Science,Q6,1,3,only one difference,Metal [[is shiny]].,Metal is shiny.,True
+S05,Kabir Singh,8,UT-2,Science,Q7,0.5,3,incomplete,"Reduce, Reuse, Recycle","Reduce, Reuse, Recycle",True
+S06,Meera Joshi,8,UT-2,Science,Q1,4,4,,"(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle","(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle",True
+S06,Meera Joshi,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S06,Meera Joshi,8,UT-2,Science,Q3,1,2,only one reason,Plastic is non-biodegradable. It takes several years to decompose.,Plastic is non-biodegradable. It takes several years to decompose.,True
+S06,Meera Joshi,8,UT-2,Science,Q4,3,3,,"Thermoplastics: Plastics which get deformed easily on heating and can be bent easily. Example: polythene, PVC.
+Thermosetting plastics: Plastics which when moulded once cannot be softened by heating. Example: bakelite, melamine.","Thermoplastics: Plastics which get deformed easily on heating and can be bent easily. Example: polythene, PVC.
+Thermosetting plastics: Plastics which when moulded once cannot be softened by heating. Example: bakelite, melamine.",True
+S06,Meera Joshi,8,UT-2,Science,Q5,0.5,3,(a) incomplete; (b) answered a different question,"(a) Sodium is a very reactive metal.
+(b) [[Metals react with acids to produce hydrogen gas.]]","(a) Sodium is a very reactive metal.
+(b) Metals react with acids to produce hydrogen gas.",True
+S06,Meera Joshi,8,UT-2,Science,Q6,3,3,,"Metals: lustrous, malleable, ductile, sonorous, good conductors.
+Non-metals: dull, brittle, non-sonorous, poor conductors.","Metals: lustrous, malleable, ductile, sonorous, good conductors.
+Non-metals: dull, brittle, non-sonorous, poor conductors.",True
+S06,Meera Joshi,8,UT-2,Science,Q7,1,3,examples missing,"Reduce, Reuse, Recycle and Recover is the 4R principle.","Reduce, Reuse, Recycle and Recover is the 4R principle.",True
+S07,Arjun Reddy,8,UT-2,Science,Q1,4,4,,(a) i (b) ii (c) ii (d) iii,(a) i (b) ii (c) ii (d) iii,True
+S07,Arjun Reddy,8,UT-2,Science,Q2,2,2,,(a) bakelite (b) basic,(a) bakelite (b) basic,True
+S07,Arjun Reddy,8,UT-2,Science,Q3,2,2,,"non-biodeg, animals eat them","non-biodeg, animals eat them",True
+S07,Arjun Reddy,8,UT-2,Science,Q4,3,3,,"thermo - soften, remould, PVC
+thermoset - no soften, ~~no~~ can't remould, bakelite","thermo - soften, remould, PVC
+thermoset - no soften, no can't remould, bakelite",True
+S07,Arjun Reddy,8,UT-2,Science,Q5,3,3,,"(a) catches fire in air (b) Fe displaces Cu, green soln, brown ~~coat~~ coating","(a) catches fire in air (b) Fe displaces Cu, green soln, brown coat coating",True
+S07,Arjun Reddy,8,UT-2,Science,Q6,1,3,incomplete,"metals - shiny, malleable
+non-met","metals - shiny, malleable
+non-met",True
+S07,Arjun Reddy,8,UT-2,Science,Q7,0,3,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,UT-2,Science,Q1,4,4,,"(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle","(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle",True
+S08,Sneha Patil,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S08,Sneha Patil,8,UT-2,Science,Q3,2,2,,"1. Plastic is non-biodegradable.
+2. Burning plastic gives poisonous gases.","1. Plastic is non-biodegradable.
+2. Burning plastic gives poisonous gases.",True
+S08,Sneha Patil,8,UT-2,Science,Q4,3,3,,"1. Thermoplastic softens on heating, thermosetting does not.
+2. Thermoplastic can be reshaped, thermosetting cannot.
+3. Example: PVC is thermoplastic, bakelite is thermosetting.","1. Thermoplastic softens on heating, thermosetting does not.
+2. Thermoplastic can be reshaped, thermosetting cannot.
+3. Example: PVC is thermoplastic, bakelite is thermosetting.",True
+S08,Sneha Patil,8,UT-2,Science,Q5,3,3,grammar,"(a) Sodium reacts strongly with oxygen and catches fire, so it is kept in kerosene.
+(b) Iron displaces copper. Blue solution becomes green and brown copper [[deposit]] on nail.","(a) Sodium reacts strongly with oxygen and catches fire, so it is kept in kerosene.
+(b) Iron displaces copper. Blue solution becomes green and brown copper deposit on nail.",True
+S08,Sneha Patil,8,UT-2,Science,Q6,3,3,,"1. Metals are shiny, non-metals are dull.
+2. Metals are malleable, non-metals are brittle.
+3. Metals conduct electricity, non-metals do not.","1. Metals are shiny, non-metals are dull.
+2. Metals are malleable, non-metals are brittle.
+3. Metals conduct electricity, non-metals do not.",True
+S08,Sneha Patil,8,UT-2,Science,Q7,2.5,3,recover example missing,"4R means Reduce, Reuse, Recycle, Recover.
+Reduce - use less plastic bags.
+Reuse - use old jars.
+Recycle - give paper for recycling.","4R means Reduce, Reuse, Recycle, Recover.
+Reduce - use less plastic bags.
+Reuse - use old jars.
+Recycle - give paper for recycling.",True
+S09,Vihaan Gupta,8,UT-2,Science,Q1,2,4,MCQ errors,"(a) i
+(b) [[i]]
+(c) ii
+(d) [[iv]]","(a) i
+(b) i
+(c) ii
+(d) iv",True
+S09,Vihaan Gupta,8,UT-2,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,8,UT-2,Science,Q3,0.5,2,b/d reversal; no reason,plastic is [[bab]],plastic is bab,True
+S09,Vihaan Gupta,8,UT-2,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Science,Q6,0.5,3,incomplete,metal shiny,metal shiny,True
+S09,Vihaan Gupta,8,UT-2,Science,Q7,0,3,incomplete,reuse,reuse,True
+S10,Ishita Banerjee,8,UT-2,Science,Q1,4,4,,"(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle","(a) (i) artificial silk
+(b) (ii) Teflon
+(c) (ii) mercury
+(d) (iii) brittle",True
+S10,Ishita Banerjee,8,UT-2,Science,Q2,2,2,,"(a) bakelite
+(b) basic","(a) bakelite
+(b) basic",True
+S10,Ishita Banerjee,8,UT-2,Science,Q3,2,2,,Plastic bags are non-biodegradable and can persist for up to 500 years. They also choke cows and sea turtles that mistake them for food.,Plastic bags are non-biodegradable and can persist for up to 500 years. They also choke cows and sea turtles that mistake them for food.,True
+S10,Ishita Banerjee,8,UT-2,Science,Q4,3,3,,"Thermoplastics like PVC soften when heated and can be remoulded endlessly, while thermosetting plastics like bakelite, once set, remain hard and cannot be softened. That is why bakelite is used for switches and pan handles, and PVC for pipes.","Thermoplastics like PVC soften when heated and can be remoulded endlessly, while thermosetting plastics like bakelite, once set, remain hard and cannot be softened. That is why bakelite is used for switches and pan handles, and PVC for pipes.",True
+S10,Ishita Banerjee,8,UT-2,Science,Q5,3,3,irrelevant comparison,"(a) Sodium is so reactive that it bursts into flames in air, so it is safely stored under kerosene.
+(b) Iron displaces copper: the blue solution turns green and a reddish-brown coating forms on the nail. [[This is similar to how the Statue of Liberty turned green, which is due to copper reacting with air.]]","(a) Sodium is so reactive that it bursts into flames in air, so it is safely stored under kerosene.
+(b) Iron displaces copper: the blue solution turns green and a reddish-brown coating forms on the nail. This is similar to how the Statue of Liberty turned green, which is due to copper reacting with air.",True
+S10,Ishita Banerjee,8,UT-2,Science,Q6,3,3,,"Metals are lustrous, malleable and good conductors, whereas non-metals are dull, brittle and poor conductors. Interestingly, diamond, a non-metal, is the hardest natural substance!","Metals are lustrous, malleable and good conductors, whereas non-metals are dull, brittle and poor conductors. Interestingly, diamond, a non-metal, is the hardest natural substance!",True
+S10,Ishita Banerjee,8,UT-2,Science,Q7,1.5,3,incomplete,"The 4Rs are Reduce, Reuse, Recycle and Recover. Reduce: carry a jute bag. Reuse: turn old jars into pen stands. Recycle:","The 4Rs are Reduce, Reuse, Recycle and Recover. Reduce: carry a jute bag. Reuse: turn old jars into pen stands. Recycle:",True
+S01,Aarav Sharma,8,UT-2,Maths,Q1,4,4,,"(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10","(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10",True
+S01,Aarav Sharma,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3","(a) 169
+(b) -3",True
+S01,Aarav Sharma,8,UT-2,Maths,Q3,2,2,,"1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42","1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42",True
+S01,Aarav Sharma,8,UT-2,Maths,Q4,2,2,,"243 = 3 x 3 x 3 x 3 x 3 = 3^5
+Not a perfect cube.
+Multiply by 3: 243 x 3 = 729 = 9³","243 = 3 x 3 x 3 x 3 x 3 = 3^5
+Not a perfect cube.
+Multiply by 3: 243 x 3 = 729 = 9³",True
+S01,Aarav Sharma,8,UT-2,Maths,Q5,3,3,,"1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+2 is unpaired. Multiply by 2.
+1800 x 2 = 3600
+√3600 = 2 x 2 x 3 x 5 = 60","1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+2 is unpaired. Multiply by 2.
+1800 x 2 = 3600
+√3600 = 2 x 2 x 3 x 5 = 60",True
+S01,Aarav Sharma,8,UT-2,Maths,Q6,3,3,,"   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76","   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76",True
+S01,Aarav Sharma,8,UT-2,Maths,Q7,4,4,,"31² = 961 and 32² = 1024
+961 < 1000 < 1024
+Next perfect square = 1024
+Extra plants needed = 1024 - 1000 = 24","31² = 961 and 32² = 1024
+961 < 1000 < 1024
+Next perfect square = 1024
+Extra plants needed = 1024 - 1000 = 24",True
+S02,Priya Nair,8,UT-2,Maths,Q1,4,4,,"(a) i
+(b) ii
+(c) iii
+(d) ii","(a) i
+(b) ii
+(c) iii
+(d) ii",True
+S02,Priya Nair,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3","(a) 169
+(b) -3",True
+S02,Priya Nair,8,UT-2,Maths,Q3,2,2,,"2 x 2 x 3 x 3 x 7 x 7
+√ = 42","2 x 2 x 3 x 3 x 7 x 7
+√ = 42",True
+S02,Priya Nair,8,UT-2,Maths,Q4,2,2,,243 = 3^5. Not a cube. Multiply by 3.,243 = 3^5. Not a cube. Multiply by 3.,True
+S02,Priya Nair,8,UT-2,Maths,Q5,3,3,,"1800 = 2³ x 3² x 5²
+Multiply by 2
+√3600 = 60","1800 = 2³ x 3² x 5²
+Multiply by 2
+√3600 = 60",True
+S02,Priya Nair,8,UT-2,Maths,Q6,1.5,3,long division steps not shown,√5776 = 76,√5776 = 76,True
+S02,Priya Nair,8,UT-2,Maths,Q7,2,4,"found plants left over, not extra needed","31² = 961
+1000 - 961 = [[39]]","31² = 961
+1000 - 961 = 39",True
+S03,Rohan Verma,8,UT-2,Maths,Q1,3,4,units digit of a square,"(a) i
+(b) ii
+(c) [[i]]
+(d) ii","(a) i
+(b) ii
+(c) i
+(d) ii",True
+S03,Rohan Verma,8,UT-2,Maths,Q2,1,2,cube root of negative number,"(a) 169
+(b) [[3]]","(a) 169
+(b) 3",True
+S03,Rohan Verma,8,UT-2,Maths,Q3,2,2,,"1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 42","1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 42",True
+S03,Rohan Verma,8,UT-2,Maths,Q4,1,2,"needs one more 3, not two","243 = 3 x 3 x 3 x 3 x 3
+no. multiply by [[9]]","243 = 3 x 3 x 3 x 3 x 3
+no. multiply by 9",True
+S03,Rohan Verma,8,UT-2,Maths,Q5,3,3,,"1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+multiply by 2
+3600
+root = 60","1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+multiply by 2
+3600
+root = 60",True
+S03,Rohan Verma,8,UT-2,Maths,Q6,2,3,steps not clearly shown,"√5776 = 76
+7 x 7 = 49, 576 ... 146 x 6 = 876","√5776 = 76
+7 x 7 = 49, 576 ... 146 x 6 = 876",True
+S03,Rohan Verma,8,UT-2,Maths,Q7,4,4,,"31 x 31 = 961
+32 x 32 = 1024
+1024 - 1000 = 24 plants","31 x 31 = 961
+32 x 32 = 1024
+1024 - 1000 = 24 plants",True
+S04,Ananya Iyer,8,UT-2,Maths,Q1,4,4,,"(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10","(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10",True
+S04,Ananya Iyer,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3","(a) 169
+(b) -3",True
+S04,Ananya Iyer,8,UT-2,Maths,Q3,2,2,,"1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42","1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42",True
+S04,Ananya Iyer,8,UT-2,Maths,Q4,2,2,,"243 = 3 x 3 x 3 x 3 x 3
+Grouping in threes, two 3s are left over.
+So it is not a perfect cube. We must multiply by 3 to get 729.","243 = 3 x 3 x 3 x 3 x 3
+Grouping in threes, two 3s are left over.
+So it is not a perfect cube. We must multiply by 3 to get 729.",True
+S04,Ananya Iyer,8,UT-2,Maths,Q5,3,3,,"1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+The extra 2 has no pair, so multiply by 2.
+New number = 3600
+√3600 = 60","1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+The extra 2 has no pair, so multiply by 2.
+New number = 3600
+√3600 = 60",True
+S04,Ananya Iyer,8,UT-2,Maths,Q6,3,3,,"   76
+7 | 57 76
+   49
+146 | 876
+      876
+√5776 = 76","   76
+7 | 57 76
+   49
+146 | 876
+      876
+√5776 = 76",True
+S04,Ananya Iyer,8,UT-2,Maths,Q7,4,4,,"√1000 lies between 31 and 32.
+32² = 1024
+Extra plants = 1024 - 1000 = 24","√1000 lies between 31 and 32.
+32² = 1024
+Extra plants = 1024 - 1000 = 24",True
+S05,Kabir Singh,8,UT-2,Maths,Q1,1,4,perfect cubes; units digit; cube root,"(a) i
+(b) [[i]]
+(c) [[i]]
+(d) [[i]]","(a) i
+(b) i
+(c) i
+(d) i",True
+S05,Kabir Singh,8,UT-2,Maths,Q2,0,2,13 x 2 instead of 13 x 13; blank,"(a) [[26]]
+(b)","(a) 26
+(b)",True
+S05,Kabir Singh,8,UT-2,Maths,Q3,1,2,square root not found,1764 = 2 x 2 x 3 x 3 x 7 x 7,1764 = 2 x 2 x 3 x 3 x 7 x 7,True
+S05,Kabir Singh,8,UT-2,Maths,Q4,0,2,not attempted,,,False
+S05,Kabir Singh,8,UT-2,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-2,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,8,UT-2,Maths,Q7,0,4,concept not understood,1000 ÷ 2 = [[500]],1000 ÷ 2 = 500,True
+S06,Meera Joshi,8,UT-2,Maths,Q1,4,4,,"(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10","(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10",True
+S06,Meera Joshi,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3","(a) 169
+(b) -3",True
+S06,Meera Joshi,8,UT-2,Maths,Q3,2,2,,"1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42","1764 = 2 x 2 x 3 x 3 x 7 x 7
+√1764 = 2 x 3 x 7 = 42",True
+S06,Meera Joshi,8,UT-2,Maths,Q4,2,2,,"243 = 3 x 3 x 3 x 3 x 3
+It is not a perfect cube. Smallest number = 3.","243 = 3 x 3 x 3 x 3 x 3
+It is not a perfect cube. Smallest number = 3.",True
+S06,Meera Joshi,8,UT-2,Maths,Q5,3,3,,"1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+Smallest number = 2
+√3600 = 60","1800 = 2 x 2 x 2 x 3 x 3 x 5 x 5
+Smallest number = 2
+√3600 = 60",True
+S06,Meera Joshi,8,UT-2,Maths,Q6,3,3,,"   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76","   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76",True
+S06,Meera Joshi,8,UT-2,Maths,Q7,1,4,extra plants not found,"[[√1000 = 31.6]]
+He needs 31 rows.","√1000 = 31.6
+He needs 31 rows.",True
+S07,Arjun Reddy,8,UT-2,Maths,Q1,4,4,,"i, ii, iii, ii","i, ii, iii, ii",True
+S07,Arjun Reddy,8,UT-2,Maths,Q2,2,2,,"169, -3","169, -3",True
+S07,Arjun Reddy,8,UT-2,Maths,Q3,1.5,2,working unclear,2.2.3.3.7.7 -> 42,2.2.3.3.7.7 -> 42,True
+S07,Arjun Reddy,8,UT-2,Maths,Q4,1.5,2,not in sentences,"3^5, no, x3","3^5, no, x3",True
+S07,Arjun Reddy,8,UT-2,Maths,Q5,2,3,factorisation not shown,"x2, √3600 = 60","x2, √3600 = 60",True
+S07,Arjun Reddy,8,UT-2,Maths,Q6,1,3,no working,76,76,True
+S07,Arjun Reddy,8,UT-2,Maths,Q7,3,4,steps skipped,"32² = 1024, need ~~976~~ 24","32² = 1024, need 976 24",True
+S08,Sneha Patil,8,UT-2,Maths,Q1,4,4,,"(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10","(a) (i) 12
+(b) (ii) 125
+(c) (iii) 9
+(d) (ii) 10",True
+S08,Sneha Patil,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3","(a) 169
+(b) -3",True
+S08,Sneha Patil,8,UT-2,Maths,Q3,2,2,,"2 | 1764
+2 | 882
+3 | 441
+3 | 147
+7 | 49
+7 | 7
+1764 = (2 x 2) x (3 x 3) x (7 x 7)
+√1764 = 2 x 3 x 7 = 42","2 | 1764
+2 | 882
+3 | 441
+3 | 147
+7 | 49
+7 | 7
+1764 = (2 x 2) x (3 x 3) x (7 x 7)
+√1764 = 2 x 3 x 7 = 42",True
+S08,Sneha Patil,8,UT-2,Maths,Q4,2,2,,"243 = 3 x 3 x 3 x 3 x 3
+= (3 x 3 x 3) x 3 x 3
+Not a perfect cube.
+Multiply by 3: 243 x 3 = 729","243 = 3 x 3 x 3 x 3 x 3
+= (3 x 3 x 3) x 3 x 3
+Not a perfect cube.
+Multiply by 3: 243 x 3 = 729",True
+S08,Sneha Patil,8,UT-2,Maths,Q5,3,3,,"1800 = (2 x 2) x 2 x (3 x 3) x (5 x 5)
+Multiply by 2.
+1800 x 2 = 3600
+√3600 = 2 x 2 x 3 x 5 = 60","1800 = (2 x 2) x 2 x (3 x 3) x (5 x 5)
+Multiply by 2.
+1800 x 2 = 3600
+√3600 = 2 x 2 x 3 x 5 = 60",True
+S08,Sneha Patil,8,UT-2,Maths,Q6,3,3,,"   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76","   76
+7 | 57 76
+   49
+146 | 876
+      876
+      0
+√5776 = 76",True
+S08,Sneha Patil,8,UT-2,Maths,Q7,4,4,,"31 x 31 = 961
+32 x 32 = 1024
+1000 is between 961 and 1024
+Plants needed = 1024 - 1000 = 24","31 x 31 = 961
+32 x 32 = 1024
+1000 is between 961 and 1024
+Plants needed = 1024 - 1000 = 24",True
+S09,Vihaan Gupta,8,UT-2,Maths,Q1,1,4,MCQ errors,"(a) [[iii]]
+(b) ii
+(c) [[i]]
+(d) [[i]]","(a) iii
+(b) ii
+(c) i
+(d) i",True
+S09,Vihaan Gupta,8,UT-2,Maths,Q2,0,2,13 x 2 instead of 13 x 13; blank,"(a) [[26]]
+(b)","(a) 26
+(b)",True
+S09,Vihaan Gupta,8,UT-2,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Maths,Q4,0,2,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,UT-2,Maths,Q7,0.5,4,working unclear,1000 + 24,1000 + 24,True
+S10,Ishita Banerjee,8,UT-2,Maths,Q1,3,4,units digit of a square,"(a) (i) 12
+(b) (ii) 125
+(c) [[(i) 7]]
+(d) (ii) 10","(a) (i) 12
+(b) (ii) 125
+(c) (i) 7
+(d) (ii) 10",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q2,2,2,,"(a) 169
+(b) -3, because (-3) x (-3) x (-3) = -27","(a) 169
+(b) -3, because (-3) x (-3) x (-3) = -27",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q3,2,2,,"1764 = 2² x 3² x 7², so √1764 = 2 x 3 x 7 = 42","1764 = 2² x 3² x 7², so √1764 = 2 x 3 x 7 = 42",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q4,2,2,,"243 = 3^5. For a perfect cube the power must be a multiple of 3, so we multiply by 3 to make 3^6 = 729 = 9³.","243 = 3^5. For a perfect cube the power must be a multiple of 3, so we multiply by 3 to make 3^6 = 729 = 9³.",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q5,3,3,,"1800 = 2³ x 3² x 5². The power of 2 is odd, so multiply by 2.
+3600 = 2^4 x 3² x 5², and √3600 = 60.","1800 = 2³ x 3² x 5². The power of 2 is odd, so multiply by 2.
+3600 = 2^4 x 3² x 5², and √3600 = 60.",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q6,3,3,,"Pairing the digits from the right: 57 | 76
+7² = 49, remainder 8, bring down 76: 876
+146 x 6 = 876
+So √5776 = 76","Pairing the digits from the right: 57 | 76
+7² = 49, remainder 8, bring down 76: 876
+146 x 6 = 876
+So √5776 = 76",True
+S10,Ishita Banerjee,8,UT-2,Maths,Q7,4,4,,"Since 31² = 961 is less than 1000, he could plant 31 x 31 and have 39 left over. But to use all plants, he needs the next square, 32² = 1024.
+Extra plants = 1024 - 1000 = 24","Since 31² = 961 is less than 1000, he could plant 31 x 31 and have 39 left over. But to use all plants, he needs the next square, 32² = 1024.
+Extra plants = 1024 - 1000 = 24",True

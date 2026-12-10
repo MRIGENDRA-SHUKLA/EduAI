@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,UT-1,English,19,20,2,Excellent work. Avoid repeating 'very'.
+S02,Priya Nair,7,UT-1,English,16.0,20,2,Good. Read tense clues carefully and write complete answers.
+S03,Rohan Verma,7,UT-1,English,12.5,20,2,Ideas are good. Work on spelling and capital letters. Use full stops instead of 'and'.
+S04,Ananya Iyer,7,UT-1,English,19.0,20,2,Beautifully written! Keep within the word limit.
+S05,Kabir Singh,7,UT-1,English,6.0,20,1,Attempt all questions. Write the correct question number. Practise verb forms.
+S06,Meera Joshi,7,UT-1,English,14.0,20,2,Good grammar. Read the question carefully. Write from your own experience.
+S07,Arjun Reddy,7,UT-1,English,13,20,2,You know the answers. Write neatly and manage your time.
+S08,Sneha Patil,7,UT-1,English,14,20,2,"Good effort. Use articles (a, an, the) and keep one tense."
+S09,Vihaan Gupta,7,UT-1,English,5.0,20,1,Try to write full sentences. Practise b and d. Meet me for extra practice.
+S10,Ishita Banerjee,7,UT-1,English,16.5,20,2,"Lovely vocabulary, but stay on topic and within the word limit."
+S01,Aarav Sharma,7,UT-1,Science,19.0,20,2,Very good. Explain the role of the sun clearly.
+S02,Priya Nair,7,UT-1,Science,15.5,20,1,"Good, but check MCQs and write complete answers."
+S03,Rohan Verma,7,UT-1,Science,13.0,20,2,Learn spellings of scientific words. Explain in proper sentences.
+S04,Ananya Iyer,7,UT-1,Science,16.0,20,2,Well expressed. Revise where bile acts.
+S05,Kabir Singh,7,UT-1,Science,6.5,20,1,Learn the answers and attempt every question.
+S06,Meera Joshi,7,UT-1,Science,12.5,20,2,Read the question carefully. Q6 asked about mouth and stomach.
+S07,Arjun Reddy,7,UT-1,Science,12.5,20,1,"Good knowledge. Write full words, not short forms, and finish the paper."
+S08,Sneha Patil,7,UT-1,Science,16.0,20,2,Good science. Take care of grammar while writing answers.
+S09,Vihaan Gupta,7,UT-1,Science,4.0,20,1,Learn the key words. Come for extra class.
+S10,Ishita Banerjee,7,UT-1,Science,17.0,20,2,Good understanding. Answer only what is asked.
+S01,Aarav Sharma,7,UT-1,Maths,19.5,20,2,Excellent! Always write the unit.
+S02,Priya Nair,7,UT-1,Maths,15.0,20,1,Careless mistakes! Check decimal places and write units.
+S03,Rohan Verma,7,UT-1,Maths,12.5,20,1,Revise addition of fractions and decimal multiplication.
+S04,Ananya Iyer,7,UT-1,Maths,9.5,20,1,Revise rules for signs of integers and converting mixed fractions. Meet me.
+S05,Kabir Singh,7,UT-1,Maths,6.5,20,1,Practise fractions. Show your working.
+S06,Meera Joshi,7,UT-1,Maths,12,20,2,Good at sums. Read word problems carefully: what operation is needed?
+S07,Arjun Reddy,7,UT-1,Maths,13.0,20,1,Show all steps. Steps carry marks!
+S08,Sneha Patil,7,UT-1,Maths,16,20,2,Neat working. Check calculations once more.
+S09,Vihaan Gupta,7,UT-1,Maths,2,20,1,Learn which operation to use. Practise with me after school.
+S10,Ishita Banerjee,7,UT-1,Maths,17,20,2,Good reasoning. Be careful with signs and finish every answer.

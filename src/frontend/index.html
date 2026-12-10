@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>EduAI — Closed-Loop Student Intelligence & Diagnostic ERP</title>
+  <link rel="stylesheet" href="/styles.css?v=google-white-5.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body style="background-color: #f8fafd !important; color: #202124 !important;">
+
+  <!-- Top App Navigation Bar -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="brand-logo">
+        <span class="logo-badge">⚡</span>
+        <div class="brand-text">
+          <span class="brand-name">EduAI</span>
+          <span class="brand-tag">Diagnostic Intelligence ERP</span>
+        </div>
+      </div>
+      <div class="portal-mode-pill" id="portalModeBadge">
+        <span class="mode-icon">🏢</span>
+        <span id="portalModeText">B2B School Enterprise · The Heritage International Academy</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="persona-switcher">
+        <label for="userSelector">Active Persona:</label>
+        <select id="userSelector" onchange="onUserChange(this.value)">
+          <!-- Populated from /api/users -->
+        </select>
+      </div>
+      <div class="role-scope-badge" id="roleScopeBadge">
+        <span>🌐 Master Visibility</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Secondary Tab Bar -->
+  <nav class="sub-nav" id="mainSubNav">
+    <button class="nav-btn active" id="btnTabDashboard" onclick="navigateTab('dashboard')">
+      <span class="icon">📊</span> <span id="labelTabDashboard">Cohort Intelligence</span>
+    </button>
+    <button class="nav-btn" id="btnTabExamDetail" onclick="navigateTab('exam-detail')">
+      <span class="icon">🔍</span> Deep Subject & Exam Drilldown
+    </button>
+    <button class="nav-btn" id="btnTabHandoff" onclick="navigateTab('handoff')">
+      <span class="icon">🔄</span> Cross-Class Handoff (Grades 7–9)
+    </button>
+    <button class="nav-btn" id="btnTabCounseling" onclick="navigateTab('k12-counseling')">
+      <span class="icon">🧭</span> K-12 Stream & Electives
+    </button>
+    <button class="nav-btn" id="btnTabParent" onclick="navigateTab('parent-portal')">
+      <span class="icon">👨‍👩‍👧</span> Parent Clarity View
+    </button>
+    <button class="nav-btn upsc-tab-btn" id="btnTabUPSC" onclick="navigateTab('upsc-portal')">
+      <span class="icon">🏛️</span> UPSC & Civil Services (B2C)
+    </button>
+  </nav>
+
+  <!-- Main View Container -->
+  <main class="main-container">
+
+    <!-- 1. COHORT / TEACHER / ADMIN DASHBOARD -->
+    <section id="view-dashboard" class="tab-view active">
+      <div class="view-header">
+        <div>
+          <h1 id="dashTitle">Grade 9-A Classroom Intelligence</h1>
+          <p class="subtitle" id="dashSubtitle">Longitudinal academic monitoring, cohort error heatmaps, and batch exam ingestion.</p>
+        </div>
+        <div class="quick-actions" id="adminClassFilterGroup">
+          <div class="filter-group">
+            <label>Grade:</label>
+            <select id="adminGradeFilter" onchange="filterAdminGrade(this.value)">
+              <option value="9">Grade 9 (Current)</option>
+              <option value="8">Grade 8 (Previous)</option>
+              <option value="7">Grade 7 (Foundation)</option>
+              <option value="all">All Grades (School-Wide)</option>
+            </select>
+          </div>
+          <button class="primary-btn" onclick="openUploadModal()">
+            <span>⬆️</span> Upload & Ingest Exam Copies
+          </button>
+        </div>
+      </div>
+
+      <!-- KPI Summary Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label" id="kpiLabel1">Students Enrolled</div>
+          <div class="kpi-value" id="kpiVal1">10</div>
+          <div class="kpi-subtext" id="kpiSub1">Active longitudinal cohort</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" id="kpiLabel2">Cohort Average</div>
+          <div class="kpi-value text-accent" id="kpiVal2">81.4%</div>
+          <div class="kpi-subtext" id="kpiSub2">Across English, Maths, Science</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" id="kpiLabel3">Exam Evaluations Logged</div>
+          <div class="kpi-value text-warning" id="kpiVal3">540 Papers</div>
+          <div class="kpi-subtext" id="kpiSub3">4,200 question error records</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label" id="kpiLabel4">Active Scanned Copies</div>
+          <div class="kpi-value text-success" id="kpiVal4">1,090 Pages</div>
+          <div class="kpi-subtext" id="kpiSub4">Verified handwritten answer sheets</div>
+        </div>
+      </div>
+
+      <!-- Cohort Grid: Heatmap + Roster -->
+      <div class="dashboard-split-grid">
+        <!-- Error Heatmap -->
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h3>Class-Wide Cognitive Error Heatmap</h3>
+              <p class="panel-sub">Common systemic misconceptions detected across the entire cohort</p>
+            </div>
+            <span class="badge warning">Action Required</span>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Subject</th>
+                  <th>Core Friction Misconception</th>
+                  <th>Students</th>
+                  <th>Prerequisite Origin</th>
+                  <th>Remediation Plan</th>
+                </tr>
+              </thead>
+              <tbody id="heatmapTableBody">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Student Roster with Unified 3-Filter Toolbar (Name, Class, Subject) -->
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h3 id="rosterTitle">Student Longitudinal Roster</h3>
+              <p class="panel-sub" id="rosterSubTitle">Filter students by Name, Class, and Subject to inspect targeted mastery metrics</p>
+            </div>
+            <span class="badge blue" id="rosterCountBadge">10 Students Active</span>
+          </div>
+
+          <!-- Coordinated 3-Filter Toolbar (Name, Class, Subject) -->
+          <div class="roster-filter-bar">
+            <!-- 1. Name Filter -->
+            <div class="roster-filter-item search-item">
+              <label>Name / Roll:</label>
+              <div class="roster-input-wrapper">
+                <span class="input-icon">🔍</span>
+                <input type="text" id="studentSearchInput" placeholder="Filter by student name or roll..." oninput="applyStudentFilters()">
+              </div>
+            </div>
+
+            <!-- 2. Class / Grade Filter -->
+            <div class="roster-filter-item">
+              <label>Class / Grade:</label>
+              <select id="studentClassFilter" onchange="applyStudentFilters()">
+                <option value="all" selected>All Classes (7–9)</option>
+                <option value="9">Class 9 (Current Senior)</option>
+                <option value="8">Class 8 (Pre-Algebra)</option>
+                <option value="7">Class 7 (Foundation)</option>
+              </select>
+            </div>
+
+            <!-- 3. Subject Filter -->
+            <div class="roster-filter-item">
+              <label>Subject Focus:</label>
+              <select id="studentSubjectFilter" onchange="applyStudentFilters()">
+                <option value="all" selected>All Subjects (Composite)</option>
+                <option value="Maths">📐 Mathematics</option>
+                <option value="English">📖 English</option>
+                <option value="Science">🔬 Science</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="student-roster" id="studentRosterContainer">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DEEP SUBJECT & PER-EXAM DRILLDOWN (Core Redesign!) -->
+    <section id="view-exam-detail" class="tab-view">
+      <div class="view-header">
+        <div>
+          <h1>Deep Subject & Exam Diagnostic Studio</h1>
+          <p class="subtitle">Detailed linguistic, algebraic, and empirical breakdowns with question-by-question scoring and high-resolution scanned copies.</p>
+        </div>
+      </div>
+
+      <!-- 1. Unified Control Bar: Student, Grade, Exam & Subject Segmented Strip -->
+      <div class="unified-filter-bar">
+        <div class="filter-controls-group">
+          <div class="control-item" id="examStudentSelectorContainer">
+            <label>Student:</label>
+            <select id="examDetailStudentSelect" onchange="loadExamDetail()">
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+          <div class="control-item">
+            <label>Grade:</label>
+            <select id="examDetailGradeSelect" onchange="onGradeChange()">
+              <option value="9">Class 9</option>
+              <option value="8">Class 8</option>
+              <option value="7">Class 7</option>
+            </select>
+          </div>
+          <div class="control-item">
+            <label>Exam:</label>
+            <select id="examDetailExamSelect" onchange="loadExamDetail()">
+              <option value="UT-3">Unit Test 3 (Verified Copy)</option>
+              <option value="UT-4">Unit Test 4 (Verified Copy)</option>
+              <option value="Final">Annual Final (Verified Copy)</option>
+              <option value="UT-1">Unit Test 1 (Marks Ledger)</option>
+              <option value="UT-2">Unit Test 2 (Marks Ledger)</option>
+              <option value="Half-Yearly">Half-Yearly (Marks Ledger)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="subject-segmented-strip">
+          <button class="subj-pill-btn active" id="btnSubjMaths" onclick="switchSubject('Maths')">
+            <span>📐</span> Mathematics
+          </button>
+          <button class="subj-pill-btn" id="btnSubjEnglish" onclick="switchSubject('English')">
+            <span>📖</span> English Linguistic
+          </button>
+          <button class="subj-pill-btn" id="btnSubjScience" onclick="switchSubject('Science')">
+            <span>🔬</span> Science Empirical
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Sleek Exam Summary Strip -->
+      <div class="exam-summary-strip">
+        <div class="exam-meta-left">
+          <div class="student-tag-chip" id="bannerStudentName">Student Diagnostic Evaluation</div>
+          <div class="exam-title-text" id="bannerExamTitle">Select an exam and subject to inspect</div>
+          <div class="teacher-remark-inline">
+            <span>💬</span>
+            <span id="bannerTeacherRemark">Loading teacher remark...</span>
+          </div>
+        </div>
+        <div class="score-badge-inline">
+          <span class="score-huge" id="bannerScore">--</span>
+          <span class="score-of">/ --</span>
+          <span class="score-pct-badge" id="bannerPct">--%</span>
+        </div>
+      </div>
+
+      <!-- NEW DEEP SUBJECT COGNITIVE BREAKDOWN (4 DOMAIN CARDS) -->
+      <div class="deep-dive-section">
+        <div class="section-title-line">
+          <h3 id="deepDiveTitle">Subject Deep Cognitive Breakdown</h3>
+          <span class="badge blue" id="deepDiveBadge">Linguistic / Conceptual Diagnostics</span>
+        </div>
+        <div class="deep-dive-grid" id="deepDiveGrid">
+          <!-- Dynamically populated with 4 distinct subject cards (Tenses, Syntax, Vocabulary, Composition OR Algebraic, Step, Geometry, Prerequisite) -->
+        </div>
+      </div>
+
+      <!-- Split Studio: Scanned Paper vs. Question Detail Cards -->
+      <div class="studio-split-screen" style="margin-top: 24px;">
+        <!-- Left: Scanned Paper Viewer -->
+        <div class="paper-viewer-card">
+          <div class="viewer-header">
+            <div class="viewer-title">
+              <span class="status-indicator live"></span>
+              <span id="paperViewerFileName">Authentic Student Answer Sheet Scan</span>
+            </div>
+            <div class="viewer-tools">
+              <button class="tool-btn" onclick="zoomImage(1.15)">Zoom +</button>
+              <button class="tool-btn" onclick="zoomImage(0.85)">Zoom -</button>
+              <button class="tool-btn" onclick="resetZoom()">Fit Page</button>
+            </div>
+          </div>
+          <div class="viewer-subbar" id="paperViewerPageTabs" style="display: flex; gap: 6px; padding: 8px 16px; background: #f8fafd; border-bottom: 1px solid var(--border-default); align-items: center; overflow-x: auto;">
+            <!-- Populated dynamically with [Page 1] [Page 2] [Page 3] -->
+          </div>
+          <div class="image-viewport" id="imageViewport">
+            <img id="scannedPaperImg" src="/api/file/S03_C9_UT3_English_p1.jpg" alt="Student Scanned Answer Sheet">
+            <div id="noScannedCopyNotice" style="display: none; padding: 40px 24px; text-align: center; color: var(--text-muted);">
+              <div style="font-size: 36px; margin-bottom: 12px;">📑</div>
+              <h4 style="color: var(--text-main); font-size: 16px; margin-bottom: 8px;">Handwritten Scan Not Ingested for this Exam</h4>
+              <p style="font-size: 13px; max-width: 340px; margin: 0 auto 16px; line-height: 1.5;">This examination summary and the question-level items on the right are verified from the official school marks ledger.</p>
+              <button class="secondary-btn" id="btnSwitchToVerifiedExam" onclick="switchToVerifiedExam()">View Available Exam Copy</button>
+            </div>
+          </div>
+          <div class="viewer-footer" style="display: flex; justify-content: space-between; align-items: center;">
+            <span id="viewerPageCount">High-Resolution Handwriting OCR Scan</span>
+            <a id="btnOpenFullPdf" href="#" target="_blank" style="color: var(--accent-blue); font-size: 12px; text-decoration: none; font-weight: 700;">📄 Open Original PDF ↗</a>
+          </div>
+        </div>
+
+        <!-- Right: Question-by-Question Breakdown Cards -->
+        <div class="questions-breakdown-card">
+          <div class="panel-header">
+            <div>
+              <h3>Question-Level Evaluation & Friction Tags</h3>
+              <p class="panel-sub">Showing exact marks, student plain/marked text, and cognitive diagnostics</p>
+            </div>
+            <span class="badge blue" id="totalQuestionsBadge">Questions Evaluated</span>
+          </div>
+
+          <!-- Questions List -->
+          <div class="questions-scroll-list" id="questionsCardsList">
+            <!-- Dynamically populated with clean question cards -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STUDENT-CENTRIC CROSS-CLASS CONTINUITY (Grades 7 -> 8 -> 9) -->
+    <section id="view-handoff" class="tab-view">
+      <div class="view-header">
+        <div>
+          <h1>Cross-Class Continuity & Longitudinal Student Handoff</h1>
+          <p class="subtitle">Individualized multi-year learning trajectories, subject-by-subject cognitive pain points, and Day-One teacher briefs from Class 7 through Class 9.</p>
+        </div>
+      </div>
+
+      <!-- 1. Unified Control Bar: Coordinated Cross-Class Filters (Search, Student, Transition, Subject) -->
+      <div class="unified-filter-bar">
+        <div class="filter-controls-group" style="flex: 1; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+          <!-- 1. Student Search & Select Group -->
+          <div class="control-item" id="handoffStudentSearchContainer">
+            <label>Student Search:</label>
+            <div class="roster-input-wrapper" style="width: 170px;">
+              <span class="input-icon">🔍</span>
+              <input type="text" id="handoffSearchInput" placeholder="Name or roll..." oninput="applyHandoffFilters()">
+            </div>
+          </div>
+          <div class="control-item" id="handoffStudentPickerContainer">
+            <label>Select Student:</label>
+            <select id="handoffStudentSelect" onchange="onHandoffStudentChange(this.value)">
+              <!-- Populated dynamically based on RBAC scope -->
+            </select>
+          </div>
+
+          <!-- 2. Class Transition / Stage Filter -->
+          <div class="control-item" id="handoffTransitionFilterContainer">
+            <label>Class Transition:</label>
+            <select id="handoffTransitionFilter" onchange="applyHandoffFilters()">
+              <option value="all" selected>All Transitions (Grades 7 ➔ 8 ➔ 9)</option>
+              <option value="7-8">Grade 7 ➔ 8 (Foundational Handoff)</option>
+              <option value="8-9">Grade 8 ➔ 9 (Pre-Algebra to High School)</option>
+            </select>
+          </div>
+
+          <!-- 3. Subject Focus Filter -->
+          <div class="control-item" id="handoffSubjectFilterContainer">
+            <label>Subject Focus:</label>
+            <select id="handoffSubjectFilter" onchange="applyHandoffFilters()">
+              <option value="all" selected>All Subjects (Composite View)</option>
+              <option value="Maths">📐 Mathematics Focus</option>
+              <option value="English">📖 English Linguistic</option>
+              <option value="Science">🔬 Science Empirical</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 4. Metadata Pills & Scope Badge -->
+        <div class="handoff-meta-pills" style="display: flex; align-items: center; gap: 8px;">
+          <span class="badge blue" id="handoffScopeBadge">10 Students Available</span>
+          <span class="badge success" id="handoffVelocityBadge">+8.4% 3-Yr Academic Velocity</span>
+        </div>
+      </div>
+
+      <!-- 2. Student Executive Continuity Strip -->
+      <div class="exam-summary-strip">
+        <div class="exam-meta-left">
+          <div class="student-tag-chip" id="handoffStudentChip">Grade 9 Continuity Handoff</div>
+          <div class="exam-title-text" id="handoffHeadlineText">Longitudinal Memory & Foundational Roadblock Analysis</div>
+          <div class="teacher-remark-inline">
+            <span>🛡️</span>
+            <span id="handoffSchoolRecordBadge">Official Multi-Term Academic Record (2023–2026)</span>
+          </div>
+        </div>
+        <div class="score-badge-inline" style="background: #e8f0fe; border-color: #d2e3fc;">
+          <span style="font-size: 11px; font-weight: 700; color: var(--text-muted); text-transform: uppercase;">Class 9 Current:</span>
+          <span class="score-huge" id="handoffCurrentGradeAvg" style="font-size: 18px;">--%</span>
+        </div>
+      </div>
+
+      <!-- 3. Interactive Multi-Year Graphs (Trajectory & Friction Radar) -->
+      <div class="handoff-graphs-grid">
+        <!-- Graph 1: 3-Year Subject Mastery Trajectory (SVG) -->
+        <div class="panel graph-card">
+          <div class="panel-header">
+            <div>
+              <h3>3-Year Subject Mastery Trajectory (Grades 7, 8, 9)</h3>
+              <p class="panel-sub">Longitudinal trend lines tracking student performance across all 18 multi-term examinations</p>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-dot maths-dot">📐 Maths</span>
+              <span class="legend-dot english-dot">📖 English</span>
+              <span class="legend-dot science-dot">🔬 Science</span>
+              <span class="legend-dot cohort-dot">⚡ Cohort Baseline</span>
+            </div>
+          </div>
+          <div class="svg-chart-container" id="handoffTrajectoryChartContainer">
+            <!-- Dynamically rendered SVG chart -->
+          </div>
+        </div>
+
+        <!-- Graph 2: Cognitive Friction & Prerequisite Gap Intensity -->
+        <div class="panel graph-card">
+          <div class="panel-header">
+            <div>
+              <h3>Cognitive Friction & Prerequisite Gap Intensity</h3>
+              <p class="panel-sub">Subject-by-subject residual friction and mastery index upon entering Grade 9</p>
+            </div>
+            <span class="badge warning" id="handoffFrictionBadge">Diagnostic Friction Index</span>
+          </div>
+          <div class="friction-meters-container" id="handoffFrictionMetersContainer">
+            <!-- Dynamically rendered friction meters -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 3b. Subject Competency Radar & Longitudinal Learnability Studio -->
+      <div class="panel" style="margin-bottom: 24px;">
+        <div class="panel-header" style="flex-wrap: wrap; gap: 12px;">
+          <div>
+            <h3 id="radarStudioTitle">Subject Competency Radar & Learnability Profile</h3>
+            <p class="panel-sub" id="radarStudioSubTitle">5-Axis cognitive mastery spider chart evaluating subject parameters, conceptual depth, and learning agility</p>
+          </div>
+          <!-- Interactive Subject Switcher Pills -->
+          <div class="radar-subject-strip">
+            <button class="subj-pill-btn active" id="btnRadarMaths" onclick="switchRadarSubject('Maths')">
+              <span>📐</span> Mathematics Radar
+            </button>
+            <button class="subj-pill-btn" id="btnRadarEnglish" onclick="switchRadarSubject('English')">
+              <span>📖</span> English Linguistic
+            </button>
+            <button class="subj-pill-btn" id="btnRadarScience" onclick="switchRadarSubject('Science')">
+              <span>🔬</span> Science Empirical
+            </button>
+          </div>
+        </div>
+
+        <div class="radar-studio-grid">
+          <!-- Left: SVG Spider / Radar Chart Container -->
+          <div class="radar-chart-card">
+            <div class="radar-chart-header">
+              <span class="badge blue" id="radarActiveSubjBadge">📐 Mathematics (5-Axis Competency)</span>
+              <span class="radar-overall-score" id="radarOverallScore">Subject Average: 85.0%</span>
+            </div>
+            <div class="radar-svg-container" id="radarSvgContainer">
+              <!-- Dynamically generated SVG Radar Web Chart -->
+            </div>
+          </div>
+
+          <!-- Right: Cognitive Learnability & Growth Velocity Panel -->
+          <div class="learnability-profile-card">
+            <div class="learnability-header">
+              <div class="learnability-title-row">
+                <span class="learnability-icon">⚡</span>
+                <div>
+                  <h4>Student Learnability & Retention Profile</h4>
+                  <div class="learnability-rating-pill" id="learnabilityRatingPill">High Learning Agility (88/100)</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="learnability-metrics-grid">
+              <div class="learn-metric-box">
+                <span class="metric-label">Remediation Velocity</span>
+                <span class="metric-val text-accent" id="learnRemediationVelocity">1–2 Cycles</span>
+                <span class="metric-desc">Speed to eliminate flagged misconceptions</span>
+              </div>
+              <div class="learn-metric-box">
+                <span class="metric-label">Concept Retention Rate</span>
+                <span class="metric-val text-success" id="learnRetentionRate">94.2%</span>
+                <span class="metric-desc">Multi-year stability without cognitive decay</span>
+              </div>
+              <div class="learn-metric-box">
+                <span class="metric-label">Cognitive Learning Style</span>
+                <span class="metric-val text-warning" id="learnCognitiveStyle">Visual-Conceptual</span>
+                <span class="metric-desc">Optimal diagnostic remediation archetype</span>
+              </div>
+              <div class="learn-metric-box">
+                <span class="metric-label">Subject Growth Delta</span>
+                <span class="metric-val text-purple" id="learnGrowthDelta">+12.4%</span>
+                <span class="metric-desc">Grades 7 ➔ 9 longitudinal trajectory</span>
+              </div>
+            </div>
+
+            <!-- Qualitative Feedback Responsiveness Box -->
+            <div class="learnability-qualitative-box">
+              <div class="qual-label">Feedback Responsiveness & Adaptive Uptake:</div>
+              <p id="learnFeedbackNote">Student exhibits strong autonomous uptake; internalizes rubric annotations immediately upon subsequent exam submissions without recurring slips.</p>
+            </div>
+
+            <!-- Subject Parameter Drilldown List -->
+            <div class="radar-parameters-list" id="radarParametersList">
+              <!-- Dynamically populated with the 5 parameter bars -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Deep Subject-by-Subject Pain Points & Continuity Studio (3 Columns) -->
+      <div class="section-title-line" style="margin: 28px 0 14px;">
+        <h3>Subject Longitudinal Pain Points & Day-One Educator Interventions</h3>
+        <span class="badge blue">Class 7 ➔ 8 ➔ 9 Continuity Analysis</span>
+      </div>
+      <div class="subject-pain-points-grid" id="handoffSubjectPainPointsGrid">
+        <!-- Dynamically populated with 3 comprehensive subject cards: Maths, English, Science -->
+      </div>
+
+      <!-- 5. Formal Chronological Institutional Memory Records -->
+      <div class="section-title-line" style="margin: 32px 0 14px;">
+        <h3>Formal Transition Handoff Records (Institutional Memory Timeline)</h3>
+        <span class="badge success">Verified Term Records</span>
+      </div>
+      <div class="handoff-list" id="handoffCardsContainer">
+        <!-- Populated dynamically with Grade 7->8 and Grade 8->9 verified records -->
+      </div>
+    </section>
+
+    <!-- 4. K-12 SUBJECT & STREAM COUNSELING -->
+    <section id="view-k12-counseling" class="tab-view">
+      <div class="view-header">
+        <div>
+          <h1>K-12 Subject & Stream Counseling</h1>
+          <p class="subtitle">Longitudinal analysis of Class 7 to 9 academic data recommending Class 11–12 stream selection and elective combinations.</p>
+        </div>
+        <div class="counseling-student-picker" id="k12StudentPickerContainer">
+          <label>Student:</label>
+          <select id="k12StudentSelect" onchange="loadK12Counseling(this.value)">
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+      </div>
+
+      <div class="counseling-dashboard-grid">
+        <!-- Recommended Stream Card -->
+        <div class="counseling-card highlight-card">
+          <div class="counseling-badge">Recommended Class 11–12 Stream</div>
+          <h2 id="k12StreamName">STEM (Physics, Chemistry, Mathematics & Computing)</h2>
+          <div class="confidence-meter">
+            <span>Confidence: <strong id="k12Confidence">98%</strong></span>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="k12ConfidenceBar" style="width: 98%"></div></div>
+          </div>
+          <p class="counseling-narrative" id="k12CognitiveNarrative">Loading cognitive profile...</p>
+
+          <div class="stream-scores-grid">
+            <div class="stream-score-item">
+              <span class="stream-label">STEM (Physics, Chemistry, Maths)</span>
+              <span class="stream-val" id="k12StemScore">98.8%</span>
+              <div class="mini-bar"><div id="k12StemBar" style="width: 98.8%"></div></div>
+            </div>
+            <div class="stream-score-item">
+              <span class="stream-label">Commerce with Applied Maths / Economics</span>
+              <span class="stream-val" id="k12CommScore">88.0%</span>
+              <div class="mini-bar"><div id="k12CommBar" style="width: 88%"></div></div>
+            </div>
+            <div class="stream-score-item">
+              <span class="stream-label">Humanities & Social Sciences</span>
+              <span class="stream-val" id="k12HumScore">91.0%</span>
+              <div class="mini-bar"><div id="k12HumBar" style="width: 91%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electives & Career Pathways Card -->
+        <div class="counseling-card">
+          <div class="counseling-badge">Curricular Blueprint & Future Trajectory</div>
+          <h3>Recommended 11th–12th Elective Package</h3>
+          <div class="electives-tags" id="k12ElectivesList">
+            <!-- Populated dynamically -->
+          </div>
+
+          <h3 style="margin-top: 24px;">Recommended Long-Term Career Pathways</h3>
+          <div class="career-cards-list" id="k12CareersList">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PARENT CLARITY PORTAL (Strictly Scoped for Parents!) -->
+    <section id="view-parent-portal" class="tab-view">
+      <div class="view-header">
+        <div>
+          <h1>Parent Clarity Portal</h1>
+          <p class="subtitle">Jargon-free diagnostic translation of your child's exact learning roadblocks and daily home action plans.</p>
+        </div>
+        <div class="parent-meta">
+          <span>Logged in as: <strong id="parentStudentNameBanner">Parent of Aarav Sharma (Class 9)</strong></span>
+        </div>
+      </div>
+
+      <div class="parent-grid">
+        <div class="parent-card main-summary">
+          <div class="card-tag">Child Executive Summary</div>
+          <h2 id="parentSummaryHeadline">"Here is what needs attention this month:"</h2>
+          <div class="parent-bullet-list" id="parentBulletsContainer">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="parent-card">
+          <div class="card-tag">Child Longitudinal Progression</div>
+          <h3>Growth from Class 7 through Class 9</h3>
+          <p class="panel-sub">Verified multi-term institutional records:</p>
+          <div class="progress-stat-row">
+            <span>Class 7 Overall Average:</span> <strong id="parentC7Avg">96.2%</strong>
+          </div>
+          <div class="progress-stat-row">
+            <span>Class 8 Overall Average:</span> <strong id="parentC8Avg">99.4%</strong>
+          </div>
+          <div class="progress-stat-row">
+            <span>Class 9 Current Average:</span> <strong id="parentC9Avg">100.0%</strong>
+          </div>
+          <div class="verified-badge">
+            <span>🛡️ Official School Enterprise Record · Private Single-Child Access</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DEDICATED UPSC & GOVERNMENT EXAM PORTAL (Separate B2C Model!) -->
+    <section id="view-upsc-portal" class="tab-view">
+      <div class="view-header">
+        <div>
+          <div class="b2c-badge">B2C Competitive Track · Civil Services Aspirant Portal</div>
+          <h1>UPSC Civil Services & Government Exam Diagnostic Studio</h1>
+          <p class="subtitle">AI-powered evaluation of UPSC Mains answer structure (PESTLE, Constitutional Articles, Case Studies) and Prelims CSAT readiness.</p>
+        </div>
+        <div class="upsc-aspirant-meta">
+          <span>Target: <strong>UPSC CSE 2027</strong> · Optional: <strong>PSIR</strong></span>
+        </div>
+      </div>
+
+      <!-- UPSC Metric Bar -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">General Studies 1 (History / Geo / Society)</div>
+          <div class="kpi-value text-accent" id="upscGS1">104.5 / 250</div>
+          <div class="kpi-subtext">Needs more diagrammatic maps</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">General Studies 2 (Polity / Governance / IR)</div>
+          <div class="kpi-value text-success" id="upscGS2">112.0 / 250</div>
+          <div class="kpi-subtext">Strong Constitutional case law</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">General Studies 4 (Ethics & Case Studies)</div>
+          <div class="kpi-value text-accent" id="upscGS4">115.5 / 250</div>
+          <div class="kpi-subtext">Balanced deontological/utilitarian balance</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Essay Paper</div>
+          <div class="kpi-value text-warning" id="upscEssay">138.0 / 250</div>
+          <div class="kpi-subtext">Top 2% percentile coherence</div>
+        </div>
+      </div>
+
+      <div class="dashboard-split-grid">
+        <!-- UPSC Mains Answer Writing Evaluation History -->
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h3>Evaluated UPSC Mains Answers (Rubric Scoring)</h3>
+              <p class="panel-sub">Benchmarked against UPSC standards: Intro, PESTLE analysis, Case studies, and Conclusion</p>
+            </div>
+            <button class="primary-btn" onclick="openUPSCEvalModal()">Submit Answer for Evaluation</button>
+          </div>
+          <div class="upsc-eval-list" id="upscEvalListContainer">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Strategy & Focus Roadmap -->
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <h3>Aspirant Diagnostic Roadmap</h3>
+              <p class="panel-sub">Targeted recommendations to break past cutoff thresholds</p>
+            </div>
+            <span class="badge success">Top 2% Readiness</span>
+          </div>
+          <div class="strategy-card">
+            <h4>💡 High-Yield Focus Areas</h4>
+            <ul class="strategy-bullets">
+              <li><strong>GS-3 Economy:</strong> Always cite the latest Economic Survey volume and NITI Aayog SDG indices in agricultural reform answers.</li>
+              <li><strong>GS-1 Society & Geography:</strong> Incorporate hand-drawn rough India maps for monsoon distribution and regional development imbalances.</li>
+              <li><strong>CSAT Aptitude:</strong> Maintain 120+ buffer in CSAT Paper II to prevent disqualification on comprehension variance.</li>
+            </ul>
+            <div class="upsc-quote-box">
+              <em>"Mains answer writing is not a test of knowledge volume; it is a test of structured administrative presentation under extreme time constraints."</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Upload Modal -->
+  <div id="uploadModal" class="modal-backdrop">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3>Upload Student Exam Copy (OCR & Diagnostic)</h3>
+        <button class="close-btn" onclick="closeUploadModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Student:</label>
+          <select id="modalStudentSelect" class="form-control">
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Subject:</label>
+          <select id="modalSubjectSelect" class="form-control">
+            <option value="Maths">Mathematics</option>
+            <option value="English">English</option>
+            <option value="Science">Science</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Exam:</label>
+          <input type="text" id="modalExamName" class="form-control" value="Unit Test 4">
+        </div>
+        <div class="dropzone" id="modalDropzone">
+          <div class="dropzone-icon">📁</div>
+          <div class="dropzone-text">Drop student scanned answer sheet (PDF or JPG)</div>
+          <div class="dropzone-sub">or select from pre-indexed synthetic batch</div>
+        </div>
+        <div id="uploadProgressContainer" style="display: none; margin-top: 15px;">
+          <div class="progress-label">
+            <span id="uploadStatusText">Gemini Multimodal OCR reading handwriting...</span>
+            <span id="uploadPercentText">70%</span>
+          </div>
+          <div class="progress-bar-bg"><div class="progress-bar-fill" id="uploadBarFill" style="width: 70%"></div></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="secondary-btn" onclick="closeUploadModal()">Cancel</button>
+        <button class="primary-btn" id="startUploadBtn" onclick="executeUploadAndAIAnalysis()">Run AI Cognitive Diagnostic</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- UPSC Answer Submit Modal -->
+  <div id="upscModal" class="modal-backdrop">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3>Submit UPSC Mains Answer for AI Evaluation</h3>
+        <button class="close-btn" onclick="closeUPSCEvalModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Paper Type:</label>
+          <select id="upscModalPaper" class="form-control">
+            <option value="GS-2">GS-2 (Polity, Governance, IR)</option>
+            <option value="GS-1">GS-1 (History, Geography, Society)</option>
+            <option value="GS-3">GS-3 (Economy, Environment, Sci-Tech)</option>
+            <option value="GS-4">GS-4 (Ethics, Integrity & Aptitude)</option>
+            <option value="Essay">Essay Paper</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Question:</label>
+          <input type="text" id="upscModalTitle" class="form-control" value="Examine the relevance of the Basic Structure Doctrine in Indian Constitutionalism.">
+        </div>
+        <div class="form-group">
+          <label>Your Answer (Paste or type):</label>
+          <textarea id="upscModalAnswer" class="form-control" rows="6" placeholder="Write your introduction, PESTLE body points, and constitutional conclusion here..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="secondary-btn" onclick="closeUPSCEvalModal()">Cancel</button>
+        <button class="primary-btn" onclick="submitUPSCEval()">Evaluate with UPSC Rubrics</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js?v=google-white-5.0"></script>
+</body>
+</html>

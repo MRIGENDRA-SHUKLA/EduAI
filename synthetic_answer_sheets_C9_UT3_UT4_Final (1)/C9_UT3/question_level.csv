@@ -1,0 +1,707 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,9,UT-3,English,Q1,5,5,,"(a) The only bus to her village stopped running, and she had to travel eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and patch tubes.
+(d) She repaired other girls' bicycles every Sunday for a small fee.
+(e) It means the opportunity to go to school was always there; they only needed a way to reach it.","(a) The only bus to her village stopped running, and she had to travel eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and patch tubes.
+(d) She repaired other girls' bicycles every Sunday for a small fee.
+(e) It means the opportunity to go to school was always there; they only needed a way to reach it.",True
+S01,Aarav Sharma,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S01,Aarav Sharma,9,UT-3,English,Q3,2,2,,"(a) had left
+(b) will have completed","(a) had left
+(b) will have completed",True
+S01,Aarav Sharma,9,UT-3,English,Q4,5,5,,"The place I love most is my grandparents' house in Mussoorie. It is an old wooden cottage on a hillside, surrounded by tall deodar trees. In the morning, the valley below is hidden under a white blanket of clouds, and the air smells of pine and wet earth. My grandmother's garden is full of roses and marigolds, and a family of noisy mynas lives on the roof. In the evenings, we sit by the fireplace drinking hot cocoa while Grandpa tells stories of his army days. When the lights of Dehradun twinkle far below, I feel completely at peace. It is the one place where I forget all my worries.","The place I love most is my grandparents' house in Mussoorie. It is an old wooden cottage on a hillside, surrounded by tall deodar trees. In the morning, the valley below is hidden under a white blanket of clouds, and the air smells of pine and wet earth. My grandmother's garden is full of roses and marigolds, and a family of noisy mynas lives on the roof. In the evenings, we sit by the fireplace drinking hot cocoa while Grandpa tells stories of his army days. When the lights of Dehradun twinkle far below, I feel completely at peace. It is the one place where I forget all my worries.",True
+S01,Aarav Sharma,9,UT-3,English,Q5,2,2,,"Bob and Jimmy had promised to meet at 'Big Joe' Brady's restaurant exactly twenty years later, no matter where they were or how far they had to travel.","Bob and Jimmy had promised to meet at 'Big Joe' Brady's restaurant exactly twenty years later, no matter where they were or how far they had to travel.",True
+S01,Aarav Sharma,9,UT-3,English,Q6,3,3,,"The twist is that the policeman Bob spoke to was actually Jimmy Wells. He recognised Bob as a man wanted by the Chicago police. Since he could not bring himself to arrest his old friend, he sent a plainclothes officer to arrest Bob with a note explaining everything.","The twist is that the policeman Bob spoke to was actually Jimmy Wells. He recognised Bob as a man wanted by the Chicago police. Since he could not bring himself to arrest his old friend, he sent a plainclothes officer to arrest Bob with a note explaining everything.",True
+S02,Priya Nair,9,UT-3,English,Q1,5,5,,"(a) The bus stopped and school was far.
+(b) Scrap dealer
+(c) Chains, tubes
+(d) Repaired bicycles on Sunday.
+(e) They needed bicycles to go.","(a) The bus stopped and school was far.
+(b) Scrap dealer
+(c) Chains, tubes
+(d) Repaired bicycles on Sunday.
+(e) They needed bicycles to go.",True
+S02,Priya Nair,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S02,Priya Nair,9,UT-3,English,Q3,1,2,future perfect,"(a) had left
+(b) [[will complete]]","(a) had left
+(b) will complete",True
+S02,Priya Nair,9,UT-3,English,Q4,3,5,below word limit; little description,I love Marine Drive in Kochi. It is near the sea. There are many people walking in the evening. The sunset is beautiful. We eat ice cream there. I go there with my family every Sunday.,I love Marine Drive in Kochi. It is near the sea. There are many people walking in the evening. The sunset is beautiful. We eat ice cream there. I go there with my family every Sunday.,True
+S02,Priya Nair,9,UT-3,English,Q5,2,2,,To meet at Big Joe Brady's after 20 years.,To meet at Big Joe Brady's after 20 years.,True
+S02,Priya Nair,9,UT-3,English,Q6,2,3,reason for arrest not mentioned,The policeman was Jimmy. He sent another policeman to arrest Bob.,The policeman was Jimmy. He sent another policeman to arrest Bob.,True
+S03,Rohan Verma,9,UT-3,English,Q1,5,5,,"(a) The bus stopped and she had to go eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to change chains and fix tubes.
+(d) She repaired bicycles of other girls on Sundays.
+(e) It means the road was there but they needed bicycles to go to school.","(a) The bus stopped and she had to go eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to change chains and fix tubes.
+(d) She repaired bicycles of other girls on Sundays.
+(e) It means the road was there but they needed bicycles to go to school.",True
+S03,Rohan Verma,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S03,Rohan Verma,9,UT-3,English,Q3,1,2,future perfect,"(a) had left
+(b) [[will complete]]","(a) had left
+(b) will complete",True
+S03,Rohan Verma,9,UT-3,English,Q4,4.5,5,,"The place I love is the cricket ground near my house. It is a big open field with green grass and a few old neem trees at the corner. Every evening it is full of children playing and old uncles walking around. I can hear the sound of the bat hitting the ball and people shouting 'howzat'. In winter, the grass is wet in the morning and there is fog everywhere. I have spent many happy hours there with my friends. Whenever I feel sad, I go there and I feel better.","The place I love is the cricket ground near my house. It is a big open field with green grass and a few old neem trees at the corner. Every evening it is full of children playing and old uncles walking around. I can hear the sound of the bat hitting the ball and people shouting 'howzat'. In winter, the grass is wet in the morning and there is fog everywhere. I have spent many happy hours there with my friends. Whenever I feel sad, I go there and I feel better.",True
+S03,Rohan Verma,9,UT-3,English,Q5,2,2,,They promised to meet at Big Joe Brady's restaurant after twenty years.,They promised to meet at Big Joe Brady's restaurant after twenty years.,True
+S03,Rohan Verma,9,UT-3,English,Q6,2.5,3,one long sentence,The policeman was Jimmy and he knew Bob was a criminal from Chicago but he did not want to arrest him himself so he sent another policeman with a note.,The policeman was Jimmy and he knew Bob was a criminal from Chicago but he did not want to arrest him himself so he sent another policeman with a note.,True
+S04,Ananya Iyer,9,UT-3,English,Q1,5,5,,"(a) The only bus stopped running, leaving her eight kilometres from school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and adjust brakes.
+(d) By repairing other girls' bicycles on Sundays for a small fee.
+(e) The opportunity to study was always within reach; they only lacked the means to get there.","(a) The only bus stopped running, leaving her eight kilometres from school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and adjust brakes.
+(d) By repairing other girls' bicycles on Sundays for a small fee.
+(e) The opportunity to study was always within reach; they only lacked the means to get there.",True
+S04,Ananya Iyer,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S04,Ananya Iyer,9,UT-3,English,Q3,2,2,,"(a) had left
+(b) will have completed","(a) had left
+(b) will have completed",True
+S04,Ananya Iyer,9,UT-3,English,Q4,5,5,,"There is a little temple pond in my grandmother's village near Kumbakonam that I love more than any place on Earth. Its stone steps, worn smooth by centuries of bare feet, lead down to water so still that the temple tower lies reflected in it, upside down. At dawn, the air fills with the sound of bells and the scent of jasmine and camphor. Women in bright sarees draw kolams on the steps while lotus buds slowly open. In the afternoons, I sit beneath the peepal tree, my feet in the cool water, reading. Time seems to stand still there, and so, for a while, do I.","There is a little temple pond in my grandmother's village near Kumbakonam that I love more than any place on Earth. Its stone steps, worn smooth by centuries of bare feet, lead down to water so still that the temple tower lies reflected in it, upside down. At dawn, the air fills with the sound of bells and the scent of jasmine and camphor. Women in bright sarees draw kolams on the steps while lotus buds slowly open. In the afternoons, I sit beneath the peepal tree, my feet in the cool water, reading. Time seems to stand still there, and so, for a while, do I.",True
+S04,Ananya Iyer,9,UT-3,English,Q5,2,2,,"Bob and Jimmy had agreed to meet at 'Big Joe' Brady's restaurant exactly twenty years from that night, whatever their circumstances.","Bob and Jimmy had agreed to meet at 'Big Joe' Brady's restaurant exactly twenty years from that night, whatever their circumstances.",True
+S04,Ananya Iyer,9,UT-3,English,Q6,3,3,,"The patrolling policeman who chatted with Bob was Jimmy himself. Seeing Bob's face by the light of a match, he recognised him as a criminal wanted in Chicago. Unable to arrest his old friend personally, he sent a plainclothes officer with a note explaining why.","The patrolling policeman who chatted with Bob was Jimmy himself. Seeing Bob's face by the light of a match, he recognised him as a criminal wanted in Chicago. Unable to arrest his old friend personally, he sent a plainclothes officer with a note explaining why.",True
+S05,Kabir Singh,9,UT-3,English,Q1,3,5,incomplete; blank,"(a) Bus stopped.
+(b) Scrap dealer
+(c) chains
+(d) repairing
+(e)","(a) Bus stopped.
+(b) Scrap dealer
+(c) chains
+(d) repairing
+(e)",True
+S05,Kabir Singh,9,UT-3,English,Q2,2,3,for with period of time,"(a) the
+(b) [[from]]
+(c) of","(a) the
+(b) from
+(c) of",True
+S05,Kabir Singh,9,UT-3,English,Q3,0,2,verb forms,"(a) [[leaved]]
+(b) [[completed]]","(a) leaved
+(b) completed",True
+S05,Kabir Singh,9,UT-3,English,Q4,2,5,subject-verb agreement; tense; below word limit,I love my village in Punjab. There [[is]] many fields. My dadi [[is living]] there. We [[are eating]] makki ki roti. It is very peaceful.,I love my village in Punjab. There is many fields. My dadi is living there. We are eating makki ki roti. It is very peaceful.,True
+S05,Kabir Singh,9,UT-3,English,Q5,1.5,2,place not mentioned,Meet after 20 years.,Meet after 20 years.,True
+S05,Kabir Singh,9,UT-3,English,Q6,1,3,incomplete,Policeman [[is]] Jimmy.,Policeman is Jimmy.,True
+S06,Meera Joshi,9,UT-3,English,Q1,4,5,"(e) copied, not explained","(a) The only bus to her village stopped running.
+(b) She rescued a rusted frame from a scrap dealer.
+(c) She learnt to replace chains, patch tubes and adjust brakes.
+(d) Sunita began repairing them every Sunday for a small fee.
+(e) 'The road was always there. We just needed wheels.'","(a) The only bus to her village stopped running.
+(b) She rescued a rusted frame from a scrap dealer.
+(c) She learnt to replace chains, patch tubes and adjust brakes.
+(d) Sunita began repairing them every Sunday for a small fee.
+(e) 'The road was always there. We just needed wheels.'",True
+S06,Meera Joshi,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S06,Meera Joshi,9,UT-3,English,Q3,2,2,,"(a) had left
+(b) will have completed","(a) had left
+(b) will have completed",True
+S06,Meera Joshi,9,UT-3,English,Q4,1.5,5,"general content, not a specific place; below word limit","[[India is a land of beautiful places. There are mountains, rivers, forests and beaches. Kashmir is called the paradise on earth. The Taj Mahal is one of the seven wonders of the world.]] I love all these places.","India is a land of beautiful places. There are mountains, rivers, forests and beaches. Kashmir is called the paradise on earth. The Taj Mahal is one of the seven wonders of the world. I love all these places.",True
+S06,Meera Joshi,9,UT-3,English,Q5,2,2,,Bob and Jimmy promised to meet at 'Big Joe' Brady's restaurant twenty years later.,Bob and Jimmy promised to meet at 'Big Joe' Brady's restaurant twenty years later.,True
+S06,Meera Joshi,9,UT-3,English,Q6,0.5,3,retold events; twist not explained,Bob was waiting in a doorway. A policeman came and talked to him. Bob told him about his friend Jimmy Wells.,Bob was waiting in a doorway. A policeman came and talked to him. Bob told him about his friend Jimmy Wells.,True
+S07,Arjun Reddy,9,UT-3,English,Q1,5,5,,"(a) bus stopped, school 8 km away
+(b) scrap dealer
+(c) replace chains, patch tubes
+(d) fixed other girls' bikes on Sundays for money
+(e) the chance was there, they just needed transport","(a) bus stopped, school 8 km away
+(b) scrap dealer
+(c) replace chains, patch tubes
+(d) fixed other girls' bikes on Sundays for money
+(e) the chance was there, they just needed transport",True
+S07,Arjun Reddy,9,UT-3,English,Q2,3,3,,(a) the (b) for (c) of,(a) the (b) for (c) of,True
+S07,Arjun Reddy,9,UT-3,English,Q3,2,2,,(a) had left (b) will have completed,(a) had left (b) will have completed,True
+S07,Arjun Reddy,9,UT-3,English,Q4,4.5,5,crossings-out,"I love the football ground behind our school. In the mornings the grass is wet with dew and smells fresh. The goalposts are rusty but they've seen hundreds of our matches. At 4 pm, the ground fills with shouting, whistles and the thud of the ball. When we score, the whole team piles on top of each other ~~laughing~~ screaming. In the evening the sky turns orange behind the floodlights. That ground is where I feel most alive.","I love the football ground behind our school. In the mornings the grass is wet with dew and smells fresh. The goalposts are rusty but they've seen hundreds of our matches. At 4 pm, the ground fills with shouting, whistles and the thud of the ball. When we score, the whole team piles on top of each other laughing screaming. In the evening the sky turns orange behind the floodlights. That ground is where I feel most alive.",True
+S07,Arjun Reddy,9,UT-3,English,Q5,2,2,,meet at Big Joe Brady's restaurant after exactly 20 years,meet at Big Joe Brady's restaurant after exactly 20 years,True
+S07,Arjun Reddy,9,UT-3,English,Q6,2.5,3,no capital letters; informal 'cop',the cop was Jimmy. he saw Bob was a wanted criminal from Chicago. couldn't arrest him himself so sent a plainclothes cop with a note,the cop was Jimmy. he saw Bob was a wanted criminal from Chicago. couldn't arrest him himself so sent a plainclothes cop with a note,True
+S08,Sneha Patil,9,UT-3,English,Q1,5,5,,"(a) The only bus stopped and she had to travel eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and patch tubes.
+(d) She repaired other girls' bicycles on Sundays for a small fee.
+(e) It means the way to school was there; they only needed bicycles to reach it.","(a) The only bus stopped and she had to travel eight kilometres to school.
+(b) From a scrap dealer.
+(c) She learnt to replace chains and patch tubes.
+(d) She repaired other girls' bicycles on Sundays for a small fee.
+(e) It means the way to school was there; they only needed bicycles to reach it.",True
+S08,Sneha Patil,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S08,Sneha Patil,9,UT-3,English,Q3,2,2,,"(a) had left
+(b) will have completed","(a) had left
+(b) will have completed",True
+S08,Sneha Patil,9,UT-3,English,Q4,5,5,,"The place I love most is Sinhagad Fort near Pune. We go there every monsoon. The whole hill turns green and small waterfalls flow down the rocks. The climb is tiring, but the cool breeze and the smell of wet soil make it worth it. At the top, clouds float around us, and sometimes we cannot see anything beyond a few metres. We eat hot kanda bhaji and drink buttermilk at the small stalls. Standing on the old stone walls, I imagine the brave soldiers who fought there. It is a place full of history and beauty.","The place I love most is Sinhagad Fort near Pune. We go there every monsoon. The whole hill turns green and small waterfalls flow down the rocks. The climb is tiring, but the cool breeze and the smell of wet soil make it worth it. At the top, clouds float around us, and sometimes we cannot see anything beyond a few metres. We eat hot kanda bhaji and drink buttermilk at the small stalls. Standing on the old stone walls, I imagine the brave soldiers who fought there. It is a place full of history and beauty.",True
+S08,Sneha Patil,9,UT-3,English,Q5,2,2,,Bob and Jimmy promised to meet at 'Big Joe' Brady's restaurant exactly after twenty years.,Bob and Jimmy promised to meet at 'Big Joe' Brady's restaurant exactly after twenty years.,True
+S08,Sneha Patil,9,UT-3,English,Q6,3,3,,"The policeman who talked to Bob was Jimmy Wells. He recognised Bob as a criminal wanted in Chicago. He could not arrest his friend himself, so he sent another policeman in plain clothes with a note.","The policeman who talked to Bob was Jimmy Wells. He recognised Bob as a criminal wanted in Chicago. He could not arrest his friend himself, so he sent another policeman in plain clothes with a note.",True
+S09,Vihaan Gupta,9,UT-3,English,Q1,2.5,5,incomplete; blanks,"(a) bus stopped
+(b) scrap
+(c)
+(d) repair bicycle
+(e)","(a) bus stopped
+(b) scrap
+(c)
+(d) repair bicycle
+(e)",True
+S09,Vihaan Gupta,9,UT-3,English,Q2,2,3,blank,"(a) the
+(b)
+(c) of","(a) the
+(b)
+(c) of",True
+S09,Vihaan Gupta,9,UT-3,English,Q3,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,9,UT-3,English,Q4,1.5,5,no capital letters; below word limit,i love the park near my house. there are trees and swings. i play there with my friends.,i love the park near my house. there are trees and swings. i play there with my friends.,True
+S09,Vihaan Gupta,9,UT-3,English,Q5,1,2,incomplete,meet after 20 years,meet after 20 years,True
+S09,Vihaan Gupta,9,UT-3,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,9,UT-3,English,Q1,5,5,,"(a) The only bus stopped, leaving her eight kilometres from school.
+(b) From a scrap dealer.
+(c) To replace chains and patch tubes.
+(d) By repairing other girls' bicycles on Sundays for a small fee.
+(e) The path to education always existed; they only lacked the means to travel it.","(a) The only bus stopped, leaving her eight kilometres from school.
+(b) From a scrap dealer.
+(c) To replace chains and patch tubes.
+(d) By repairing other girls' bicycles on Sundays for a small fee.
+(e) The path to education always existed; they only lacked the means to travel it.",True
+S10,Ishita Banerjee,9,UT-3,English,Q2,3,3,,"(a) the
+(b) for
+(c) of","(a) the
+(b) for
+(c) of",True
+S10,Ishita Banerjee,9,UT-3,English,Q3,2,2,,"(a) had left
+(b) will have completed","(a) had left
+(b) will have completed",True
+S10,Ishita Banerjee,9,UT-3,English,Q4,5,5,,"College Street in Kolkata is my favourite place in the world. The narrow lane is lined with hundreds of tiny bookstalls, where books are stacked from floor to ceiling like crooked towers. The air smells of old paper, dust and strong tea from the Coffee House nearby. Booksellers call out titles, and if you name a book, they can find it in minutes from the chaos. I once found a first edition of Abanindranath Tagore's stories there for fifty rupees. Every visit feels like a treasure hunt. Among the books, I lose track of time and find a little more of myself.","College Street in Kolkata is my favourite place in the world. The narrow lane is lined with hundreds of tiny bookstalls, where books are stacked from floor to ceiling like crooked towers. The air smells of old paper, dust and strong tea from the Coffee House nearby. Booksellers call out titles, and if you name a book, they can find it in minutes from the chaos. I once found a first edition of Abanindranath Tagore's stories there for fifty rupees. Every visit feels like a treasure hunt. Among the books, I lose track of time and find a little more of myself.",True
+S10,Ishita Banerjee,9,UT-3,English,Q5,2,2,,"Bob and Jimmy vowed to meet at 'Big Joe' Brady's restaurant exactly twenty years later, regardless of where life had taken them.","Bob and Jimmy vowed to meet at 'Big Joe' Brady's restaurant exactly twenty years later, regardless of where life had taken them.",True
+S10,Ishita Banerjee,9,UT-3,English,Q6,3,3,,"The policeman Bob chatted with was Jimmy himself. In the flare of a match, he recognised Bob as a criminal wanted in Chicago. Unable to arrest his old friend, he sent a plainclothes officer with a note. Loyalty and duty collide poignantly.","The policeman Bob chatted with was Jimmy himself. In the flare of a match, he recognised Bob as a criminal wanted in Chicago. Unable to arrest his old friend, he sent a plainclothes officer with a note. Loyalty and duty collide poignantly.",True
+S01,Aarav Sharma,9,UT-3,Science,Q1,4,4,,"(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies","(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies",True
+S01,Aarav Sharma,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S01,Aarav Sharma,9,UT-3,Science,Q3,2,2,,"1. Distance is the total length of the path travelled; displacement is the shortest distance between the initial and final positions.
+2. Distance is a scalar quantity; displacement is a vector quantity and can be zero.","1. Distance is the total length of the path travelled; displacement is the shortest distance between the initial and final positions.
+2. Distance is a scalar quantity; displacement is a vector quantity and can be zero.",True
+S01,Aarav Sharma,9,UT-3,Science,Q4,3,3,,"u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = 20/5 = 4 m/s²
+s = ut + ½at² = 0 + ½ x 4 x 5² = 50 m","u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = 20/5 = 4 m/s²
+s = ut + ½at² = 0 + ½ x 4 x 5² = 50 m",True
+S01,Aarav Sharma,9,UT-3,Science,Q5,3,3,,"This is due to inertia of motion. When the bus stops suddenly, the lower part of the passenger's body, which is in contact with the bus, comes to rest. But the upper part tends to continue moving forward due to inertia. So passengers fall forward.","This is due to inertia of motion. When the bus stops suddenly, the lower part of the passenger's body, which is in contact with the bus, comes to rest. But the upper part tends to continue moving forward due to inertia. So passengers fall forward.",True
+S01,Aarav Sharma,9,UT-3,Science,Q6,3,3,,"(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s","(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s",True
+S01,Aarav Sharma,9,UT-3,Science,Q7,3,3,,"Newton's third law: To every action, there is an equal and opposite reaction, and they act on two different bodies.
+Examples: 1. While walking, we push the ground backward, and the ground pushes us forward. 2. When a gun is fired, the bullet moves forward and the gun recoils backward.","Newton's third law: To every action, there is an equal and opposite reaction, and they act on two different bodies.
+Examples: 1. While walking, we push the ground backward, and the ground pushes us forward. 2. When a gun is fired, the bullet moves forward and the gun recoils backward.",True
+S02,Priya Nair,9,UT-3,Science,Q1,4,4,,"(a) ii
+(b) ii
+(c) ii
+(d) ii","(a) ii
+(b) ii
+(c) ii
+(d) ii",True
+S02,Priya Nair,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S02,Priya Nair,9,UT-3,Science,Q3,2,2,,"Distance is total path, displacement is shortest path. Distance is scalar, displacement is vector.","Distance is total path, displacement is shortest path. Distance is scalar, displacement is vector.",True
+S02,Priya Nair,9,UT-3,Science,Q4,3,3,,"a = 20/5 = 4 m/s²
+s = ½ x 4 x 25 = 50 m","a = 20/5 = 4 m/s²
+s = ½ x 4 x 25 = 50 m",True
+S02,Priya Nair,9,UT-3,Science,Q5,2,3,lower/upper body not explained,"Due to inertia, the body keeps moving forward.","Due to inertia, the body keeps moving forward.",True
+S02,Priya Nair,9,UT-3,Science,Q6,2.5,3,formula not shown,"(a) 2000 N
+(b) 20 kg m/s","(a) 2000 N
+(b) 20 kg m/s",True
+S02,Priya Nair,9,UT-3,Science,Q7,2.5,3,examples not explained,"Every action has equal and opposite reaction. Gun recoil, walking.","Every action has equal and opposite reaction. Gun recoil, walking.",True
+S03,Rohan Verma,9,UT-3,Science,Q1,2,4,slope of d-t graph is speed; action-reaction act on different bodies,"(a) ii
+(b) [[i]]
+(c) ii
+(d) [[i]]","(a) ii
+(b) i
+(c) ii
+(d) i",True
+S03,Rohan Verma,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S03,Rohan Verma,9,UT-3,Science,Q3,1,2,only one difference,distance is the full path and displacement is the straight path from start to end,distance is the full path and displacement is the straight path from start to end,True
+S03,Rohan Verma,9,UT-3,Science,Q4,3,3,,"a = 20/5 = 4 m/s²
+s = ½ x 4 x 5 x 5 = 50 m","a = 20/5 = 4 m/s²
+s = ½ x 4 x 5 x 5 = 50 m",True
+S03,Rohan Verma,9,UT-3,Science,Q5,2.5,3,lower body not explained,because of inertia. the bus stops but our body wants to keep moving so we fall forward,because of inertia. the bus stops but our body wants to keep moving so we fall forward,True
+S03,Rohan Verma,9,UT-3,Science,Q6,2.5,3,unit missing in (b),"(a) F = 1000 x 2 = 2000 N
+(b) p = 5 x 4 = 20","(a) F = 1000 x 2 = 2000 N
+(b) p = 5 x 4 = 20",True
+S03,Rohan Verma,9,UT-3,Science,Q7,2.5,3,only one example,every action has an equal and opposite reaction. when we swim we push the water back and we go forward,every action has an equal and opposite reaction. when we swim we push the water back and we go forward,True
+S04,Ananya Iyer,9,UT-3,Science,Q1,4,4,,"(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies","(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies",True
+S04,Ananya Iyer,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S04,Ananya Iyer,9,UT-3,Science,Q3,2,2,,"Distance is the actual path length covered, while displacement is the shortest straight-line distance between start and end points. Distance is scalar and always positive; displacement is a vector and may be zero.","Distance is the actual path length covered, while displacement is the shortest straight-line distance between start and end points. Distance is scalar and always positive; displacement is a vector and may be zero.",True
+S04,Ananya Iyer,9,UT-3,Science,Q4,3,3,,"u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = 4 m/s²
+s = ut + ½at² = ½ x 4 x 25 = 50 m","u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = 4 m/s²
+s = ut + ½at² = ½ x 4 x 25 = 50 m",True
+S04,Ananya Iyer,9,UT-3,Science,Q5,3,3,,"When the bus halts suddenly, the passengers' feet stop with it due to friction, but their upper bodies, owing to inertia of motion, continue moving forward. Hence they lurch forward.","When the bus halts suddenly, the passengers' feet stop with it due to friction, but their upper bodies, owing to inertia of motion, continue moving forward. Hence they lurch forward.",True
+S04,Ananya Iyer,9,UT-3,Science,Q6,3,3,,"(a) F = ma = 1000 kg x 2 m/s² = 2000 N
+(b) p = mv = 5 kg x 4 m/s = 20 kg m/s","(a) F = ma = 1000 kg x 2 m/s² = 2000 N
+(b) p = mv = 5 kg x 4 m/s = 20 kg m/s",True
+S04,Ananya Iyer,9,UT-3,Science,Q7,3,3,,"Newton's third law states that to every action there is an equal and opposite reaction, acting on different bodies. A swimmer pushes water backwards and is pushed forward; a rocket expels gases downward and is propelled upward.","Newton's third law states that to every action there is an equal and opposite reaction, acting on different bodies. A swimmer pushes water backwards and is pushed forward; a rocket expels gases downward and is propelled upward.",True
+S05,Kabir Singh,9,UT-3,Science,Q1,2,4,MCQ errors,"(a) [[i]]
+(b) ii
+(c) ii
+(d) [[i]]","(a) i
+(b) ii
+(c) ii
+(d) i",True
+S05,Kabir Singh,9,UT-3,Science,Q2,1,2,blank,"(a) acceleration
+(b)","(a) acceleration
+(b)",True
+S05,Kabir Singh,9,UT-3,Science,Q3,0.5,2,vague,Distance [[is]] long. Displacement [[is]] short.,Distance is long. Displacement is short.,True
+S05,Kabir Singh,9,UT-3,Science,Q4,1,3,unit missing; distance not found,a = 20/5 = 4,a = 20/5 = 4,True
+S05,Kabir Singh,9,UT-3,Science,Q5,1,3,not explained,Inertia,Inertia,True
+S05,Kabir Singh,9,UT-3,Science,Q6,2,3,units missing,"(a) 1000 x 2 = 2000
+(b) 5 x 4 = 20","(a) 1000 x 2 = 2000
+(b) 5 x 4 = 20",True
+S05,Kabir Singh,9,UT-3,Science,Q7,1,3,examples missing,Action reaction equal.,Action reaction equal.,True
+S06,Meera Joshi,9,UT-3,Science,Q1,4,4,,"(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies","(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies",True
+S06,Meera Joshi,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S06,Meera Joshi,9,UT-3,Science,Q3,2,2,,"Distance: the total path length covered by an object. It is a scalar quantity.
+Displacement: the shortest distance measured from the initial to the final position of an object. It is a vector quantity.","Distance: the total path length covered by an object. It is a scalar quantity.
+Displacement: the shortest distance measured from the initial to the final position of an object. It is a vector quantity.",True
+S06,Meera Joshi,9,UT-3,Science,Q4,1.5,3,s = vt only for uniform velocity,"a = (v - u)/t = (20 - 0)/5 = 4 m/s²
+[[s = vt = 20 x 5 = 100 m]]","a = (v - u)/t = (20 - 0)/5 = 4 m/s²
+s = vt = 20 x 5 = 100 m",True
+S06,Meera Joshi,9,UT-3,Science,Q5,1,3,definition only; situation not explained,The natural tendency of an object to resist a change in its state of rest or of uniform motion is called inertia.,The natural tendency of an object to resist a change in its state of rest or of uniform motion is called inertia.,True
+S06,Meera Joshi,9,UT-3,Science,Q6,3,3,,"(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s","(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s",True
+S06,Meera Joshi,9,UT-3,Science,Q7,1,3,examples missing,"Third law of motion: To every action, there is an equal and opposite reaction and they act on two different bodies.","Third law of motion: To every action, there is an equal and opposite reaction and they act on two different bodies.",True
+S07,Arjun Reddy,9,UT-3,Science,Q1,4,4,,(a) ii (b) ii (c) ii (d) ii,(a) ii (b) ii (c) ii (d) ii,True
+S07,Arjun Reddy,9,UT-3,Science,Q2,2,2,,(a) acceleration (b) velocity,(a) acceleration (b) velocity,True
+S07,Arjun Reddy,9,UT-3,Science,Q3,2,2,,"distance - total path, scalar
+displacement - shortest path, vector, can be 0","distance - total path, scalar
+displacement - shortest path, vector, can be 0",True
+S07,Arjun Reddy,9,UT-3,Science,Q4,3,3,,"a = (20-0)/5 = 4 m/s²
+s = ½ x 4 x 5² = 50 m","a = (20-0)/5 = 4 m/s²
+s = ½ x 4 x 5² = 50 m",True
+S07,Arjun Reddy,9,UT-3,Science,Q5,3,3,,"inertia of motion: feet stop with bus, upper body keeps moving → fall forward","inertia of motion: feet stop with bus, upper body keeps moving → fall forward",True
+S07,Arjun Reddy,9,UT-3,Science,Q6,3,3,,(a) F = ma = 2000 N (b) p = mv = 20 kg m/s,(a) F = ma = 2000 N (b) p = mv = 20 kg m/s,True
+S07,Arjun Reddy,9,UT-3,Science,Q7,2.5,3,note form,"every action has equal & opposite reaction on diff. bodies. eg: rocket (gas down, rocket up), gun recoil","every action has equal & opposite reaction on diff. bodies. eg: rocket (gas down, rocket up), gun recoil",True
+S08,Sneha Patil,9,UT-3,Science,Q1,4,4,,"(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies","(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies",True
+S08,Sneha Patil,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S08,Sneha Patil,9,UT-3,Science,Q3,2,2,,"1. Distance is total path covered; displacement is shortest distance between initial and final position.
+2. Distance is scalar; displacement is vector.","1. Distance is total path covered; displacement is shortest distance between initial and final position.
+2. Distance is scalar; displacement is vector.",True
+S08,Sneha Patil,9,UT-3,Science,Q4,3,3,,"u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = (20 - 0)/5 = 4 m/s²
+s = ut + ½at²
+= 0 + ½ x 4 x 25
+= 50 m","u = 0, v = 20 m/s, t = 5 s
+a = (v - u)/t = (20 - 0)/5 = 4 m/s²
+s = ut + ½at²
+= 0 + ½ x 4 x 25
+= 50 m",True
+S08,Sneha Patil,9,UT-3,Science,Q5,3,3,,"This happens due to inertia of motion. When bus stops suddenly, the lower part of body stops with the bus, but the upper part continues to move forward due to inertia. So passengers fall forward.","This happens due to inertia of motion. When bus stops suddenly, the lower part of body stops with the bus, but the upper part continues to move forward due to inertia. So passengers fall forward.",True
+S08,Sneha Patil,9,UT-3,Science,Q6,3,3,,"(a) m = 1000 kg, a = 2 m/s²
+F = ma = 1000 x 2 = 2000 N
+(b) m = 5 kg, v = 4 m/s
+p = mv = 5 x 4 = 20 kg m/s","(a) m = 1000 kg, a = 2 m/s²
+F = ma = 1000 x 2 = 2000 N
+(b) m = 5 kg, v = 4 m/s
+p = mv = 5 x 4 = 20 kg m/s",True
+S08,Sneha Patil,9,UT-3,Science,Q7,3,3,,"Newton's third law: For every action, there is an equal and opposite reaction. They act on different bodies.
+Examples:
+1. When we walk, we push ground backward and ground pushes us forward.
+2. When a gun is fired, bullet goes forward and gun recoils backward.","Newton's third law: For every action, there is an equal and opposite reaction. They act on different bodies.
+Examples:
+1. When we walk, we push ground backward and ground pushes us forward.
+2. When a gun is fired, bullet goes forward and gun recoils backward.",True
+S09,Vihaan Gupta,9,UT-3,Science,Q1,1,4,MCQ errors,"(a) [[i]]
+(b) [[i]]
+(c) ii
+(d) [[i]]","(a) i
+(b) i
+(c) ii
+(d) i",True
+S09,Vihaan Gupta,9,UT-3,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,9,UT-3,Science,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,9,UT-3,Science,Q4,1,3,unit missing; incomplete,20 / 5 = 4,20 / 5 = 4,True
+S09,Vihaan Gupta,9,UT-3,Science,Q5,0.5,3,reason not given,bus stops we fall,bus stops we fall,True
+S09,Vihaan Gupta,9,UT-3,Science,Q6,1,3,unit missing; (b) not attempted,(a) 1000 x 2 = 2000,(a) 1000 x 2 = 2000,True
+S09,Vihaan Gupta,9,UT-3,Science,Q7,0,3,not attempted,,,False
+S10,Ishita Banerjee,9,UT-3,Science,Q1,4,4,,"(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies","(a) (ii) m/s²
+(b) (ii) speed
+(c) (ii) mass
+(d) (ii) different bodies",True
+S10,Ishita Banerjee,9,UT-3,Science,Q2,2,2,,"(a) acceleration
+(b) velocity","(a) acceleration
+(b) velocity",True
+S10,Ishita Banerjee,9,UT-3,Science,Q3,2,2,,"Distance is the total path length (scalar); displacement is the shortest straight-line distance from start to finish (vector), which can even be zero for a round trip.","Distance is the total path length (scalar); displacement is the shortest straight-line distance from start to finish (vector), which can even be zero for a round trip.",True
+S10,Ishita Banerjee,9,UT-3,Science,Q4,3,3,,"a = (20 - 0)/5 = 4 m/s²
+s = ut + ½at² = ½ x 4 x 25 = 50 m","a = (20 - 0)/5 = 4 m/s²
+s = ut + ½at² = ½ x 4 x 25 = 50 m",True
+S10,Ishita Banerjee,9,UT-3,Science,Q5,3,3,,"Inertia of motion: when the bus stops, friction halts the passengers' feet, but their upper bodies continue moving forward, so they lurch ahead.","Inertia of motion: when the bus stops, friction halts the passengers' feet, but their upper bodies continue moving forward, so they lurch ahead.",True
+S10,Ishita Banerjee,9,UT-3,Science,Q6,3,3,,"(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s","(a) F = ma = 1000 x 2 = 2000 N
+(b) p = mv = 5 x 4 = 20 kg m/s",True
+S10,Ishita Banerjee,9,UT-3,Science,Q7,3,3,,"To every action there is an equal and opposite reaction, acting on different bodies. A rocket pushes exhaust gases down and is pushed up; a swimmer pushes water back and moves forward.","To every action there is an equal and opposite reaction, acting on different bodies. A rocket pushes exhaust gases down and is pushed up; a swimmer pushes water back and moves forward.",True
+S01,Aarav Sharma,9,UT-3,Maths,Q1,4,4,,"(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°","(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°",True
+S01,Aarav Sharma,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S01,Aarav Sharma,9,UT-3,Maths,Q3,2,2,,"Adjacent angles of a parallelogram are supplementary.
+(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+x = 35","Adjacent angles of a parallelogram are supplementary.
+(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+x = 35",True
+S01,Aarav Sharma,9,UT-3,Maths,Q4,2,2,,"The perpendicular from the centre bisects the chord, so half chord = 8 cm.
+r² = 8² + 6² = 64 + 36 = 100
+r = 10 cm","The perpendicular from the centre bisects the chord, so half chord = 8 cm.
+r² = 8² + 6² = 64 + 36 = 100
+r = 10 cm",True
+S01,Aarav Sharma,9,UT-3,Maths,Q5,3,3,,"Opposite angles of a cyclic quadrilateral are supplementary.
+∠C = 180° - 75° = 105°
+∠D = 180° - 100° = 80°","Opposite angles of a cyclic quadrilateral are supplementary.
+∠C = 180° - 75° = 105°
+∠D = 180° - 100° = 80°",True
+S01,Aarav Sharma,9,UT-3,Maths,Q6,3,3,,"The angle subtended by an arc at the centre is double the angle subtended at any point on the remaining part of the circle.
+(a) 120°/2 = 60°
+(b) ∠ACB = 100°/2 = 50°","The angle subtended by an arc at the centre is double the angle subtended at any point on the remaining part of the circle.
+(a) 120°/2 = 60°
+(b) ∠ACB = 100°/2 = 50°",True
+S01,Aarav Sharma,9,UT-3,Maths,Q7,4,4,,"Given: ABCD is a parallelogram, diagonals AC and BD intersect at O.
+To prove: OA = OC and OB = OD.
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of a parallelogram)
+∠OAB = ∠OCD (alternate angles, AB ∥ CD)
+∠OBA = ∠ODC (alternate angles)
+ΔAOB ≅ ΔCOD (ASA)
+OA = OC and OB = OD (CPCT)
+Hence the diagonals bisect each other.","Given: ABCD is a parallelogram, diagonals AC and BD intersect at O.
+To prove: OA = OC and OB = OD.
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of a parallelogram)
+∠OAB = ∠OCD (alternate angles, AB ∥ CD)
+∠OBA = ∠ODC (alternate angles)
+ΔAOB ≅ ΔCOD (ASA)
+OA = OC and OB = OD (CPCT)
+Hence the diagonals bisect each other.",True
+S02,Priya Nair,9,UT-3,Maths,Q1,4,4,,"(a) iii
+(b) ii
+(c) iii
+(d) ii","(a) iii
+(b) ii
+(c) iii
+(d) ii",True
+S02,Priya Nair,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S02,Priya Nair,9,UT-3,Maths,Q3,2,2,,"5x + 5 = 180
+x = 35","5x + 5 = 180
+x = 35",True
+S02,Priya Nair,9,UT-3,Maths,Q4,2,2,,"r² = 64 + 36 = 100
+r = 10 cm","r² = 64 + 36 = 100
+r = 10 cm",True
+S02,Priya Nair,9,UT-3,Maths,Q5,2,3,reason not given,"∠C = 105°, ∠D = 80°","∠C = 105°, ∠D = 80°",True
+S02,Priya Nair,9,UT-3,Maths,Q6,2,3,theorem not stated,"(a) 60°
+(b) 50°","(a) 60°
+(b) 50°",True
+S02,Priya Nair,9,UT-3,Maths,Q7,3,4,given/to prove missing,"ΔAOB ≅ ΔCOD
+AB = CD, alternate angles equal
+ASA
+So OA = OC, OB = OD","ΔAOB ≅ ΔCOD
+AB = CD, alternate angles equal
+ASA
+So OA = OC, OB = OD",True
+S03,Rohan Verma,9,UT-3,Maths,Q1,3,4,opposite angles of parallelogram are equal,"(a) iii
+(b) ii
+(c) iii
+(d) [[i]]","(a) iii
+(b) ii
+(c) iii
+(d) i",True
+S03,Rohan Verma,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S03,Rohan Verma,9,UT-3,Maths,Q3,2,2,,"2x + 10 + 3x - 5 = 180
+5x = 175
+x = 35","2x + 10 + 3x - 5 = 180
+5x = 175
+x = 35",True
+S03,Rohan Verma,9,UT-3,Maths,Q4,2,2,,"r² = 8² + 6² = 100
+r = 10 cm","r² = 8² + 6² = 100
+r = 10 cm",True
+S03,Rohan Verma,9,UT-3,Maths,Q5,3,3,,"∠C = 180 - 75 = 105
+∠D = 180 - 100 = 80","∠C = 180 - 75 = 105
+∠D = 180 - 100 = 80",True
+S03,Rohan Verma,9,UT-3,Maths,Q6,0,3,"angle at circumference is half, not double","(a) [[240°]]
+(b) [[200°]]","(a) 240°
+(b) 200°",True
+S03,Rohan Verma,9,UT-3,Maths,Q7,1.5,4,reasons and rule not stated,"in triangle AOB and COD
+AB = CD
+angle A = angle C
+so they are congruent
+so diagonals bisect","in triangle AOB and COD
+AB = CD
+angle A = angle C
+so they are congruent
+so diagonals bisect",True
+S04,Ananya Iyer,9,UT-3,Maths,Q1,4,4,,"(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°","(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°",True
+S04,Ananya Iyer,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S04,Ananya Iyer,9,UT-3,Maths,Q3,1,2,transposition sign error,"Adjacent angles of a parallelogram are supplementary.
+(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+5x = 180 [[+ 5]]
+x = 37","Adjacent angles of a parallelogram are supplementary.
+(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+5x = 180 + 5
+x = 37",True
+S04,Ananya Iyer,9,UT-3,Maths,Q4,2,2,,"The perpendicular from the centre to a chord bisects it, so each half = 8 cm.
+By Pythagoras, r² = 8² + 6² = 100, so r = 10 cm.","The perpendicular from the centre to a chord bisects it, so each half = 8 cm.
+By Pythagoras, r² = 8² + 6² = 100, so r = 10 cm.",True
+S04,Ananya Iyer,9,UT-3,Maths,Q5,3,3,,"In a cyclic quadrilateral, opposite angles are supplementary.
+∠C = 180° - ∠A = 105°
+∠D = 180° - ∠B = 80°","In a cyclic quadrilateral, opposite angles are supplementary.
+∠C = 180° - ∠A = 105°
+∠D = 180° - ∠B = 80°",True
+S04,Ananya Iyer,9,UT-3,Maths,Q6,3,3,,"The angle at the centre is twice the angle at any point on the remaining circle.
+(a) 60°
+(b) ∠ACB = ½ x 100° = 50°","The angle at the centre is twice the angle at any point on the remaining circle.
+(a) 60°
+(b) ∠ACB = ½ x 100° = 50°",True
+S04,Ananya Iyer,9,UT-3,Maths,Q7,4,4,,"Given: Parallelogram ABCD with diagonals AC and BD meeting at O.
+To prove: OA = OC, OB = OD.
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of parallelogram)
+∠BAO = ∠DCO (alternate interior angles, AB ∥ DC, AC transversal)
+∠ABO = ∠CDO (alternate interior angles, BD transversal)
+∴ ΔAOB ≅ ΔCOD (ASA)
+∴ OA = OC and OB = OD (CPCT)","Given: Parallelogram ABCD with diagonals AC and BD meeting at O.
+To prove: OA = OC, OB = OD.
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of parallelogram)
+∠BAO = ∠DCO (alternate interior angles, AB ∥ DC, AC transversal)
+∠ABO = ∠CDO (alternate interior angles, BD transversal)
+∴ ΔAOB ≅ ΔCOD (ASA)
+∴ OA = OC and OB = OD (CPCT)",True
+S05,Kabir Singh,9,UT-3,Maths,Q1,2,4,cyclic quadrilateral; parallelogram angles,"(a) iii
+(b) [[iv]]
+(c) iii
+(d) [[i]]","(a) iii
+(b) iv
+(c) iii
+(d) i",True
+S05,Kabir Singh,9,UT-3,Maths,Q2,1,2,blank,"(a) half
+(b)","(a) half
+(b)",True
+S05,Kabir Singh,9,UT-3,Maths,Q3,1,2,not solved,2x + 10 + 3x - 5 = 180,2x + 10 + 3x - 5 = 180,True
+S05,Kabir Singh,9,UT-3,Maths,Q4,0,2,Pythagoras not applied,8 + 6 = [[14]],8 + 6 = 14,True
+S05,Kabir Singh,9,UT-3,Maths,Q5,1.5,3,∠D not found; unit missing,∠C = 105,∠C = 105,True
+S05,Kabir Singh,9,UT-3,Maths,Q6,1,3,unit missing; (b) not attempted,(a) 60,(a) 60,True
+S05,Kabir Singh,9,UT-3,Maths,Q7,0,4,not attempted,,,False
+S06,Meera Joshi,9,UT-3,Maths,Q1,4,4,,"(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°","(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°",True
+S06,Meera Joshi,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S06,Meera Joshi,9,UT-3,Maths,Q3,2,2,,"(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+5x = 175
+x = 35","(2x + 10) + (3x - 5) = 180
+5x + 5 = 180
+5x = 175
+x = 35",True
+S06,Meera Joshi,9,UT-3,Maths,Q4,0,2,Pythagoras not applied,[[r = 16/2 + 6 = 14 cm]],r = 16/2 + 6 = 14 cm,True
+S06,Meera Joshi,9,UT-3,Maths,Q5,3,3,,"The sum of either pair of opposite angles of a cyclic quadrilateral is 180°.
+∠C = 105°, ∠D = 80°","The sum of either pair of opposite angles of a cyclic quadrilateral is 180°.
+∠C = 105°, ∠D = 80°",True
+S06,Meera Joshi,9,UT-3,Maths,Q6,3,3,,"Theorem 9.1: The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle.
+(a) 60°
+(b) 50°","Theorem 9.1: The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle.
+(a) 60°
+(b) 50°",True
+S06,Meera Joshi,9,UT-3,Maths,Q7,0.5,4,statement only; no proof,Theorem 8.7: The diagonals of a parallelogram bisect each other.,Theorem 8.7: The diagonals of a parallelogram bisect each other.,True
+S07,Arjun Reddy,9,UT-3,Maths,Q1,4,4,,"iii, ii, iii, ii","iii, ii, iii, ii",True
+S07,Arjun Reddy,9,UT-3,Maths,Q2,2,2,,"half, equal","half, equal",True
+S07,Arjun Reddy,9,UT-3,Maths,Q3,2,2,,"5x + 5 = 180, x = 35","5x + 5 = 180, x = 35",True
+S07,Arjun Reddy,9,UT-3,Maths,Q4,2,2,,r = √(64 + 36) = 10 cm,r = √(64 + 36) = 10 cm,True
+S07,Arjun Reddy,9,UT-3,Maths,Q5,2,3,reason not given,"105°, 80°","105°, 80°",True
+S07,Arjun Reddy,9,UT-3,Maths,Q6,2,3,theorem not stated,(a) 60° (b) 50°,(a) 60° (b) 50°,True
+S07,Arjun Reddy,9,UT-3,Maths,Q7,2.5,4,given/to prove missing; note form,"ΔAOB ≅ ΔCOD by ASA (AB = CD, alt. angles) → OA = OC, OB = OD","ΔAOB ≅ ΔCOD by ASA (AB = CD, alt. angles) → OA = OC, OB = OD",True
+S08,Sneha Patil,9,UT-3,Maths,Q1,4,4,,"(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°","(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°",True
+S08,Sneha Patil,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S08,Sneha Patil,9,UT-3,Maths,Q3,2,2,,"Adjacent angles of parallelogram are supplementary.
+∠A + ∠B = 180°
+2x + 10 + 3x - 5 = 180
+5x + 5 = 180
+5x = 175
+x = 35","Adjacent angles of parallelogram are supplementary.
+∠A + ∠B = 180°
+2x + 10 + 3x - 5 = 180
+5x + 5 = 180
+5x = 175
+x = 35",True
+S08,Sneha Patil,9,UT-3,Maths,Q4,2,2,,"Perpendicular from centre bisects the chord.
+Half chord = 16/2 = 8 cm
+Distance = 6 cm
+r² = 8² + 6² = 64 + 36 = 100
+r = 10 cm","Perpendicular from centre bisects the chord.
+Half chord = 16/2 = 8 cm
+Distance = 6 cm
+r² = 8² + 6² = 64 + 36 = 100
+r = 10 cm",True
+S08,Sneha Patil,9,UT-3,Maths,Q5,3,3,,"Opposite angles of cyclic quadrilateral are supplementary.
+∠A + ∠C = 180°
+∠C = 180° - 75° = 105°
+∠B + ∠D = 180°
+∠D = 180° - 100° = 80°","Opposite angles of cyclic quadrilateral are supplementary.
+∠A + ∠C = 180°
+∠C = 180° - 75° = 105°
+∠B + ∠D = 180°
+∠D = 180° - 100° = 80°",True
+S08,Sneha Patil,9,UT-3,Maths,Q6,3,3,,"Angle at centre = 2 x angle at remaining part of circle.
+(a) Angle = 120°/2 = 60°
+(b) ∠ACB = ½ ∠AOB = ½ x 100° = 50°","Angle at centre = 2 x angle at remaining part of circle.
+(a) Angle = 120°/2 = 60°
+(b) ∠ACB = ½ ∠AOB = ½ x 100° = 50°",True
+S08,Sneha Patil,9,UT-3,Maths,Q7,4,4,,"Given: ABCD is a parallelogram. Diagonals AC and BD meet at O.
+To prove: OA = OC, OB = OD
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of parallelogram)
+∠OAB = ∠OCD (alternate angles, AB ∥ CD)
+∠OBA = ∠ODC (alternate angles, AB ∥ CD)
+∴ ΔAOB ≅ ΔCOD (ASA rule)
+∴ OA = OC and OB = OD (CPCT)
+Hence diagonals bisect each other.","Given: ABCD is a parallelogram. Diagonals AC and BD meet at O.
+To prove: OA = OC, OB = OD
+Proof: In ΔAOB and ΔCOD,
+AB = CD (opposite sides of parallelogram)
+∠OAB = ∠OCD (alternate angles, AB ∥ CD)
+∠OBA = ∠ODC (alternate angles, AB ∥ CD)
+∴ ΔAOB ≅ ΔCOD (ASA rule)
+∴ OA = OC and OB = OD (CPCT)
+Hence diagonals bisect each other.",True
+S09,Vihaan Gupta,9,UT-3,Maths,Q1,1,4,MCQ errors,"(a) iii
+(b) [[iv]]
+(c) [[iv]]
+(d) [[i]]","(a) iii
+(b) iv
+(c) iv
+(d) i",True
+S09,Vihaan Gupta,9,UT-3,Maths,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,9,UT-3,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,9,UT-3,Maths,Q4,0,2,wrong method,16 + 6 = [[22]],16 + 6 = 22,True
+S09,Vihaan Gupta,9,UT-3,Maths,Q5,1,3,incomplete,180 - 75 = 105,180 - 75 = 105,True
+S09,Vihaan Gupta,9,UT-3,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,UT-3,Maths,Q7,0,4,not attempted,,,False
+S10,Ishita Banerjee,9,UT-3,Maths,Q1,4,4,,"(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°","(a) (iii) 90°
+(b) (ii) 180°
+(c) (iii) 90°
+(d) (ii) 70°",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q2,2,2,,"(a) half
+(b) equal","(a) half
+(b) equal",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q3,2,2,,"Adjacent angles of a parallelogram add up to 180°:
+5x + 5 = 180, so x = 35.","Adjacent angles of a parallelogram add up to 180°:
+5x + 5 = 180, so x = 35.",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q4,2,2,,"The perpendicular from the centre bisects the chord, giving a right triangle with legs 8 cm and 6 cm. So r = √(64 + 36) = 10 cm.","The perpendicular from the centre bisects the chord, giving a right triangle with legs 8 cm and 6 cm. So r = √(64 + 36) = 10 cm.",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q5,3,3,,"Opposite angles of a cyclic quadrilateral are supplementary, so ∠C = 105° and ∠D = 80°.","Opposite angles of a cyclic quadrilateral are supplementary, so ∠C = 105° and ∠D = 80°.",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q6,3,3,,"An arc subtends at the centre twice the angle it subtends on the remaining circle.
+(a) 60°
+(b) 50°","An arc subtends at the centre twice the angle it subtends on the remaining circle.
+(a) 60°
+(b) 50°",True
+S10,Ishita Banerjee,9,UT-3,Maths,Q7,4,4,,"Given: Parallelogram ABCD; diagonals AC and BD meet at O.
+To prove: OA = OC and OB = OD.
+Proof: In ΔAOB and ΔCOD, AB = CD (opposite sides), ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles, AB ∥ CD).
+So ΔAOB ≅ ΔCOD (ASA), giving OA = OC and OB = OD (CPCT).","Given: Parallelogram ABCD; diagonals AC and BD meet at O.
+To prove: OA = OC and OB = OD.
+Proof: In ΔAOB and ΔCOD, AB = CD (opposite sides), ∠OAB = ∠OCD and ∠OBA = ∠ODC (alternate angles, AB ∥ CD).
+So ΔAOB ≅ ΔCOD (ASA), giving OA = OC and OB = OD (CPCT).",True

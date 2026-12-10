@@ -1,0 +1,25 @@
+# Ignore VCS and OS artifacts
+.git/
+.gitignore
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Ignore local specs, evals, and pitch decks
+*.pdf
+*.xlsx
+*.jpeg
+*.jpg
+!synthetic_answer_sheets_C9_UT3_UT4_Final (1)/**/*.jpg
+specs/
+evals/
+backlog/
+docs/
+.agile/
+.skills/

@@ -1,0 +1,765 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,9,UT-4,English,Q1,5,5,,"(a) He noticed that the only houses that survived were behind a thin strip of old mangrove trees.
+(b) The tangled roots of the mangroves broke the force of the waves.
+(c) They collected seeds from old trees and planted them in the mudflats at every low tide.
+(d) They called him 'the mad gardener'.
+(e) The village suffered very little damage.","(a) He noticed that the only houses that survived were behind a thin strip of old mangrove trees.
+(b) The tangled roots of the mangroves broke the force of the waves.
+(c) They collected seeds from old trees and planted them in the mudflats at every low tide.
+(d) They called him 'the mad gardener'.
+(e) The village suffered very little damage.",True
+S01,Aarav Sharma,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S01,Aarav Sharma,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.",True
+S01,Aarav Sharma,9,UT-4,English,Q4,5,5,,"B-12, Green Park
+New Delhi
+20 January 2027
+
+Dear Kunal,
+I was thrilled to read in the newspaper that you won the state-level debate competition! Heartiest congratulations! I always knew you had a gift for speaking. I still remember how you convinced our entire class to plant trees in Class VII. Your hard work and late-night practice have truly paid off. Your parents must be so proud of you. I hope this is the first of many victories, and that you will represent our state at the national level soon. Do send me a video of your winning speech. Celebrate well, and give my regards to Uncle and Aunty.
+
+Yours affectionately,
+Aarav","B-12, Green Park
+New Delhi
+20 January 2027
+
+Dear Kunal,
+I was thrilled to read in the newspaper that you won the state-level debate competition! Heartiest congratulations! I always knew you had a gift for speaking. I still remember how you convinced our entire class to plant trees in Class VII. Your hard work and late-night practice have truly paid off. Your parents must be so proud of you. I hope this is the first of many victories, and that you will represent our state at the national level soon. Do send me a video of your winning speech. Celebrate well, and give my regards to Uncle and Aunty.
+
+Yours affectionately,
+Aarav",True
+S01,Aarav Sharma,9,UT-4,English,Q5,2,2,,"Rikki-tikki-tavi was a young mongoose. A summer flood washed him out of his burrow, and the family of the bungalow found him half-dead by the roadside. They dried him and revived him.","Rikki-tikki-tavi was a young mongoose. A summer flood washed him out of his burrow, and the family of the bungalow found him half-dead by the roadside. They dried him and revived him.",True
+S01,Aarav Sharma,9,UT-4,English,Q6,3,3,,"Rikki-tikki killed the cobra Nag in the bathroom at night. Then he destroyed Nagaina's eggs so that no more cobras would be born. Finally he chased Nagaina into her hole and killed her there, saving the family.","Rikki-tikki killed the cobra Nag in the bathroom at night. Then he destroyed Nagaina's eggs so that no more cobras would be born. Finally he chased Nagaina into her hole and killed her there, saving the family.",True
+S02,Priya Nair,9,UT-4,English,Q1,5,5,,"(a) Houses behind mangroves survived.
+(b) Roots stopped the waves.
+(c) Planted seeds in mudflats at low tide.
+(d) The mad gardener
+(e) Little damage.","(a) Houses behind mangroves survived.
+(b) Roots stopped the waves.
+(c) Planted seeds in mudflats at low tide.
+(d) The mad gardener
+(e) Little damage.",True
+S02,Priya Nair,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S02,Priya Nair,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.",True
+S02,Priya Nair,9,UT-4,English,Q4,3,5,below word limit; lacks personal detail,"Kochi
+20 January 2027
+
+Dear Anu,
+Congratulations on winning the debate competition! I am very happy for you. You worked very hard. Keep it up. Write soon.
+
+Love,
+Priya","Kochi
+20 January 2027
+
+Dear Anu,
+Congratulations on winning the debate competition! I am very happy for you. You worked very hard. Keep it up. Write soon.
+
+Love,
+Priya",True
+S02,Priya Nair,9,UT-4,English,Q5,2,2,,A mongoose. A flood brought him and the family saved him.,A mongoose. A flood brought him and the family saved him.,True
+S02,Priya Nair,9,UT-4,English,Q6,2,3,brief,He killed Nag and Nagaina and broke the eggs.,He killed Nag and Nagaina and broke the eggs.,True
+S03,Rohan Verma,9,UT-4,English,Q1,5,5,,"(a) Only the houses behind the mangroves survived.
+(b) Because the roots of the mangroves stopped the waves.
+(c) They took seeds from old trees and planted them in the mud at low tide.
+(d) The mad gardener.
+(e) The village was safe and had little damage.","(a) Only the houses behind the mangroves survived.
+(b) Because the roots of the mangroves stopped the waves.
+(c) They took seeds from old trees and planted them in the mud at low tide.
+(d) The mad gardener.
+(e) The village was safe and had little damage.",True
+S03,Rohan Verma,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S03,Rohan Verma,9,UT-4,English,Q3,1,2,negative command: not to,"(a) The teacher told us to sit down.
+(b) Mother told me [[don't]] touch the stove.","(a) The teacher told us to sit down.
+(b) Mother told me don't touch the stove.",True
+S03,Rohan Verma,9,UT-4,English,Q4,4.5,5,,"15, Aliganj
+Lucknow
+20 January 2027
+
+Dear Aman,
+I just heard the great news that you won the state debate competition. Congratulations! I am so proud of you. I remember when you were scared to speak in the assembly in Class 6, and now you are the best speaker in the state. You must have practised very hard. Your parents must be very happy. Next time I want to come and watch you. Let's celebrate when you come back with a big pizza party.
+
+Your friend,
+Rohan","15, Aliganj
+Lucknow
+20 January 2027
+
+Dear Aman,
+I just heard the great news that you won the state debate competition. Congratulations! I am so proud of you. I remember when you were scared to speak in the assembly in Class 6, and now you are the best speaker in the state. You must have practised very hard. Your parents must be very happy. Next time I want to come and watch you. Let's celebrate when you come back with a big pizza party.
+
+Your friend,
+Rohan",True
+S03,Rohan Verma,9,UT-4,English,Q5,2,2,no capital letters,he was a mongoose. a flood took him away and the family found him and saved him,he was a mongoose. a flood took him away and the family found him and saved him,True
+S03,Rohan Verma,9,UT-4,English,Q6,3,3,,He killed Nag in the bathroom and then he broke the eggs of Nagaina and then he went into her hole and killed her.,He killed Nag in the bathroom and then he broke the eggs of Nagaina and then he went into her hole and killed her.,True
+S04,Ananya Iyer,9,UT-4,English,Q1,5,5,,"(a) That the only houses left standing were those behind a thin strip of old mangroves.
+(b) The mangroves' tangled roots broke the force of the waves.
+(c) They collected seeds from the old trees and planted them in the mudflats at every low tide.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.","(a) That the only houses left standing were those behind a thin strip of old mangroves.
+(b) The mangroves' tangled roots broke the force of the waves.
+(c) They collected seeds from the old trees and planted them in the mudflats at every low tide.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.",True
+S04,Ananya Iyer,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S04,Ananya Iyer,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother warned me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother warned me not to touch the stove.",True
+S04,Ananya Iyer,9,UT-4,English,Q4,5,5,,"14, Gandhi Nagar
+Adyar, Chennai
+20 January 2027
+
+Dearest Meenakshi,
+When Amma read out the headline, 'Chennai girl wins state debate', I actually screamed! Congratulations, my brilliant friend! I know how many evenings you spent pacing your terrace, rehearsing arguments to an audience of pigeons. Your ability to stay calm and polite even while dismantling your opponent's points is rare. This victory belongs to your patience as much as your talent. I can already picture you at the nationals. Please send me your speech; I want to learn from it. We are celebrating with filter coffee and murukku when you visit next week.
+
+With love and pride,
+Ananya","14, Gandhi Nagar
+Adyar, Chennai
+20 January 2027
+
+Dearest Meenakshi,
+When Amma read out the headline, 'Chennai girl wins state debate', I actually screamed! Congratulations, my brilliant friend! I know how many evenings you spent pacing your terrace, rehearsing arguments to an audience of pigeons. Your ability to stay calm and polite even while dismantling your opponent's points is rare. This victory belongs to your patience as much as your talent. I can already picture you at the nationals. Please send me your speech; I want to learn from it. We are celebrating with filter coffee and murukku when you visit next week.
+
+With love and pride,
+Ananya",True
+S04,Ananya Iyer,9,UT-4,English,Q5,2,2,,"Rikki-tikki-tavi was a young mongoose who was swept away from his burrow by a summer flood. The family found him limp in a roadside ditch, warmed him by the fire and nursed him back to life.","Rikki-tikki-tavi was a young mongoose who was swept away from his burrow by a summer flood. The family found him limp in a roadside ditch, warmed him by the fire and nursed him back to life.",True
+S04,Ananya Iyer,9,UT-4,English,Q6,3,3,,"Rikki-tikki killed Nag by gripping his head in the bathroom water-jar. He then smashed Nagaina's eggs, saving the last to distract her. Finally, he pursued Nagaina into her rat-hole and killed her there, ending the threat forever.","Rikki-tikki killed Nag by gripping his head in the bathroom water-jar. He then smashed Nagaina's eggs, saving the last to distract her. Finally, he pursued Nagaina into her rat-hole and killed her there, ending the threat forever.",True
+S05,Kabir Singh,9,UT-4,English,Q1,4,5,incomplete answers,"(a) Houses behind trees survived.
+(b) Roots
+(c) seeds
+(d) mad gardener
+(e) little damage","(a) Houses behind trees survived.
+(b) Roots
+(c) seeds
+(d) mad gardener
+(e) little damage",True
+S05,Kabir Singh,9,UT-4,English,Q2,2,3,good at,"(a) [[in]]
+(b) on
+(c) over","(a) in
+(b) on
+(c) over",True
+S05,Kabir Singh,9,UT-4,English,Q3,0.5,2,infinitive 'to' missing; negative command,"(a) Teacher told us sit down.
+(b) Mother told me [[don't]] touch stove.","(a) Teacher told us sit down.
+(b) Mother told me don't touch stove.",True
+S05,Kabir Singh,9,UT-4,English,Q4,2,5,address and date missing; grammar; below word limit,"Dear Raj
+Congratulations for winning debate. You [[are speaking]] very good. I am very happy. We will do party.
+Your friend
+Kabir","Dear Raj
+Congratulations for winning debate. You are speaking very good. I am very happy. We will do party.
+Your friend
+Kabir",True
+S05,Kabir Singh,9,UT-4,English,Q5,1,2,how he came not explained,Rikki is mongoose.,Rikki is mongoose.,True
+S05,Kabir Singh,9,UT-4,English,Q6,1,3,incomplete,He [[killed]] snakes.,He killed snakes.,True
+S06,Meera Joshi,9,UT-4,English,Q1,5,5,,"(a) The few houses that survived were the ones behind a thin strip of old mangrove trees.
+(b) Their tangled roots had broken the force of the waves.
+(c) He began collecting seeds from the old trees and planting them in the mudflats.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.","(a) The few houses that survived were the ones behind a thin strip of old mangrove trees.
+(b) Their tangled roots had broken the force of the waves.
+(c) He began collecting seeds from the old trees and planting them in the mudflats.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.",True
+S06,Meera Joshi,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S06,Meera Joshi,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.",True
+S06,Meera Joshi,9,UT-4,English,Q4,2.5,5,memorised template; no personal details; below word limit,"Examination Hall
+ABC City
+20th January, 2027
+
+Dear Friend,
+[[I am fine here and hope the same for you.]] I am very happy to know that you have won the debate competition. Many many congratulations. Keep it up. Convey my regards to uncle and aunty.
+
+Yours lovingly,
+ABC","Examination Hall
+ABC City
+20th January, 2027
+
+Dear Friend,
+I am fine here and hope the same for you. I am very happy to know that you have won the debate competition. Many many congratulations. Keep it up. Convey my regards to uncle and aunty.
+
+Yours lovingly,
+ABC",True
+S06,Meera Joshi,9,UT-4,English,Q5,1,2,how he came to the bungalow not explained,"Rikki-tikki-tavi was a mongoose. He was like a little cat in his fur and his tail, but quite like a weasel in his head and habits.","Rikki-tikki-tavi was a mongoose. He was like a little cat in his fur and his tail, but quite like a weasel in his head and habits.",True
+S06,Meera Joshi,9,UT-4,English,Q6,1,3,actions not described,Rikki-tikki fought with Nag and Nagaina. He was a brave mongoose.,Rikki-tikki fought with Nag and Nagaina. He was a brave mongoose.,True
+S07,Arjun Reddy,9,UT-4,English,Q1,5,5,,"(a) only houses behind mangroves survived
+(b) roots broke the waves' force
+(c) collected seeds, planted in mudflats at low tide
+(d) 'the mad gardener'
+(e) little damage to the village","(a) only houses behind mangroves survived
+(b) roots broke the waves' force
+(c) collected seeds, planted in mudflats at low tide
+(d) 'the mad gardener'
+(e) little damage to the village",True
+S07,Arjun Reddy,9,UT-4,English,Q2,3,3,,(a) at (b) on (c) over,(a) at (b) on (c) over,True
+S07,Arjun Reddy,9,UT-4,English,Q3,2,2,,(a) The teacher told us to sit down. (b) Mother told me not to touch the stove.,(a) The teacher told us to sit down. (b) Mother told me not to touch the stove.,True
+S07,Arjun Reddy,9,UT-4,English,Q4,4,5,too informal; slightly below word limit,"45, MG Road
+Hyderabad
+20 Jan 2027
+
+Dear Sam,
+BRO, you won the state debate!! Congrats! I saw the photo of you holding the trophy on the school page. I knew you'd crush it ~~after~~ after all those practice sessions where you argued with me about everything, haha. Your point about AI in schools was brilliant. Can't wait to see you at nationals. Treat's on you this weekend!
+
+Cheers,
+Arjun","45, MG Road
+Hyderabad
+20 Jan 2027
+
+Dear Sam,
+BRO, you won the state debate!! Congrats! I saw the photo of you holding the trophy on the school page. I knew you'd crush it after after all those practice sessions where you argued with me about everything, haha. Your point about AI in schools was brilliant. Can't wait to see you at nationals. Treat's on you this weekend!
+
+Cheers,
+Arjun",True
+S07,Arjun Reddy,9,UT-4,English,Q5,2,2,,"a young mongoose, washed away by a flood, found half-dead by the family who saved him","a young mongoose, washed away by a flood, found half-dead by the family who saved him",True
+S07,Arjun Reddy,9,UT-4,English,Q6,2.5,3,not in proper sentences,"killed Nag in the bathroom, smashed Nagaina's eggs, chased her into her hole and killed her","killed Nag in the bathroom, smashed Nagaina's eggs, chased her into her hole and killed her",True
+S08,Sneha Patil,9,UT-4,English,Q1,5,5,,"(a) He noticed that only the houses behind the mangroves survived.
+(b) The mangrove roots broke the force of the waves.
+(c) They collected seeds from old trees and planted them in the mudflats at low tide.
+(d) 'The mad gardener'.
+(e) The village suffered very little damage.","(a) He noticed that only the houses behind the mangroves survived.
+(b) The mangrove roots broke the force of the waves.
+(c) They collected seeds from old trees and planted them in the mudflats at low tide.
+(d) 'The mad gardener'.
+(e) The village suffered very little damage.",True
+S08,Sneha Patil,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S08,Sneha Patil,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother told me not to touch the stove.",True
+S08,Sneha Patil,9,UT-4,English,Q4,5,5,,"22, Shivaji Nagar
+Pune
+20 January 2027
+
+Dear Riya,
+Congratulations on winning the state-level debate competition! I was so happy when I heard the news from your mother. You have always been confident and clear in your thoughts, and now the whole state knows it. I remember how you practised your speech in front of the mirror again and again. All that effort has finally paid off. I am very proud to be your friend. Please tell me all about the competition when we meet on Sunday. I will bring your favourite modaks to celebrate!
+
+Yours lovingly,
+Sneha","22, Shivaji Nagar
+Pune
+20 January 2027
+
+Dear Riya,
+Congratulations on winning the state-level debate competition! I was so happy when I heard the news from your mother. You have always been confident and clear in your thoughts, and now the whole state knows it. I remember how you practised your speech in front of the mirror again and again. All that effort has finally paid off. I am very proud to be your friend. Please tell me all about the competition when we meet on Sunday. I will bring your favourite modaks to celebrate!
+
+Yours lovingly,
+Sneha",True
+S08,Sneha Patil,9,UT-4,English,Q5,2,2,,Rikki-tikki-tavi was a young mongoose. A summer flood washed him away from his burrow. The family found him half-dead and saved him.,Rikki-tikki-tavi was a young mongoose. A summer flood washed him away from his burrow. The family found him half-dead and saved him.,True
+S08,Sneha Patil,9,UT-4,English,Q6,3,3,,Rikki-tikki killed Nag in the bathroom at night. Then he broke Nagaina's eggs. At last he followed Nagaina into her hole and killed her. So the family was safe.,Rikki-tikki killed Nag in the bathroom at night. Then he broke Nagaina's eggs. At last he followed Nagaina into her hole and killed her. So the family was safe.,True
+S09,Vihaan Gupta,9,UT-4,English,Q1,2.5,5,incomplete; blanks,"(a) houses survived
+(b) roots
+(c)
+(d) mad gardener
+(e)","(a) houses survived
+(b) roots
+(c)
+(d) mad gardener
+(e)",True
+S09,Vihaan Gupta,9,UT-4,English,Q2,2,3,blank,"(a)
+(b) on
+(c) over","(a)
+(b) on
+(c) over",True
+S09,Vihaan Gupta,9,UT-4,English,Q3,1,2,blank,"(a) teacher told us to sit down
+(b)","(a) teacher told us to sit down
+(b)",True
+S09,Vihaan Gupta,9,UT-4,English,Q4,1.5,5,below word limit; no capital letters,"Delhi
+20 jan
+
+dear ravi
+congratulations you won the debate. i am happy.
+vihaan","Delhi
+20 jan
+
+dear ravi
+congratulations you won the debate. i am happy.
+vihaan",True
+S09,Vihaan Gupta,9,UT-4,English,Q5,0.5,2,incomplete,mongoose,mongoose,True
+S09,Vihaan Gupta,9,UT-4,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,9,UT-4,English,Q1,5,5,,"(a) That the only surviving houses stood behind a thin strip of old mangroves.
+(b) The mangroves' tangled roots broke the waves' force.
+(c) They gathered seeds and planted them in the mudflats at every low tide.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.","(a) That the only surviving houses stood behind a thin strip of old mangroves.
+(b) The mangroves' tangled roots broke the waves' force.
+(c) They gathered seeds and planted them in the mudflats at every low tide.
+(d) 'The mad gardener'.
+(e) The village suffered little damage.",True
+S10,Ishita Banerjee,9,UT-4,English,Q2,3,3,,"(a) at
+(b) on
+(c) over","(a) at
+(b) on
+(c) over",True
+S10,Ishita Banerjee,9,UT-4,English,Q3,2,2,,"(a) The teacher told us to sit down.
+(b) Mother warned me not to touch the stove.","(a) The teacher told us to sit down.
+(b) Mother warned me not to touch the stove.",True
+S10,Ishita Banerjee,9,UT-4,English,Q4,5,5,,"7B, Lake Gardens
+Kolkata
+20 January 2027
+
+Dearest Tanvi,
+Three cheers for the state's finest debater! When I saw your name in the newspaper, I did a little dance in the kitchen, much to Ma's amusement. You deserve every bit of this. I have watched you turn nervous stammering into steady, sparkling arguments, one practice session at a time. Your rebuttal on climate refugees, which your brother recorded for me, gave me goosebumps. Nationals are next, and I'll be your loudest cheerleader. For now, the phuchka is on me!
+
+With pride and love,
+Ishita","7B, Lake Gardens
+Kolkata
+20 January 2027
+
+Dearest Tanvi,
+Three cheers for the state's finest debater! When I saw your name in the newspaper, I did a little dance in the kitchen, much to Ma's amusement. You deserve every bit of this. I have watched you turn nervous stammering into steady, sparkling arguments, one practice session at a time. Your rebuttal on climate refugees, which your brother recorded for me, gave me goosebumps. Nationals are next, and I'll be your loudest cheerleader. For now, the phuchka is on me!
+
+With pride and love,
+Ishita",True
+S10,Ishita Banerjee,9,UT-4,English,Q5,2,2,,Rikki-tikki-tavi was a young mongoose whom a summer flood swept from his burrow. The family found him limp by the roadside and revived him by the fire.,Rikki-tikki-tavi was a young mongoose whom a summer flood swept from his burrow. The family found him limp by the roadside and revived him by the fire.,True
+S10,Ishita Banerjee,9,UT-4,English,Q6,3,3,,"Rikki-tikki first killed Nag in the bathroom, clinging to his head through the night. He then destroyed Nagaina's eggs, and finally followed the furious Nagaina into her hole and killed her, freeing the family from danger.","Rikki-tikki first killed Nag in the bathroom, clinging to his head through the night. He then destroyed Nagaina's eggs, and finally followed the furious Nagaina into her hole and killed her, freeing the family from danger.",True
+S01,Aarav Sharma,9,UT-4,Science,Q1,4,4,,"(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy","(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy",True
+S01,Aarav Sharma,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S01,Aarav Sharma,9,UT-4,Science,Q3,2,2,,"1. Mass is the quantity of matter in a body; weight is the force with which the Earth attracts it.
+2. Mass remains constant everywhere and is measured in kg; weight changes from place to place and is measured in newton.","1. Mass is the quantity of matter in a body; weight is the force with which the Earth attracts it.
+2. Mass remains constant everywhere and is measured in kg; weight changes from place to place and is measured in newton.",True
+S01,Aarav Sharma,9,UT-4,Science,Q4,3,3,,"(a) KE = ½mv² = ½ x 2 x 5² = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J","(a) KE = ½mv² = ½ x 2 x 5² = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J",True
+S01,Aarav Sharma,9,UT-4,Science,Q5,3,3,,"Every object in the universe attracts every other object with a force which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G m1 m2 / d²","Every object in the universe attracts every other object with a force which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G m1 m2 / d²",True
+S01,Aarav Sharma,9,UT-4,Science,Q6,3,3,,"Work done = mgh = 20 x 10 x 2 = 400 J
+Power = W/t = 400/4 = 100 W","Work done = mgh = 20 x 10 x 2 = 400 J
+Power = W/t = 400/4 = 100 W",True
+S01,Aarav Sharma,9,UT-4,Science,Q7,3,3,,"Energy can neither be created nor destroyed; it can only be changed from one form to another. The total energy remains constant.
+When a ball is dropped from a height, at the top it has only potential energy. As it falls, its height decreases and speed increases, so PE changes into KE. Just before hitting the ground, it has only kinetic energy. At every point, PE + KE remains the same.","Energy can neither be created nor destroyed; it can only be changed from one form to another. The total energy remains constant.
+When a ball is dropped from a height, at the top it has only potential energy. As it falls, its height decreases and speed increases, so PE changes into KE. Just before hitting the ground, it has only kinetic energy. At every point, PE + KE remains the same.",True
+S02,Priya Nair,9,UT-4,Science,Q1,4,4,,"(a) i
+(b) ii
+(c) iii
+(d) ii","(a) i
+(b) ii
+(c) iii
+(d) ii",True
+S02,Priya Nair,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S02,Priya Nair,9,UT-4,Science,Q3,2,2,,"Mass is constant, weight changes. Mass in kg, weight in N.","Mass is constant, weight changes. Mass in kg, weight in N.",True
+S02,Priya Nair,9,UT-4,Science,Q4,3,3,,"(a) ½ x 2 x 25 = 25 J
+(b) 10 x 10 x 5 = 500 J","(a) ½ x 2 x 25 = 25 J
+(b) 10 x 10 x 5 = 500 J",True
+S02,Priya Nair,9,UT-4,Science,Q5,2.5,3,statement incomplete,"F = G m1 m2 / d²
+Force is proportional to masses and inversely proportional to distance squared.","F = G m1 m2 / d²
+Force is proportional to masses and inversely proportional to distance squared.",True
+S02,Priya Nair,9,UT-4,Science,Q6,2.5,3,formula not shown,"W = 400 J
+P = 100 W","W = 400 J
+P = 100 W",True
+S02,Priya Nair,9,UT-4,Science,Q7,2,3,explanation brief,"Energy cannot be created or destroyed. In falling, PE becomes KE.","Energy cannot be created or destroyed. In falling, PE becomes KE.",True
+S03,Rohan Verma,9,UT-4,Science,Q1,4,4,,"(a) i
+(b) ii
+(c) iii
+(d) ii","(a) i
+(b) ii
+(c) iii
+(d) ii",True
+S03,Rohan Verma,9,UT-4,Science,Q2,1,2,1 kWh = 3.6 x 10^6 J,"(a) [[1000]]
+(b) less","(a) 1000
+(b) less",True
+S03,Rohan Verma,9,UT-4,Science,Q3,2,2,,mass is how much matter there is and weight is the pull of gravity. mass does not change but weight changes on the moon,mass is how much matter there is and weight is the pull of gravity. mass does not change but weight changes on the moon,True
+S03,Rohan Verma,9,UT-4,Science,Q4,3,3,,"(a) KE = ½ x 2 x 5 x 5 = 25 J
+(b) PE = 10 x 10 x 5 = 500 J","(a) KE = ½ x 2 x 5 x 5 = 25 J
+(b) PE = 10 x 10 x 5 = 500 J",True
+S03,Rohan Verma,9,UT-4,Science,Q5,1.5,3,proportionality not stated,every object attracts every other object. F = G m1 m2 / d²,every object attracts every other object. F = G m1 m2 / d²,True
+S03,Rohan Verma,9,UT-4,Science,Q6,3,3,,"W = 20 x 10 x 2 = 400 J
+P = 400 / 4 = 100 W","W = 20 x 10 x 2 = 400 J
+P = 400 / 4 = 100 W",True
+S03,Rohan Verma,9,UT-4,Science,Q7,2.5,3,brief,energy cannot be made or destroyed. when a ball falls its potential energy becomes kinetic energy and the total stays same,energy cannot be made or destroyed. when a ball falls its potential energy becomes kinetic energy and the total stays same,True
+S04,Ananya Iyer,9,UT-4,Science,Q1,4,4,,"(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy","(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy",True
+S04,Ananya Iyer,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S04,Ananya Iyer,9,UT-4,Science,Q3,2,2,,Mass is the amount of matter in a body and is constant everywhere (kg). Weight is the gravitational force on it and varies with location (N).,Mass is the amount of matter in a body and is constant everywhere (kg). Weight is the gravitational force on it and varies with location (N).,True
+S04,Ananya Iyer,9,UT-4,Science,Q4,3,3,,"(a) KE = ½mv² = ½ x 2 x 25 = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J","(a) KE = ½mv² = ½ x 2 x 25 = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J",True
+S04,Ananya Iyer,9,UT-4,Science,Q5,3,3,,"Every body in the universe attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres.
+F = G m1 m2 / d², where G = 6.67 x 10^-11 N m²/kg².","Every body in the universe attracts every other body with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between their centres.
+F = G m1 m2 / d², where G = 6.67 x 10^-11 N m²/kg².",True
+S04,Ananya Iyer,9,UT-4,Science,Q6,3,3,,"Work done = mgh = 20 x 10 x 2 = 400 J
+Power = work/time = 400/4 = 100 W","Work done = mgh = 20 x 10 x 2 = 400 J
+Power = work/time = 400/4 = 100 W",True
+S04,Ananya Iyer,9,UT-4,Science,Q7,3,3,,"The law states that energy can be neither created nor destroyed, only transformed, so the total energy of an isolated system is constant. For a freely falling body, potential energy at the top gradually converts into kinetic energy as it falls; at every instant, PE + KE stays the same.","The law states that energy can be neither created nor destroyed, only transformed, so the total energy of an isolated system is constant. For a freely falling body, potential energy at the top gradually converts into kinetic energy as it falls; at every instant, PE + KE stays the same.",True
+S05,Kabir Singh,9,UT-4,Science,Q1,2,4,MCQ errors,"(a) i
+(b) [[i]]
+(c) iii
+(d) [[i]]","(a) i
+(b) i
+(c) iii
+(d) i",True
+S05,Kabir Singh,9,UT-4,Science,Q2,1,2,blank,"(a)
+(b) less","(a)
+(b) less",True
+S05,Kabir Singh,9,UT-4,Science,Q3,1,2,only one difference,Mass in kg. Weight in N.,Mass in kg. Weight in N.,True
+S05,Kabir Singh,9,UT-4,Science,Q4,1,3,unit missing; (a) not attempted,(b) 10 x 10 x 5 = 500,(b) 10 x 10 x 5 = 500,True
+S05,Kabir Singh,9,UT-4,Science,Q5,1,3,law not stated,F = G m1 m2 / d²,F = G m1 m2 / d²,True
+S05,Kabir Singh,9,UT-4,Science,Q6,1,3,unit missing; power not found,20 x 10 x 2 = 400,20 x 10 x 2 = 400,True
+S05,Kabir Singh,9,UT-4,Science,Q7,0.5,3,incomplete,Energy [[is not finishing]].,Energy is not finishing.,True
+S06,Meera Joshi,9,UT-4,Science,Q1,4,4,,"(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy","(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy",True
+S06,Meera Joshi,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S06,Meera Joshi,9,UT-4,Science,Q3,2,2,,"Mass: The mass of an object is the measure of its inertia. It remains the same everywhere.
+Weight: The weight of an object is the force with which it is attracted towards the Earth. W = mg.","Mass: The mass of an object is the measure of its inertia. It remains the same everywhere.
+Weight: The weight of an object is the force with which it is attracted towards the Earth. W = mg.",True
+S06,Meera Joshi,9,UT-4,Science,Q4,3,3,,"(a) KE = ½mv² = ½ x 2 x 5² = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J","(a) KE = ½mv² = ½ x 2 x 5² = 25 J
+(b) PE = mgh = 10 x 10 x 5 = 500 J",True
+S06,Meera Joshi,9,UT-4,Science,Q5,3,3,,"Every object in the universe attracts every other object with a force which is proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G Mm/d²","Every object in the universe attracts every other object with a force which is proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G Mm/d²",True
+S06,Meera Joshi,9,UT-4,Science,Q6,1,3,"force = mg = 200 N, not 20","Work = F x s = [[20 x 2 = 40 J]]
+Power = 40/4 = 10 W","Work = F x s = 20 x 2 = 40 J
+Power = 40/4 = 10 W",True
+S06,Meera Joshi,9,UT-4,Science,Q7,1.5,3,example not explained,Law of conservation of energy: Energy can only be converted from one form to another; it can neither be created nor destroyed. The total energy before and after the transformation remains the same.,Law of conservation of energy: Energy can only be converted from one form to another; it can neither be created nor destroyed. The total energy before and after the transformation remains the same.,True
+S07,Arjun Reddy,9,UT-4,Science,Q1,4,4,,(a) i (b) ii (c) iii (d) ii,(a) i (b) ii (c) iii (d) ii,True
+S07,Arjun Reddy,9,UT-4,Science,Q2,2,2,,(a) 3.6 x 10^6 (b) less,(a) 3.6 x 10^6 (b) less,True
+S07,Arjun Reddy,9,UT-4,Science,Q3,2,2,,"mass - matter, constant, kg
+weight - gravity force, varies, N","mass - matter, constant, kg
+weight - gravity force, varies, N",True
+S07,Arjun Reddy,9,UT-4,Science,Q4,3,3,,(a) ½ x 2 x 25 = 25 J (b) 10 x 10 x 5 = 500 J,(a) ½ x 2 x 25 = 25 J (b) 10 x 10 x 5 = 500 J,True
+S07,Arjun Reddy,9,UT-4,Science,Q5,3,3,,every object attracts every other with force ∝ m1m2 and ∝ 1/d². F = Gm1m2/d²,every object attracts every other with force ∝ m1m2 and ∝ 1/d². F = Gm1m2/d²,True
+S07,Arjun Reddy,9,UT-4,Science,Q6,3,3,,W = mgh = 400 J. P = W/t = 100 W,W = mgh = 400 J. P = W/t = 100 W,True
+S07,Arjun Reddy,9,UT-4,Science,Q7,2.5,3,note form,"energy can't be created/destroyed, only changes form. falling ball: PE → KE, total stays same","energy can't be created/destroyed, only changes form. falling ball: PE → KE, total stays same",True
+S08,Sneha Patil,9,UT-4,Science,Q1,4,4,,"(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy","(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy",True
+S08,Sneha Patil,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S08,Sneha Patil,9,UT-4,Science,Q3,2,2,,"1. Mass is quantity of matter; weight is force of gravity on the object.
+2. Mass is constant and measured in kg; weight changes with place and is measured in N.","1. Mass is quantity of matter; weight is force of gravity on the object.
+2. Mass is constant and measured in kg; weight changes with place and is measured in N.",True
+S08,Sneha Patil,9,UT-4,Science,Q4,3,3,,"(a) m = 2 kg, v = 5 m/s
+KE = ½mv² = ½ x 2 x 25 = 25 J
+(b) m = 10 kg, h = 5 m, g = 10 m/s²
+PE = mgh = 10 x 10 x 5 = 500 J","(a) m = 2 kg, v = 5 m/s
+KE = ½mv² = ½ x 2 x 25 = 25 J
+(b) m = 10 kg, h = 5 m, g = 10 m/s²
+PE = mgh = 10 x 10 x 5 = 500 J",True
+S08,Sneha Patil,9,UT-4,Science,Q5,3,3,,"Every object in the universe attracts every other object with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G m1 m2 / d²","Every object in the universe attracts every other object with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them.
+F = G m1 m2 / d²",True
+S08,Sneha Patil,9,UT-4,Science,Q6,3,3,,"m = 20 kg, h = 2 m, t = 4 s
+Work done = mgh = 20 x 10 x 2 = 400 J
+Power = W/t = 400/4 = 100 W","m = 20 kg, h = 2 m, t = 4 s
+Work done = mgh = 20 x 10 x 2 = 400 J
+Power = W/t = 400/4 = 100 W",True
+S08,Sneha Patil,9,UT-4,Science,Q7,3,3,,"Energy can neither be created nor destroyed; it can only change from one form to another.
+Example: When a ball falls from a height, at the top it has only PE. As it falls, PE decreases and KE increases. Just before touching the ground, it has only KE. The total energy (PE + KE) remains same at every point.","Energy can neither be created nor destroyed; it can only change from one form to another.
+Example: When a ball falls from a height, at the top it has only PE. As it falls, PE decreases and KE increases. Just before touching the ground, it has only KE. The total energy (PE + KE) remains same at every point.",True
+S09,Vihaan Gupta,9,UT-4,Science,Q1,2,4,MCQ errors,"(a) i
+(b) [[i]]
+(c) [[i]]
+(d) ii","(a) i
+(b) i
+(c) i
+(d) ii",True
+S09,Vihaan Gupta,9,UT-4,Science,Q2,0,2,not attempted,"(a)
+(b)","(a)
+(b)",True
+S09,Vihaan Gupta,9,UT-4,Science,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Science,Q4,0,3,g missing,(b) 10 x 5 = [[50]],(b) 10 x 5 = 50,True
+S09,Vihaan Gupta,9,UT-4,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Science,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Science,Q7,0.5,3,incomplete,energy change,energy change,True
+S10,Ishita Banerjee,9,UT-4,Science,Q1,4,4,,"(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy","(a) (i) 9.8 m/s²
+(b) (ii) joule
+(c) (iii) 1/6
+(d) (ii) kinetic energy",True
+S10,Ishita Banerjee,9,UT-4,Science,Q2,2,2,,"(a) 3.6 x 10^6
+(b) less","(a) 3.6 x 10^6
+(b) less",True
+S10,Ishita Banerjee,9,UT-4,Science,Q3,2,2,,Mass is the quantity of matter (kg) and stays constant; weight is the gravitational pull on it (N) and varies from place to place.,Mass is the quantity of matter (kg) and stays constant; weight is the gravitational pull on it (N) and varies from place to place.,True
+S10,Ishita Banerjee,9,UT-4,Science,Q4,3,3,,"(a) KE = ½ x 2 x 5² = 25 J
+(b) PE = 10 x 10 x 5 = 500 J","(a) KE = ½ x 2 x 5² = 25 J
+(b) PE = 10 x 10 x 5 = 500 J",True
+S10,Ishita Banerjee,9,UT-4,Science,Q5,3,3,,Every object attracts every other object with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them: F = G m1 m2 / d².,Every object attracts every other object with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them: F = G m1 m2 / d².,True
+S10,Ishita Banerjee,9,UT-4,Science,Q6,3,3,,"W = mgh = 20 x 10 x 2 = 400 J
+P = W/t = 400/4 = 100 W","W = mgh = 20 x 10 x 2 = 400 J
+P = W/t = 400/4 = 100 W",True
+S10,Ishita Banerjee,9,UT-4,Science,Q7,3,3,,"Energy can neither be created nor destroyed, only transformed. A falling ball starts with only potential energy; as it falls, PE converts to KE, and just before impact it is all KE. At every point, PE + KE remains constant.","Energy can neither be created nor destroyed, only transformed. A falling ball starts with only potential energy; as it falls, PE converts to KE, and just before impact it is all KE. At every point, PE + KE remains constant.",True
+S01,Aarav Sharma,9,UT-4,Maths,Q1,4,4,,"(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h","(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h",True
+S01,Aarav Sharma,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S01,Aarav Sharma,9,UT-4,Maths,Q3,2,2,,"s = (3 + 4 + 5)/2 = 6
+Area = √(6 x 3 x 2 x 1) = √36 = 6 cm²","s = (3 + 4 + 5)/2 = 6
+Area = √(6 x 3 x 2 x 1) = √36 = 6 cm²",True
+S01,Aarav Sharma,9,UT-4,Maths,Q4,2,2,,CSA = πrl = 22/7 x 7 x 10 = 220 cm²,CSA = πrl = 22/7 x 7 x 10 = 220 cm²,True
+S01,Aarav Sharma,9,UT-4,Maths,Q5,3,3,,"s = (13 + 14 + 15)/2 = 21
+Area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²","s = (13 + 14 + 15)/2 = 21
+Area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²",True
+S01,Aarav Sharma,9,UT-4,Maths,Q6,3,3,,V = 4/3 πr³ = 4/3 x 22/7 x 21 x 21 x 21 = 4 x 22 x 21 x 21 = 38808 cm³,V = 4/3 πr³ = 4/3 x 22/7 x 21 x 21 x 21 = 4 x 22 x 21 x 21 = 38808 cm³,True
+S01,Aarav Sharma,9,UT-4,Maths,Q7,4,4,,"(a) V = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+1 m³ = 1 kL, so capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²","(a) V = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+1 m³ = 1 kL, so capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²",True
+S02,Priya Nair,9,UT-4,Maths,Q1,4,4,,"(a) i
+(b) ii
+(c) i
+(d) ii","(a) i
+(b) ii
+(c) i
+(d) ii",True
+S02,Priya Nair,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S02,Priya Nair,9,UT-4,Maths,Q3,2,2,,√(6 x 3 x 2 x 1) = 6 cm²,√(6 x 3 x 2 x 1) = 6 cm²,True
+S02,Priya Nair,9,UT-4,Maths,Q4,2,2,,22/7 x 7 x 10 = 220 cm²,22/7 x 7 x 10 = 220 cm²,True
+S02,Priya Nair,9,UT-4,Maths,Q5,3,3,,"s = 21
+√(21 x 8 x 7 x 6) = 84 cm²","s = 21
+√(21 x 8 x 7 x 6) = 84 cm²",True
+S02,Priya Nair,9,UT-4,Maths,Q6,2,3,calculation slip,4/3 x 22/7 x 21³ = [[38800]] cm³,4/3 x 22/7 x 21³ = 38800 cm³,True
+S02,Priya Nair,9,UT-4,Maths,Q7,3.5,4,formulas not shown,"(a) 1540 m³ = 1540 kL
+(b) 440 m²","(a) 1540 m³ = 1540 kL
+(b) 440 m²",True
+S03,Rohan Verma,9,UT-4,Maths,Q1,3,4,CSA vs TSA of cylinder,"(a) i
+(b) ii
+(c) [[iii]]
+(d) ii","(a) i
+(b) ii
+(c) iii
+(d) ii",True
+S03,Rohan Verma,9,UT-4,Maths,Q2,1,2,TSA of cube is 6a²,"(a) 6 cm
+(b) [[64 cm²]]","(a) 6 cm
+(b) 64 cm²",True
+S03,Rohan Verma,9,UT-4,Maths,Q3,2,2,,"s = 6
+area = √(6 x 3 x 2 x 1) = 6 cm²","s = 6
+area = √(6 x 3 x 2 x 1) = 6 cm²",True
+S03,Rohan Verma,9,UT-4,Maths,Q4,2,2,,22/7 x 7 x 10 = 220 cm²,22/7 x 7 x 10 = 220 cm²,True
+S03,Rohan Verma,9,UT-4,Maths,Q5,3,3,,"s = 21
+area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²","s = 21
+area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²",True
+S03,Rohan Verma,9,UT-4,Maths,Q6,0.5,3,used surface area formula,[[4 x 22/7 x 21 x 21 = 5544 cm³]],4 x 22/7 x 21 x 21 = 5544 cm³,True
+S03,Rohan Verma,9,UT-4,Maths,Q7,3,4,conversion to kL missing,"(a) 22/7 x 7 x 7 x 10 = 1540 m³
+(b) 2 x 22/7 x 7 x 10 = 440 m²","(a) 22/7 x 7 x 7 x 10 = 1540 m³
+(b) 2 x 22/7 x 7 x 10 = 440 m²",True
+S04,Ananya Iyer,9,UT-4,Maths,Q1,4,4,,"(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h","(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h",True
+S04,Ananya Iyer,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S04,Ananya Iyer,9,UT-4,Maths,Q3,2,2,,"s = 12/2 = 6 cm
+Area = √(6 x 3 x 2 x 1) = √36 = 6 cm²","s = 12/2 = 6 cm
+Area = √(6 x 3 x 2 x 1) = √36 = 6 cm²",True
+S04,Ananya Iyer,9,UT-4,Maths,Q4,2,2,,CSA of cone = πrl = 22/7 x 7 x 10 = 220 cm²,CSA of cone = πrl = 22/7 x 7 x 10 = 220 cm²,True
+S04,Ananya Iyer,9,UT-4,Maths,Q5,3,3,,"s = (13 + 14 + 15)/2 = 21 cm
+Area = √(21 x 8 x 7 x 6)
+= √(7 x 3 x 2 x 2 x 2 x 7 x 2 x 3)
+= 7 x 3 x 2 x 2 = 84 cm²","s = (13 + 14 + 15)/2 = 21 cm
+Area = √(21 x 8 x 7 x 6)
+= √(7 x 3 x 2 x 2 x 2 x 7 x 2 x 3)
+= 7 x 3 x 2 x 2 = 84 cm²",True
+S04,Ananya Iyer,9,UT-4,Maths,Q6,1.5,3,cancellation error: 21 ÷ (3 x 7) = 1 already used,"Volume of sphere = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 4 x 22 x 21 x 21 [[/ 3]]
+= 12936 cm³","Volume of sphere = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 4 x 22 x 21 x 21 / 3
+= 12936 cm³",True
+S04,Ananya Iyer,9,UT-4,Maths,Q7,4,4,,"(a) Volume = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+Since 1 m³ = 1 kL, capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²","(a) Volume = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+Since 1 m³ = 1 kL, capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²",True
+S05,Kabir Singh,9,UT-4,Maths,Q1,2,4,formulas,"(a) i
+(b) [[i]]
+(c) i
+(d) [[i]]","(a) i
+(b) i
+(c) i
+(d) i",True
+S05,Kabir Singh,9,UT-4,Maths,Q2,0.5,2,unit missing; blank,"(a) 6
+(b)","(a) 6
+(b)",True
+S05,Kabir Singh,9,UT-4,Maths,Q3,0.5,2,incomplete,s = 6,s = 6,True
+S05,Kabir Singh,9,UT-4,Maths,Q4,1.5,2,unit missing,22/7 x 7 x 10 = 220,22/7 x 7 x 10 = 220,True
+S05,Kabir Singh,9,UT-4,Maths,Q5,1,3,incomplete,s = 21,s = 21,True
+S05,Kabir Singh,9,UT-4,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,9,UT-4,Maths,Q7,1,4,unit missing; incomplete,(a) 22/7 x 7 x 7 x 10 = 1540,(a) 22/7 x 7 x 7 x 10 = 1540,True
+S06,Meera Joshi,9,UT-4,Maths,Q1,4,4,,"(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h","(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h",True
+S06,Meera Joshi,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S06,Meera Joshi,9,UT-4,Maths,Q3,2,2,,"s = (a + b + c)/2 = 6 cm
+Area = √(s(s - a)(s - b)(s - c)) = √(6 x 3 x 2 x 1) = 6 cm²","s = (a + b + c)/2 = 6 cm
+Area = √(s(s - a)(s - b)(s - c)) = √(6 x 3 x 2 x 1) = 6 cm²",True
+S06,Meera Joshi,9,UT-4,Maths,Q4,2,2,,CSA of cone = πrl = 22/7 x 7 x 10 = 220 cm²,CSA of cone = πrl = 22/7 x 7 x 10 = 220 cm²,True
+S06,Meera Joshi,9,UT-4,Maths,Q5,3,3,,"s = 21 cm
+Area = √(21 x 8 x 7 x 6) = 84 cm²","s = 21 cm
+Area = √(21 x 8 x 7 x 6) = 84 cm²",True
+S06,Meera Joshi,9,UT-4,Maths,Q6,3,3,,"Volume of sphere = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 38808 cm³","Volume of sphere = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 38808 cm³",True
+S06,Meera Joshi,9,UT-4,Maths,Q7,3,4,1 m³ = 1 kL = 1000 L,"(a) Volume of cylinder = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+[[Capacity = 1540 litres]]
+(b) CSA = 2πrh = 440 m²","(a) Volume of cylinder = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+Capacity = 1540 litres
+(b) CSA = 2πrh = 440 m²",True
+S07,Arjun Reddy,9,UT-4,Maths,Q1,4,4,,"i, ii, i, ii","i, ii, i, ii",True
+S07,Arjun Reddy,9,UT-4,Maths,Q2,2,2,,"6 cm, 96 cm²","6 cm, 96 cm²",True
+S07,Arjun Reddy,9,UT-4,Maths,Q3,2,2,,√(6.3.2.1) = 6 cm²,√(6.3.2.1) = 6 cm²,True
+S07,Arjun Reddy,9,UT-4,Maths,Q4,1,2,no working,220 cm²,220 cm²,True
+S07,Arjun Reddy,9,UT-4,Maths,Q5,2,3,Heron's formula not shown,"s = 21, area = 84 cm²","s = 21, area = 84 cm²",True
+S07,Arjun Reddy,9,UT-4,Maths,Q6,3,3,,4/3 x 22/7 x 21³ = 38808 cm³,4/3 x 22/7 x 21³ = 38808 cm³,True
+S07,Arjun Reddy,9,UT-4,Maths,Q7,3,4,formulas not shown,(a) 1540 m³ = 1540 kL (b) ~~220~~ 440 m²,(a) 1540 m³ = 1540 kL (b) 220 440 m²,True
+S08,Sneha Patil,9,UT-4,Maths,Q1,4,4,,"(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h","(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h",True
+S08,Sneha Patil,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S08,Sneha Patil,9,UT-4,Maths,Q3,2,2,,"a = 3, b = 4, c = 5
+s = (3 + 4 + 5)/2 = 6 cm
+Area = √(s(s - a)(s - b)(s - c))
+= √(6 x 3 x 2 x 1)
+= √36 = 6 cm²","a = 3, b = 4, c = 5
+s = (3 + 4 + 5)/2 = 6 cm
+Area = √(s(s - a)(s - b)(s - c))
+= √(6 x 3 x 2 x 1)
+= √36 = 6 cm²",True
+S08,Sneha Patil,9,UT-4,Maths,Q4,2,2,,"r = 7 cm, l = 10 cm
+CSA = πrl = 22/7 x 7 x 10 = 220 cm²","r = 7 cm, l = 10 cm
+CSA = πrl = 22/7 x 7 x 10 = 220 cm²",True
+S08,Sneha Patil,9,UT-4,Maths,Q5,3,3,,"a = 13, b = 14, c = 15
+s = 42/2 = 21 cm
+Area = √(21 x (21 - 13) x (21 - 14) x (21 - 15))
+= √(21 x 8 x 7 x 6)
+= √7056
+= 84 cm²","a = 13, b = 14, c = 15
+s = 42/2 = 21 cm
+Area = √(21 x (21 - 13) x (21 - 14) x (21 - 15))
+= √(21 x 8 x 7 x 6)
+= √7056
+= 84 cm²",True
+S08,Sneha Patil,9,UT-4,Maths,Q6,3,3,,"r = 21 cm
+V = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 4 x 22 x 21 x 21
+= 38808 cm³","r = 21 cm
+V = 4/3 πr³
+= 4/3 x 22/7 x 21 x 21 x 21
+= 4 x 22 x 21 x 21
+= 38808 cm³",True
+S08,Sneha Patil,9,UT-4,Maths,Q7,4,4,,"r = 7 m, h = 10 m
+(a) V = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+1 m³ = 1 kL
+Capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²","r = 7 m, h = 10 m
+(a) V = πr²h = 22/7 x 7 x 7 x 10 = 1540 m³
+1 m³ = 1 kL
+Capacity = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²",True
+S09,Vihaan Gupta,9,UT-4,Maths,Q1,1,4,formulas,"(a) [[iii]]
+(b) [[i]]
+(c) i
+(d) [[i]]","(a) iii
+(b) i
+(c) i
+(d) i",True
+S09,Vihaan Gupta,9,UT-4,Maths,Q2,0,2,semi-perimeter is half; blank,"(a) [[12]]
+(b)","(a) 12
+(b)",True
+S09,Vihaan Gupta,9,UT-4,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Maths,Q4,0,2,π missing,7 x 10 = [[70]],7 x 10 = 70,True
+S09,Vihaan Gupta,9,UT-4,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,9,UT-4,Maths,Q7,0,4,formula not known,7 x 10 = 70,7 x 10 = 70,True
+S10,Ishita Banerjee,9,UT-4,Maths,Q1,4,4,,"(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h","(a) (i) √(s(s - a)(s - b)(s - c))
+(b) (ii) 4/3 πr³
+(c) (i) 2πrh
+(d) (ii) 1/3 πr²h",True
+S10,Ishita Banerjee,9,UT-4,Maths,Q2,2,2,,"(a) 6 cm
+(b) 96 cm²","(a) 6 cm
+(b) 96 cm²",True
+S10,Ishita Banerjee,9,UT-4,Maths,Q3,2,2,,"s = 6 cm, area = √(6 x 3 x 2 x 1) = 6 cm². (It's a right triangle, so ½ x 3 x 4 = 6 confirms it!)","s = 6 cm, area = √(6 x 3 x 2 x 1) = 6 cm². (It's a right triangle, so ½ x 3 x 4 = 6 confirms it!)",True
+S10,Ishita Banerjee,9,UT-4,Maths,Q4,2,2,,CSA = πrl = 22/7 x 7 x 10 = 220 cm²,CSA = πrl = 22/7 x 7 x 10 = 220 cm²,True
+S10,Ishita Banerjee,9,UT-4,Maths,Q5,3,3,,"s = 21 cm
+Area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²","s = 21 cm
+Area = √(21 x 8 x 7 x 6) = √7056 = 84 cm²",True
+S10,Ishita Banerjee,9,UT-4,Maths,Q6,3,3,,V = 4/3 πr³ = 4/3 x 22/7 x 21³ = 38808 cm³,V = 4/3 πr³ = 4/3 x 22/7 x 21³ = 38808 cm³,True
+S10,Ishita Banerjee,9,UT-4,Maths,Q7,4,4,,"(a) V = πr²h = 22/7 x 49 x 10 = 1540 m³ = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²","(a) V = πr²h = 22/7 x 49 x 10 = 1540 m³ = 1540 kL
+(b) CSA = 2πrh = 2 x 22/7 x 7 x 10 = 440 m²",True

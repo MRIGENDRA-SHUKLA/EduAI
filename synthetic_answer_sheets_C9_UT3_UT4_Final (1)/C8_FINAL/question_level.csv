@@ -1,0 +1,1275 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,8,Final,English,Q1,6,6,,"(a) On the first Sunday of every month.
+(b) Broken toasters and torn bags.
+(c) Retired electricians, tailors, carpenters and some college students.
+(d) Instead of throwing away things that can be repaired, people learn to mend them.
+(e) Nearly two tonnes.
+(f) It means that people who did not know each other become friends at the cafe.","(a) On the first Sunday of every month.
+(b) Broken toasters and torn bags.
+(c) Retired electricians, tailors, carpenters and some college students.
+(d) Instead of throwing away things that can be repaired, people learn to mend them.
+(e) Nearly two tonnes.
+(f) It means that people who did not know each other become friends at the cafe.",True
+S01,Aarav Sharma,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S01,Aarav Sharma,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S01,Aarav Sharma,8,Final,English,Q4,4,4,,"(a) were
+(b) goes
+(c) had been waiting
+(d) must","(a) were
+(b) goes
+(c) had been waiting
+(d) must",True
+S01,Aarav Sharma,8,Final,English,Q5,4,4,,"To: rsharma@sps.edu.in
+Subject: Help with science project topic
+
+Dear Ma'am,
+I have to submit a science project next month, but I am confused about the topic. I am interested in renewable energy and was thinking of making a small solar water heater or a windmill model. Could you please guide me in choosing one?
+
+Thank you,
+Aarav Sharma
+VIII A","To: rsharma@sps.edu.in
+Subject: Help with science project topic
+
+Dear Ma'am,
+I have to submit a science project next month, but I am confused about the topic. I am interested in renewable energy and was thinking of making a small solar water heater or a windmill model. Could you please guide me in choosing one?
+
+Thank you,
+Aarav Sharma
+VIII A",True
+S01,Aarav Sharma,8,Final,English,Q6,6,6,,"The Midnight Visitor
+The lights went out, and in the darkness I heard a knock on the door. I was alone at home because my parents had gone to a wedding. My heart started pounding. I picked up a torch and slowly walked to the door. 'Who is it?' I asked. There was no reply, only another knock, softer this time. I opened the door a little and shone the torch. On the doorstep sat a tiny, shivering puppy, scratching the door with its paw. Its leg was hurt. I carried it inside, wrapped it in a towel and gave it some milk. When the lights came back, I had a new best friend.","The Midnight Visitor
+The lights went out, and in the darkness I heard a knock on the door. I was alone at home because my parents had gone to a wedding. My heart started pounding. I picked up a torch and slowly walked to the door. 'Who is it?' I asked. There was no reply, only another knock, softer this time. I opened the door a little and shone the torch. On the doorstep sat a tiny, shivering puppy, scratching the door with its paw. Its leg was hurt. I carried it inside, wrapped it in a towel and gave it some milk. When the lights came back, I had a new best friend.",True
+S01,Aarav Sharma,8,Final,English,Q7,3,3,,"Sue nursed Johnsy and called the doctor. She tried to cheer her up and told her not to believe the foolish idea about the leaves. She continued drawing to earn money for them, and she told old Behrman about Johnsy's fancy, which led him to paint the last leaf.","Sue nursed Johnsy and called the doctor. She tried to cheer her up and told her not to believe the foolish idea about the leaves. She continued drawing to earn money for them, and she told old Behrman about Johnsy's fancy, which led him to paint the last leaf.",True
+S01,Aarav Sharma,8,Final,English,Q8,3,3,,"The story teaches us that vanity and the desire to appear richer than we are can ruin our lives. If Mathilde had been honest with her friend about losing the necklace, she would not have suffered for ten years. It also shows that appearances can be deceptive.","The story teaches us that vanity and the desire to appear richer than we are can ruin our lives. If Mathilde had been honest with her friend about losing the necklace, she would not have suffered for ten years. It also shows that appearances can be deceptive.",True
+S01,Aarav Sharma,8,Final,English,Q9,3,3,,Framton Nuttel was a nervous young man. His doctor had advised him to rest in the countryside to cure his nerves. His sister had given him letters of introduction to people living there.,Framton Nuttel was a nervous young man. His doctor had advised him to rest in the countryside to cure his nerves. His sister had given him letters of introduction to people living there.,True
+S01,Aarav Sharma,8,Final,English,Q10,5,5,,"Vera, the fifteen-year-old niece of Mrs. Sappleton, told Framton that the large window was kept open because exactly three years ago her aunt's husband and two brothers had gone out through it for a day's shooting and never returned, as they were swallowed by a bog. She said her aunt still believed they would come back. When Mrs. Sappleton talked about her husband returning, Framton thought she was mad. Then three figures appeared at the window, and Framton, thinking they were ghosts, ran away in terror. Vera then made up another story to explain his flight.","Vera, the fifteen-year-old niece of Mrs. Sappleton, told Framton that the large window was kept open because exactly three years ago her aunt's husband and two brothers had gone out through it for a day's shooting and never returned, as they were swallowed by a bog. She said her aunt still believed they would come back. When Mrs. Sappleton talked about her husband returning, Framton thought she was mad. Then three figures appeared at the window, and Framton, thinking they were ghosts, ran away in terror. Vera then made up another story to explain his flight.",True
+S02,Priya Nair,8,Final,English,Q1,6,6,,"(a) First Sunday every month
+(b) Toasters, bags
+(c) Electricians, tailors, carpenters, students
+(d) Repair instead of throwing
+(e) 2 tonnes
+(f) People become friends.","(a) First Sunday every month
+(b) Toasters, bags
+(c) Electricians, tailors, carpenters, students
+(d) Repair instead of throwing
+(e) 2 tonnes
+(f) People become friends.",True
+S02,Priya Nair,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S02,Priya Nair,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S02,Priya Nair,8,Final,English,Q4,3,4,subjunctive: were,"(a) [[was]]
+(b) goes
+(c) had been waiting
+(d) must","(a) was
+(b) goes
+(c) had been waiting
+(d) must",True
+S02,Priya Nair,8,Final,English,Q5,2.5,4,too brief; salutation incomplete,"To: teacher@sps.in
+Subject: Science project
+
+Ma'am, please help me choose a topic for my science project.
+
+Priya","To: teacher@sps.in
+Subject: Science project
+
+Ma'am, please help me choose a topic for my science project.
+
+Priya",True
+S02,Priya Nair,8,Final,English,Q6,4,6,below word limit; plain plot,"The Knock
+The lights went out, and in the darkness I heard a knock on the door. I was scared. I took my phone torch and went to the door. It was my neighbour aunty. She came to ask if our lights were also gone. We laughed and had tea together with candles. Then the lights came back.","The Knock
+The lights went out, and in the darkness I heard a knock on the door. I was scared. I took my phone torch and went to the door. It was my neighbour aunty. She came to ask if our lights were also gone. We laughed and had tea together with candles. Then the lights came back.",True
+S02,Priya Nair,8,Final,English,Q7,2,3,brief,She took care of her and called the doctor. She told Behrman.,She took care of her and called the doctor. She told Behrman.,True
+S02,Priya Nair,8,Final,English,Q8,2,3,not explained with reference to story,We should not show off. We should be honest.,We should not show off. We should be honest.,True
+S02,Priya Nair,8,Final,English,Q9,2,3,letters of introduction not mentioned,He was a nervous man who came for a nerve cure.,He was a nervous man who came for a nerve cure.,True
+S02,Priya Nair,8,Final,English,Q10,3.5,5,below word limit; Vera's second story missing,"Vera told him that her aunt's husband and brothers died in a bog three years ago and the window is open for them. When they came back, Framton ran away thinking they were ghosts.","Vera told him that her aunt's husband and brothers died in a bog three years ago and the window is open for them. When they came back, Framton ran away thinking they were ghosts.",True
+S03,Rohan Verma,8,Final,English,Q1,6,6,no capital letters,"(a) on the first Sunday of every month
+(b) toasters and radios
+(c) retired electricians, tailors, carpenters and college students
+(d) to repair things and not throw them away
+(e) nearly two tonnes
+(f) it means people make friends there","(a) on the first Sunday of every month
+(b) toasters and radios
+(c) retired electricians, tailors, carpenters and college students
+(d) to repair things and not throw them away
+(e) nearly two tonnes
+(f) it means people make friends there",True
+S03,Rohan Verma,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S03,Rohan Verma,8,Final,English,Q3,3,4,tense in reported speech,"(a) she said that she [[has]] finished her work
+(b) a new bridge is being built by them
+(c) I met a man who had travelled to twenty countries
+(d) many","(a) she said that she has finished her work
+(b) a new bridge is being built by them
+(c) I met a man who had travelled to twenty countries
+(d) many",True
+S03,Rohan Verma,8,Final,English,Q4,2,4,subjunctive; past perfect continuous,"(a) [[am]]
+(b) goes
+(c) [[were waiting]]
+(d) must","(a) am
+(b) goes
+(c) were waiting
+(d) must",True
+S03,Rohan Verma,8,Final,English,Q5,3,4,no capital letters,"To: teacher@sps.edu
+Subject: help for science project
+
+dear ma'am
+i want to make a science project but i dont know what topic to take. can you please help me. i like volcanoes and robots.
+
+thank you
+Rohan","To: teacher@sps.edu
+Subject: help for science project
+
+dear ma'am
+i want to make a science project but i dont know what topic to take. can you please help me. i like volcanoes and robots.
+
+thank you
+Rohan",True
+S03,Rohan Verma,8,Final,English,Q6,4,6,run-on sentences; no capital letters,"the scary night
+The lights went out, and in the darkness I heard a knock on the door. i was alone and i was very scared and i thought it was a ghost. the knock came again and again. i took a cricket bat and went to the door and opened it slowly. there was a man in a raincoat and he said he was the electrician and he came to fix the line. i felt very silly and i put the bat down and gave him a candle. after ten minutes the lights came back and i said thank you to him.","the scary night
+The lights went out, and in the darkness I heard a knock on the door. i was alone and i was very scared and i thought it was a ghost. the knock came again and again. i took a cricket bat and went to the door and opened it slowly. there was a man in a raincoat and he said he was the electrician and he came to fix the line. i felt very silly and i put the bat down and gave him a candle. after ten minutes the lights came back and i said thank you to him.",True
+S03,Rohan Verma,8,Final,English,Q7,2,3,Behrman not mentioned,sue took care of johnsy and she called the doctor and she told her not to think about the leaves,sue took care of johnsy and she called the doctor and she told her not to think about the leaves,True
+S03,Rohan Verma,8,Final,English,Q8,2.5,3,no capital letters,the story tells us that we should not show off and we should be happy with what we have. if mathilde told the truth she would not have to work for ten years,the story tells us that we should not show off and we should be happy with what we have. if mathilde told the truth she would not have to work for ten years,True
+S03,Rohan Verma,8,Final,English,Q9,2,3,letters of introduction not mentioned,framton was a man who was sick in his nerves and he came to the village to rest,framton was a man who was sick in his nerves and he came to the village to rest,True
+S03,Rohan Verma,8,Final,English,Q10,3.5,5,Vera's second story missing; no capital letters,vera told framton a story that her aunt's husband and brothers went for hunting through the window and they died in a bog and so the window is open. when the men came back framton thought they were ghosts and he ran away. it was all a lie and vera was very clever,vera told framton a story that her aunt's husband and brothers went for hunting through the window and they died in a bog and so the window is open. when the men came back framton thought they were ghosts and he ran away. it was all a lie and vera was very clever,True
+S04,Ananya Iyer,8,Final,English,Q1,6,6,,"(a) On the first Sunday of every month.
+(b) Torn bags and silent radios.
+(c) Retired electricians, tailors, carpenters and a few tech-savvy college students.
+(d) To mend things rather than throw them away.
+(e) Nearly two tonnes.
+(f) The cafe turns strangers into a caring community.","(a) On the first Sunday of every month.
+(b) Torn bags and silent radios.
+(c) Retired electricians, tailors, carpenters and a few tech-savvy college students.
+(d) To mend things rather than throw them away.
+(e) Nearly two tonnes.
+(f) The cafe turns strangers into a caring community.",True
+S04,Ananya Iyer,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S04,Ananya Iyer,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S04,Ananya Iyer,8,Final,English,Q4,4,4,,"(a) were
+(b) goes
+(c) had been waiting
+(d) must","(a) were
+(b) goes
+(c) had been waiting
+(d) must",True
+S04,Ananya Iyer,8,Final,English,Q5,4,4,,"To: kmenon@sps.edu.in
+Subject: Guidance on science project topic
+
+Dear Ma'am,
+I am keen to work on a project related to water purification for the upcoming science exhibition. I have two ideas: a low-cost sand-and-charcoal filter and a solar still. Could you advise which would be more suitable, or suggest a better topic?
+
+Regards,
+Ananya Iyer
+VIII A","To: kmenon@sps.edu.in
+Subject: Guidance on science project topic
+
+Dear Ma'am,
+I am keen to work on a project related to water purification for the upcoming science exhibition. I have two ideas: a low-cost sand-and-charcoal filter and a solar still. Could you advise which would be more suitable, or suggest a better topic?
+
+Regards,
+Ananya Iyer
+VIII A",True
+S04,Ananya Iyer,8,Final,English,Q6,5.5,6,slightly over word limit,"The Last Train
+The lights went out, and in the darkness I heard a knock on the door. Three slow knocks, then silence. Grandmother's old clock had just struck twelve. I held my breath. 'Who's there?' No answer. I lit a candle and opened the door a crack. An elderly man stood there, drenched, holding a battered suitcase. 'I missed the last train,' he whispered. 'Could I wait till the rain stops?' Something about his kind eyes made me trust him. Grandmother made him tea. At dawn, he was gone, but on the table lay an old photograph of Grandmother as a young girl, and on the back: 'I kept my promise. I came back.'","The Last Train
+The lights went out, and in the darkness I heard a knock on the door. Three slow knocks, then silence. Grandmother's old clock had just struck twelve. I held my breath. 'Who's there?' No answer. I lit a candle and opened the door a crack. An elderly man stood there, drenched, holding a battered suitcase. 'I missed the last train,' he whispered. 'Could I wait till the rain stops?' Something about his kind eyes made me trust him. Grandmother made him tea. At dawn, he was gone, but on the table lay an old photograph of Grandmother as a young girl, and on the back: 'I kept my promise. I came back.'",True
+S04,Ananya Iyer,8,Final,English,Q7,3,3,,"Sue nursed Johnsy tenderly and called the doctor. She tried to lift Johnsy's spirits, scolding her for her morbid fancy about the ivy leaves, and continued working on her drawings to earn money. She also confided in Behrman, which ultimately led him to paint the leaf.","Sue nursed Johnsy tenderly and called the doctor. She tried to lift Johnsy's spirits, scolding her for her morbid fancy about the ivy leaves, and continued working on her drawings to earn money. She also confided in Behrman, which ultimately led him to paint the leaf.",True
+S04,Ananya Iyer,8,Final,English,Q8,3,3,,"The story shows how vanity and the desire to appear wealthier than one is can lead to ruin. Mathilde's pride stopped her from confessing the loss, costing her ten years of hardship. Had she been honest, she would have learnt that the necklace was fake.","The story shows how vanity and the desire to appear wealthier than one is can lead to ruin. Mathilde's pride stopped her from confessing the loss, costing her ten years of hardship. Had she been honest, she would have learnt that the necklace was fake.",True
+S04,Ananya Iyer,8,Final,English,Q9,3,3,,"Framton Nuttel was a highly nervous young man who had come to a rural retreat for a 'nerve cure', as prescribed by his doctor. His sister had given him letters of introduction to the local people.","Framton Nuttel was a highly nervous young man who had come to a rural retreat for a 'nerve cure', as prescribed by his doctor. His sister had given him letters of introduction to the local people.",True
+S04,Ananya Iyer,8,Final,English,Q10,5,5,,"Vera, Mrs. Sappleton's self-possessed fifteen-year-old niece, learnt that Framton knew nothing about her aunt. She invented a tragic tale: three years ago her aunt's husband and two young brothers had gone shooting through the French window and had been swallowed by a bog. Her aunt, she said, kept the window open, expecting them back. When the aunt spoke cheerfully of the men's return, Framton was horrified. Then three figures appeared in the twilight, and he fled in terror. Calmly, Vera then invented another story about Framton's fear of dogs.","Vera, Mrs. Sappleton's self-possessed fifteen-year-old niece, learnt that Framton knew nothing about her aunt. She invented a tragic tale: three years ago her aunt's husband and two young brothers had gone shooting through the French window and had been swallowed by a bog. Her aunt, she said, kept the window open, expecting them back. When the aunt spoke cheerfully of the men's return, Framton was horrified. Then three figures appeared in the twilight, and he fled in terror. Calmly, Vera then invented another story about Framton's fear of dogs.",True
+S05,Kabir Singh,8,Final,English,Q1,4,6,incomplete answers; blank,"(a) Sunday
+(b) toaster, bag
+(c) electrician
+(d) repair
+(e) 2 tonnes
+(f)","(a) Sunday
+(b) toaster, bag
+(c) electrician
+(d) repair
+(e) 2 tonnes
+(f)",True
+S05,Kabir Singh,8,Final,English,Q2,1,2,blank,"(a) mend
+(b)","(a) mend
+(b)",True
+S05,Kabir Singh,8,Final,English,Q3,1.5,4,tense; blank,"(a) She said she [[has finished]] work.
+(b)
+(c) I met a man who travelled twenty countries.
+(d) many","(a) She said she has finished work.
+(b)
+(c) I met a man who travelled twenty countries.
+(d) many",True
+S05,Kabir Singh,8,Final,English,Q4,2,4,subjunctive; blank,"(a) [[am]]
+(b) goes
+(c)
+(d) must","(a) am
+(b) goes
+(c)
+(d) must",True
+S05,Kabir Singh,8,Final,English,Q5,1,4,format incomplete; too brief,"Subject: Project
+Mam, I [[am needing]] help in project.
+Kabir","Subject: Project
+Mam, I am needing help in project.
+Kabir",True
+S05,Kabir Singh,8,Final,English,Q6,2,6,tense; below word limit,"Knock
+Lights went off. Someone [[is knocking]]. I [[am opening]] door. It is my friend Raj. We [[are playing]] cards.","Knock
+Lights went off. Someone is knocking. I am opening door. It is my friend Raj. We are playing cards.",True
+S05,Kabir Singh,8,Final,English,Q7,0.5,3,incomplete,Sue [[is helping]].,Sue is helping.,True
+S05,Kabir Singh,8,Final,English,Q8,1,3,not explained,Don't show off.,Don't show off.,True
+S05,Kabir Singh,8,Final,English,Q9,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,English,Q10,0.5,5,incomplete,Vera [[is telling]] lie.,Vera is telling lie.,True
+S06,Meera Joshi,8,Final,English,Q1,5,6,"(f) copied, not explained","(a) On the first Sunday of every month.
+(b) Broken toasters and torn bags.
+(c) Retired electricians, tailors, carpenters and a few college students.
+(d) Instead of throwing away things that can be repaired, people learn to mend them.
+(e) Nearly two tonnes of waste.
+(f) 'People come in as strangers and they leave as neighbours.'","(a) On the first Sunday of every month.
+(b) Broken toasters and torn bags.
+(c) Retired electricians, tailors, carpenters and a few college students.
+(d) Instead of throwing away things that can be repaired, people learn to mend them.
+(e) Nearly two tonnes of waste.
+(f) 'People come in as strangers and they leave as neighbours.'",True
+S06,Meera Joshi,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S06,Meera Joshi,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S06,Meera Joshi,8,Final,English,Q4,4,4,,"(a) were
+(b) goes
+(c) had been waiting
+(d) must","(a) were
+(b) goes
+(c) had been waiting
+(d) must",True
+S06,Meera Joshi,8,Final,English,Q5,3,4,no ideas or details given,"To: classteacher@sps.edu.in
+Subject: Request for guidance on science project
+
+Respected Ma'am,
+I request you to kindly guide me in choosing a topic for my science project.
+
+Thanking you,
+Meera Joshi
+VIII A","To: classteacher@sps.edu.in
+Subject: Request for guidance on science project
+
+Respected Ma'am,
+I request you to kindly guide me in choosing a topic for my science project.
+
+Thanking you,
+Meera Joshi
+VIII A",True
+S06,Meera Joshi,8,Final,English,Q6,1,6,memorised story unrelated to beginning; below word limit,"A Lesson Learnt
+The lights went out, and in the darkness I heard a knock on the door. [[Once upon a time there was a thirsty crow. He found a pot with very little water. He dropped pebbles into it and the water came up. He drank the water and flew away. Moral: Where there is a will, there is a way.]]","A Lesson Learnt
+The lights went out, and in the darkness I heard a knock on the door. Once upon a time there was a thirsty crow. He found a pot with very little water. He dropped pebbles into it and the water came up. He drank the water and flew away. Moral: Where there is a will, there is a way.",True
+S06,Meera Joshi,8,Final,English,Q7,1.5,3,other ways of helping not given,Sue called the doctor for Johnsy. The doctor said that Johnsy had one chance in ten.,Sue called the doctor for Johnsy. The doctor said that Johnsy had one chance in ten.,True
+S06,Meera Joshi,8,Final,English,Q8,2,3,not linked to the story,The story teaches us that we should be satisfied with what we have. We should not be greedy. Honesty is the best policy.,The story teaches us that we should be satisfied with what we have. We should not be greedy. Honesty is the best policy.,True
+S06,Meera Joshi,8,Final,English,Q9,2.5,3,description of Framton brief,Framton Nuttel had come to the countryside for a nerve cure. His sister gave him letters of introduction.,Framton Nuttel had come to the countryside for a nerve cure. His sister gave him letters of introduction.,True
+S06,Meera Joshi,8,Final,English,Q10,1,5,the trick is not explained,"[[The story 'The Open Window' is written by Saki, whose real name was H. H. Munro. Framton Nuttel went to meet Mrs. Sappleton. Her niece Vera received him.]] Vera told him a story about the open window.","The story 'The Open Window' is written by Saki, whose real name was H. H. Munro. Framton Nuttel went to meet Mrs. Sappleton. Her niece Vera received him. Vera told him a story about the open window.",True
+S07,Arjun Reddy,8,Final,English,Q1,5.5,6,abbreviations,"(a) 1st Sunday every month
+(b) toasters, radios
+(c) ex-electricians, tailors, carpenters, students
+(d) repair not throw away
+(e) ~2 tonnes
+(f) cafe makes people friends","(a) 1st Sunday every month
+(b) toasters, radios
+(c) ex-electricians, tailors, carpenters, students
+(d) repair not throw away
+(e) ~2 tonnes
+(f) cafe makes people friends",True
+S07,Arjun Reddy,8,Final,English,Q2,2,2,,(a) mend (b) landfills,(a) mend (b) landfills,True
+S07,Arjun Reddy,8,Final,English,Q3,4,4,,(a) She said that she had finished her work. (b) A new bridge is being built by them. (c) I met a man who had travelled to twenty countries. (d) many,(a) She said that she had finished her work. (b) A new bridge is being built by them. (c) I met a man who had travelled to twenty countries. (d) many,True
+S07,Arjun Reddy,8,Final,English,Q4,4,4,,(a) were (b) goes (c) had been waiting (d) must,(a) were (b) goes (c) had been waiting (d) must,True
+S07,Arjun Reddy,8,Final,English,Q5,2.5,4,informal tone; abbreviations,"To: teacher@sps.in
+Sub: Sci project help
+
+Hi Ma'am,
+Need help picking a topic. Thinking ~~drone~~ hovercraft or smart dustbin. Which one?
+
+Thanks,
+Arjun","To: teacher@sps.in
+Sub: Sci project help
+
+Hi Ma'am,
+Need help picking a topic. Thinking drone hovercraft or smart dustbin. Which one?
+
+Thanks,
+Arjun",True
+S07,Arjun Reddy,8,Final,English,Q6,3.5,6,below word limit; crossings-out,"Power Cut
+The lights went out, and in the darkness I heard a knock on the door. My ~~bro~~ brother and I froze. Another knock. I grabbed my torch and opened it. Nobody! Then we heard giggling. It was our cousins playing a prank. We ~~chas~~ chased them round the building in the dark. Best night ever!","Power Cut
+The lights went out, and in the darkness I heard a knock on the door. My bro brother and I froze. Another knock. I grabbed my torch and opened it. Nobody! Then we heard giggling. It was our cousins playing a prank. We chas chased them round the building in the dark. Best night ever!",True
+S07,Arjun Reddy,8,Final,English,Q7,2,3,not in sentences,"nursed her, called doctor, told Behrman","nursed her, called doctor, told Behrman",True
+S07,Arjun Reddy,8,Final,English,Q8,1.5,3,not explained,"vanity ruins life, be honest","vanity ruins life, be honest",True
+S07,Arjun Reddy,8,Final,English,Q9,1.5,3,incomplete - ran out of time,"nervous man, came for rest, had ~~letter~~","nervous man, came for rest, had letter",True
+S07,Arjun Reddy,8,Final,English,Q10,0,5,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,Final,English,Q1,6,6,,"(a) On the first Sunday of every month.
+(b) Broken toasters and wobbly chairs.
+(c) Retired electricians, tailors, carpenters and college students.
+(d) To repair things instead of throwing them away.
+(e) Nearly two tonnes.
+(f) It means people who come as strangers become friends.","(a) On the first Sunday of every month.
+(b) Broken toasters and wobbly chairs.
+(c) Retired electricians, tailors, carpenters and college students.
+(d) To repair things instead of throwing them away.
+(e) Nearly two tonnes.
+(f) It means people who come as strangers become friends.",True
+S08,Sneha Patil,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S08,Sneha Patil,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S08,Sneha Patil,8,Final,English,Q4,4,4,,"(a) were
+(b) goes
+(c) had been waiting
+(d) must","(a) were
+(b) goes
+(c) had been waiting
+(d) must",True
+S08,Sneha Patil,8,Final,English,Q5,4,4,,"To: classteacher@sps.edu.in
+Subject: Help in choosing science project topic
+
+Dear Ma'am,
+I have to make a science project for the exhibition next month. I am interested in plants and was thinking of a project on hydroponics or composting. Could you please help me choose the better topic?
+
+Thank you,
+Sneha Patil
+VIII A","To: classteacher@sps.edu.in
+Subject: Help in choosing science project topic
+
+Dear Ma'am,
+I have to make a science project for the exhibition next month. I am interested in plants and was thinking of a project on hydroponics or composting. Could you please help me choose the better topic?
+
+Thank you,
+Sneha Patil
+VIII A",True
+S08,Sneha Patil,8,Final,English,Q6,5.5,6,tense,"The Unexpected Guest
+The lights went out, and in the darkness I heard a knock on the door. I was doing homework and my parents were at the market. I was afraid but I took the torch and asked, 'Who is there?' A soft voice said, 'Beta, it is me.' I opened the door and saw my grandmother with a big bag. She [[come]] from our village to surprise us! She had lost her way in the dark and finally reached. I hugged her tightly. We sat with a candle and she told me stories till my parents came home. It was the best power cut ever.","The Unexpected Guest
+The lights went out, and in the darkness I heard a knock on the door. I was doing homework and my parents were at the market. I was afraid but I took the torch and asked, 'Who is there?' A soft voice said, 'Beta, it is me.' I opened the door and saw my grandmother with a big bag. She come from our village to surprise us! She had lost her way in the dark and finally reached. I hugged her tightly. We sat with a candle and she told me stories till my parents came home. It was the best power cut ever.",True
+S08,Sneha Patil,8,Final,English,Q7,3,3,,Sue took care of Johnsy and called the doctor. She tried to make her happy and told her not to think about the leaves. She also told Behrman about Johnsy's idea.,Sue took care of Johnsy and called the doctor. She tried to make her happy and told her not to think about the leaves. She also told Behrman about Johnsy's idea.,True
+S08,Sneha Patil,8,Final,English,Q8,2.5,3,tense,The story teaches that we should not try to show that we are rich. Mathilde wanted to look rich and borrowed a necklace. Because of her pride she [[suffer]] for ten years. We should always be honest.,The story teaches that we should not try to show that we are rich. Mathilde wanted to look rich and borrowed a necklace. Because of her pride she suffer for ten years. We should always be honest.,True
+S08,Sneha Patil,8,Final,English,Q9,3,3,,Framton Nuttel was a nervous man. He came to the countryside for a nerve cure on doctor's advice. His sister gave him letters of introduction.,Framton Nuttel was a nervous man. He came to the countryside for a nerve cure on doctor's advice. His sister gave him letters of introduction.,True
+S08,Sneha Patil,8,Final,English,Q10,4.5,5,tense,"Vera told Framton that three years ago her aunt's husband and two brothers went for shooting through the open window. They never came back because they [[sink]] in a bog. She said her aunt keeps the window open because she thinks they will come back. When Mrs. Sappleton said her husband will come, Framton thought she was mad. Then he saw three men coming and he ran away thinking they were ghosts. Vera then made another story.","Vera told Framton that three years ago her aunt's husband and two brothers went for shooting through the open window. They never came back because they sink in a bog. She said her aunt keeps the window open because she thinks they will come back. When Mrs. Sappleton said her husband will come, Framton thought she was mad. Then he saw three men coming and he ran away thinking they were ghosts. Vera then made another story.",True
+S09,Vihaan Gupta,8,Final,English,Q1,2.5,6,b/d reversal; blanks,"(a) sunbay
+(b) toaster
+(c)
+(d) repair
+(e) 2
+(f)","(a) sunbay
+(b) toaster
+(c)
+(d) repair
+(e) 2
+(f)",True
+S09,Vihaan Gupta,8,Final,English,Q2,1,2,blank,"(a) fix
+(b)","(a) fix
+(b)",True
+S09,Vihaan Gupta,8,Final,English,Q3,1,4,blanks,"(a)
+(b)
+(c)
+(d) many","(a)
+(b)
+(c)
+(d) many",True
+S09,Vihaan Gupta,8,Final,English,Q4,2,4,blanks,"(a)
+(b) goes
+(c)
+(d) must","(a)
+(b) goes
+(c)
+(d) must",True
+S09,Vihaan Gupta,8,Final,English,Q5,0.5,4,no format; too brief,"mam help project
+vihaan","mam help project
+vihaan",True
+S09,Vihaan Gupta,8,Final,English,Q6,1,6,b/d reversal; far below word limit,the lights went out i hear knock it was my bab,the lights went out i hear knock it was my bab,True
+S09,Vihaan Gupta,8,Final,English,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,English,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,English,Q9,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,English,Q10,0,5,not attempted,,,False
+S10,Ishita Banerjee,8,Final,English,Q1,6,6,,"(a) On the first Sunday of every month.
+(b) Silent radios and wobbly chairs.
+(c) Retired electricians, tailors, carpenters and tech-savvy college students.
+(d) Mend things instead of discarding them.
+(e) Nearly two tonnes.
+(f) The cafe transforms strangers into a close-knit community.","(a) On the first Sunday of every month.
+(b) Silent radios and wobbly chairs.
+(c) Retired electricians, tailors, carpenters and tech-savvy college students.
+(d) Mend things instead of discarding them.
+(e) Nearly two tonnes.
+(f) The cafe transforms strangers into a close-knit community.",True
+S10,Ishita Banerjee,8,Final,English,Q2,2,2,,"(a) mend
+(b) landfills","(a) mend
+(b) landfills",True
+S10,Ishita Banerjee,8,Final,English,Q3,4,4,,"(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many","(a) She said that she had finished her work.
+(b) A new bridge is being built by them.
+(c) I met a man who had travelled to twenty countries.
+(d) many",True
+S10,Ishita Banerjee,8,Final,English,Q4,4,4,,"(a) were
+(b) goes
+(c) had been waiting
+(d) must","(a) were
+(b) goes
+(c) had been waiting
+(d) must",True
+S10,Ishita Banerjee,8,Final,English,Q5,4,4,,"To: abose@sps.edu.in
+Subject: Guidance for science project topic
+
+Dear Ma'am,
+I would love to work on a project for the science exhibition, but I'm torn between two ideas: a bioplastic made from banana peels and a sound-powered LED. Could you help me decide which is more feasible?
+
+Warm regards,
+Ishita Banerjee
+VIII A","To: abose@sps.edu.in
+Subject: Guidance for science project topic
+
+Dear Ma'am,
+I would love to work on a project for the science exhibition, but I'm torn between two ideas: a bioplastic made from banana peels and a sound-powered LED. Could you help me decide which is more feasible?
+
+Warm regards,
+Ishita Banerjee
+VIII A",True
+S10,Ishita Banerjee,8,Final,English,Q6,5,6,over word limit; unnecessary last line,"The Lighthouse Keeper's Daughter
+The lights went out, and in the darkness I heard a knock on the door. The storm was howling over the Sundarbans, and our cottage creaked like an old ship. Clutching a hurricane lamp, I opened the door. A girl my age stood there, soaked, her eyes wide. 'My father's boat hasn't returned,' she sobbed. Without thinking, I grabbed my raincoat and we ran to the jetty. Through the rain I saw a tiny flicker on the water. I swung my lamp in wide arcs. Slowly, the boat turned towards us. When her father stepped ashore, she hugged me. [[Later I read that fishermen in the delta have used lamp signals for centuries.]]","The Lighthouse Keeper's Daughter
+The lights went out, and in the darkness I heard a knock on the door. The storm was howling over the Sundarbans, and our cottage creaked like an old ship. Clutching a hurricane lamp, I opened the door. A girl my age stood there, soaked, her eyes wide. 'My father's boat hasn't returned,' she sobbed. Without thinking, I grabbed my raincoat and we ran to the jetty. Through the rain I saw a tiny flicker on the water. I swung my lamp in wide arcs. Slowly, the boat turned towards us. When her father stepped ashore, she hugged me. Later I read that fishermen in the delta have used lamp signals for centuries.",True
+S10,Ishita Banerjee,8,Final,English,Q7,3,3,,"Sue nursed Johnsy devotedly, called the doctor and tried to drive away her gloomy fancy about the ivy leaves. She kept drawing to earn their living and confided Johnsy's fear to Behrman, which inspired his masterpiece.","Sue nursed Johnsy devotedly, called the doctor and tried to drive away her gloomy fancy about the ivy leaves. She kept drawing to earn their living and confided Johnsy's fear to Behrman, which inspired his masterpiece.",True
+S10,Ishita Banerjee,8,Final,English,Q8,3,3,,"The story warns that vanity and the urge to appear wealthy can destroy a life. Mathilde's pride stopped her from telling her friend the truth, and she paid with ten years of toil, only to learn the necklace was fake. Honesty would have spared her.","The story warns that vanity and the urge to appear wealthy can destroy a life. Mathilde's pride stopped her from telling her friend the truth, and she paid with ten years of toil, only to learn the necklace was fake. Honesty would have spared her.",True
+S10,Ishita Banerjee,8,Final,English,Q9,3,3,,"Framton Nuttel was a timid, highly nervous young man who had come to the countryside for a rest cure, as his doctor had prescribed. His sister had given him letters of introduction to the local gentry.","Framton Nuttel was a timid, highly nervous young man who had come to the countryside for a rest cure, as his doctor had prescribed. His sister had given him letters of introduction to the local gentry.",True
+S10,Ishita Banerjee,8,Final,English,Q10,5,5,,"Vera, Mrs. Sappleton's mischievous niece, discovered that Framton knew nothing about the family. She spun a chilling tale: three years ago, her aunt's husband and two brothers had walked out through the open French window to go shooting and were swallowed by a treacherous bog. Her grief-stricken aunt, she said, kept the window open, expecting them back. When three figures actually appeared in the twilight, Framton fled in terror, believing them to be ghosts. Unruffled, Vera invented another story about Framton's dread of dogs. Romance at short notice was her speciality!","Vera, Mrs. Sappleton's mischievous niece, discovered that Framton knew nothing about the family. She spun a chilling tale: three years ago, her aunt's husband and two brothers had walked out through the open French window to go shooting and were swallowed by a treacherous bog. Her grief-stricken aunt, she said, kept the window open, expecting them back. When three figures actually appeared in the twilight, Framton fled in terror, believing them to be ghosts. Unruffled, Vera invented another story about Framton's dread of dogs. Romance at short notice was her speciality!",True
+S01,Aarav Sharma,8,Final,Science,Q1,6,6,,"(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide","(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide",True
+S01,Aarav Sharma,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S01,Aarav Sharma,8,Final,Science,Q3,3,3,,"Electroplating is done to protect metals from corrosion and to give them a shiny appearance.
+Examples: 1. Chromium plating on bathroom taps and bicycle handlebars. 2. Tin plating on iron cans used for storing food.","Electroplating is done to protect metals from corrosion and to give them a shiny appearance.
+Examples: 1. Chromium plating on bathroom taps and bicycle handlebars. 2. Tin plating on iron cans used for storing food.",True
+S01,Aarav Sharma,8,Final,Science,Q4,3,3,,"Internal fertilisation: fusion of male and female gametes takes place inside the female's body. Example: humans, cows.
+External fertilisation: fusion takes place outside the female's body, usually in water. Example: frogs, fish.","Internal fertilisation: fusion of male and female gametes takes place inside the female's body. Example: humans, cows.
+External fertilisation: fusion takes place outside the female's body, usually in water. Example: frogs, fish.",True
+S01,Aarav Sharma,8,Final,Science,Q5,3,3,,"The greenhouse effect is the trapping of the sun's heat by certain gases in the Earth's atmosphere, which keeps the Earth warm. Too much of these gases leads to global warming.
+Greenhouse gases: carbon dioxide and methane.","The greenhouse effect is the trapping of the sun's heat by certain gases in the Earth's atmosphere, which keeps the Earth warm. Too much of these gases leads to global warming.
+Greenhouse gases: carbon dioxide and methane.",True
+S01,Aarav Sharma,8,Final,Science,Q6,3,3,,"1. Silencers should be fitted in vehicles and machines.
+2. Unnecessary honking should be avoided.
+3. Trees should be planted along roads and around buildings to absorb sound.","1. Silencers should be fitted in vehicles and machines.
+2. Unnecessary honking should be avoided.
+3. Trees should be planted along roads and around buildings to absorb sound.",True
+S01,Aarav Sharma,8,Final,Science,Q7,3,3,,"Metamorphosis is the transformation of a larva into an adult through drastic changes.
+In frogs, eggs hatch into tadpoles that live in water and breathe through gills. Tadpoles gradually grow legs, lose their tails and develop lungs to become adult frogs.","Metamorphosis is the transformation of a larva into an adult through drastic changes.
+In frogs, eggs hatch into tadpoles that live in water and breathe through gills. Tadpoles gradually grow legs, lose their tails and develop lungs to become adult frogs.",True
+S01,Aarav Sharma,8,Final,Science,Q8,3,3,,"(a) Iris controls the size of the pupil and thus the amount of light entering the eye.
+(b) Lens focuses light onto the retina.
+(c) Retina is a light-sensitive screen on which the image is formed; it sends signals to the brain through the optic nerve.","(a) Iris controls the size of the pupil and thus the amount of light entering the eye.
+(b) Lens focuses light onto the retina.
+(c) Retina is a light-sensitive screen on which the image is formed; it sends signals to the brain through the optic nerve.",True
+S01,Aarav Sharma,8,Final,Science,Q9,6,6,,"Humans produce sound with the larynx or voice box, located at the upper end of the windpipe. Two vocal cords are stretched across it with a narrow slit between them. When air from the lungs is forced through the slit, the vocal cords vibrate and produce sound.
+We hear with our ears. The outer ear collects sound and sends it through the ear canal to the eardrum, a thin stretched membrane. Sound vibrations make the eardrum vibrate. These vibrations pass to the inner ear, from where signals are sent to the brain, and we hear the sound.","Humans produce sound with the larynx or voice box, located at the upper end of the windpipe. Two vocal cords are stretched across it with a narrow slit between them. When air from the lungs is forced through the slit, the vocal cords vibrate and produce sound.
+We hear with our ears. The outer ear collects sound and sends it through the ear canal to the eardrum, a thin stretched membrane. Sound vibrations make the eardrum vibrate. These vibrations pass to the inner ear, from where signals are sent to the brain, and we hear the sound.",True
+S01,Aarav Sharma,8,Final,Science,Q10,6,6,,"1. Take 250 mL of distilled water in a beaker and dissolve two teaspoons of copper sulphate in it. Add a few drops of dilute sulphuric acid.
+2. Connect a clean copper plate to the positive terminal of a battery.
+3. Connect the iron key to the negative terminal.
+4. Dip both in the solution and pass current for about 15 minutes.
+Observations: A layer of copper is deposited on the iron key. The copper plate becomes thinner, as copper from it dissolves into the solution.","1. Take 250 mL of distilled water in a beaker and dissolve two teaspoons of copper sulphate in it. Add a few drops of dilute sulphuric acid.
+2. Connect a clean copper plate to the positive terminal of a battery.
+3. Connect the iron key to the negative terminal.
+4. Dip both in the solution and pass current for about 15 minutes.
+Observations: A layer of copper is deposited on the iron key. The copper plate becomes thinner, as copper from it dissolves into the solution.",True
+S02,Priya Nair,8,Final,Science,Q1,6,6,,"(a) iv
+(b) ii
+(c) ii
+(d) i
+(e) ii
+(f) ii","(a) iv
+(b) ii
+(c) ii
+(d) i
+(e) ii
+(f) ii",True
+S02,Priya Nair,8,Final,Science,Q2,3,4,80 dB,"(a) zygote
+(b) frequency
+(c) salts
+(d) [[60]]","(a) zygote
+(b) frequency
+(c) salts
+(d) 60",True
+S02,Priya Nair,8,Final,Science,Q3,3,3,,"To prevent corrosion and give shine. Chromium on taps, tin on cans.","To prevent corrosion and give shine. Chromium on taps, tin on cans.",True
+S02,Priya Nair,8,Final,Science,Q4,3,3,,"Internal - inside female body, human. External - outside, frog.","Internal - inside female body, human. External - outside, frog.",True
+S02,Priya Nair,8,Final,Science,Q5,2.5,3,brief,"Trapping of heat by gases. CO2, methane.","Trapping of heat by gases. CO2, methane.",True
+S02,Priya Nair,8,Final,Science,Q6,3,3,,"Silencers, no honking, plant trees.","Silencers, no honking, plant trees.",True
+S02,Priya Nair,8,Final,Science,Q7,2.5,3,changes not described,Change from larva to adult. Egg - tadpole - frog.,Change from larva to adult. Egg - tadpole - frog.,True
+S02,Priya Nair,8,Final,Science,Q8,3,3,,"(a) Controls pupil size
+(b) Focuses light
+(c) Image forms here","(a) Controls pupil size
+(b) Focuses light
+(c) Image forms here",True
+S02,Priya Nair,8,Final,Science,Q9,3.5,6,explanation too brief,Vocal cords in larynx vibrate. Ear: eardrum vibrates and brain gets signal.,Vocal cords in larynx vibrate. Ear: eardrum vibrates and brain gets signal.,True
+S02,Priya Nair,8,Final,Science,Q10,4,6,dilute acid and second observation missing,"Copper sulphate solution, copper plate at +, key at -. Current passed. Copper deposits on key.","Copper sulphate solution, copper plate at +, key at -. Current passed. Copper deposits on key.",True
+S03,Rohan Verma,8,Final,Science,Q1,5,6,galvanisation vs electroplating,"(a) iv
+(b) ii
+(c) [[i]]
+(d) i
+(e) ii
+(f) ii","(a) iv
+(b) ii
+(c) i
+(d) i
+(e) ii
+(f) ii",True
+S03,Rohan Verma,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S03,Rohan Verma,8,Final,Science,Q3,3,3,,to make things shiny and to stop rust. like chrome on bike handles and zinc on iron,to make things shiny and to stop rust. like chrome on bike handles and zinc on iron,True
+S03,Rohan Verma,8,Final,Science,Q4,3,3,,internal fertilisation is inside the body like humans and external is outside in water like fish,internal fertilisation is inside the body like humans and external is outside in water like fish,True
+S03,Rohan Verma,8,Final,Science,Q5,3,3,,greenhouse effect is when gases trap heat and the earth becomes warm. gases are carbon dioxide and methane,greenhouse effect is when gases trap heat and the earth becomes warm. gases are carbon dioxide and methane,True
+S03,Rohan Verma,8,Final,Science,Q6,3,3,,"dont honk, put silencers in bikes and plant trees","dont honk, put silencers in bikes and plant trees",True
+S03,Rohan Verma,8,Final,Science,Q7,2.5,3,definition imprecise,metamorphosis is change in body. the egg becomes a tadpole and then the tadpole grows legs and loses its tail and becomes a frog,metamorphosis is change in body. the egg becomes a tadpole and then the tadpole grows legs and loses its tail and becomes a frog,True
+S03,Rohan Verma,8,Final,Science,Q8,2,3,iris: controls pupil size,"(a) iris gives colour to the eye
+(b) lens focuses light
+(c) retina makes the image","(a) iris gives colour to the eye
+(b) lens focuses light
+(c) retina makes the image",True
+S03,Rohan Verma,8,Final,Science,Q9,4.5,6,outer and inner ear not described; run-on sentence,we make sound from the larynx where the vocal cords vibrate when air comes from the lungs. sound goes into the ear and hits the eardrum and it vibrates and the brain gets the message and we hear,we make sound from the larynx where the vocal cords vibrate when air comes from the lungs. sound goes into the ear and hits the eardrum and it vibrates and the brain gets the message and we hear,True
+S03,Rohan Verma,8,Final,Science,Q10,4,6,acid and copper plate observation missing,take copper sulphate solution in a beaker. connect copper plate to + and key to - of battery. put current. after some time the key becomes brown because copper comes on it,take copper sulphate solution in a beaker. connect copper plate to + and key to - of battery. put current. after some time the key becomes brown because copper comes on it,True
+S04,Ananya Iyer,8,Final,Science,Q1,6,6,,"(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide","(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide",True
+S04,Ananya Iyer,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S04,Ananya Iyer,8,Final,Science,Q3,3,3,,"Electroplating protects the base metal from corrosion and gives it an attractive finish, while saving expensive metals. For example, iron is coated with zinc to prevent rusting, and cheap jewellery is plated with gold.","Electroplating protects the base metal from corrosion and gives it an attractive finish, while saving expensive metals. For example, iron is coated with zinc to prevent rusting, and cheap jewellery is plated with gold.",True
+S04,Ananya Iyer,8,Final,Science,Q4,3,3,,"In internal fertilisation, the sperm fuses with the egg inside the female's body, as in hens and humans. In external fertilisation, gametes fuse outside the body, usually in water, as in frogs and fish.","In internal fertilisation, the sperm fuses with the egg inside the female's body, as in hens and humans. In external fertilisation, gametes fuse outside the body, usually in water, as in frogs and fish.",True
+S04,Ananya Iyer,8,Final,Science,Q5,3,3,,"The greenhouse effect is the warming of the Earth's surface because gases like carbon dioxide and methane trap the heat radiated by the Earth, much like the glass of a greenhouse.","The greenhouse effect is the warming of the Earth's surface because gases like carbon dioxide and methane trap the heat radiated by the Earth, much like the glass of a greenhouse.",True
+S04,Ananya Iyer,8,Final,Science,Q6,3,3,,"Noise pollution can be controlled by fitting silencers in vehicles and industrial machines, by avoiding unnecessary use of horns and loudspeakers, and by planting green belts along highways.","Noise pollution can be controlled by fitting silencers in vehicles and industrial machines, by avoiding unnecessary use of horns and loudspeakers, and by planting green belts along highways.",True
+S04,Ananya Iyer,8,Final,Science,Q7,3,3,,"Metamorphosis is the dramatic transformation of a larva into an adult. A frog's egg hatches into a tadpole, which lives in water and breathes through gills. It gradually develops limbs, absorbs its tail and grows lungs, becoming an adult frog that can live on land.","Metamorphosis is the dramatic transformation of a larva into an adult. A frog's egg hatches into a tadpole, which lives in water and breathes through gills. It gradually develops limbs, absorbs its tail and grows lungs, becoming an adult frog that can live on land.",True
+S04,Ananya Iyer,8,Final,Science,Q8,3,3,,"(a) Iris: a coloured muscular diaphragm that regulates the size of the pupil.
+(b) Lens: focuses light rays onto the retina.
+(c) Retina: a light-sensitive layer where the image is formed; nerve cells send signals to the brain.","(a) Iris: a coloured muscular diaphragm that regulates the size of the pupil.
+(b) Lens: focuses light rays onto the retina.
+(c) Retina: a light-sensitive layer where the image is formed; nerve cells send signals to the brain.",True
+S04,Ananya Iyer,8,Final,Science,Q9,6,6,,"The human voice is produced in the larynx, at the top of the windpipe. Two vocal cords stretch across it, leaving a narrow slit. When air from the lungs passes through, the cords vibrate, producing sound. Muscles adjust their tension to change pitch.
+To hear, the funnel-shaped outer ear collects sound and directs it down the ear canal to the eardrum, which vibrates. These vibrations are passed via tiny bones to the inner ear, which converts them into nerve signals sent to the brain.","The human voice is produced in the larynx, at the top of the windpipe. Two vocal cords stretch across it, leaving a narrow slit. When air from the lungs passes through, the cords vibrate, producing sound. Muscles adjust their tension to change pitch.
+To hear, the funnel-shaped outer ear collects sound and directs it down the ear canal to the eardrum, which vibrates. These vibrations are passed via tiny bones to the inner ear, which converts them into nerve signals sent to the brain.",True
+S04,Ananya Iyer,8,Final,Science,Q10,4.5,6,it is the copper plate that gets thinner,"Dissolve copper sulphate in distilled water and add a few drops of dilute sulphuric acid to make it conduct better. Connect a copper plate to the positive terminal and a clean iron key to the negative terminal of a battery. Immerse both in the solution and switch on the current for 15 minutes.
+Observation: A reddish-brown layer of copper coats the key. [[The iron key gets thinner.]]","Dissolve copper sulphate in distilled water and add a few drops of dilute sulphuric acid to make it conduct better. Connect a copper plate to the positive terminal and a clean iron key to the negative terminal of a battery. Immerse both in the solution and switch on the current for 15 minutes.
+Observation: A reddish-brown layer of copper coats the key. The iron key gets thinner.",True
+S05,Kabir Singh,8,Final,Science,Q1,3,6,MCQ errors,"(a) iv
+(b) [[i]]
+(c) ii
+(d) [[ii]]
+(e) ii
+(f) [[i]]","(a) iv
+(b) i
+(c) ii
+(d) ii
+(e) ii
+(f) i",True
+S05,Kabir Singh,8,Final,Science,Q2,2,4,blanks,"(a)
+(b) frequency
+(c)
+(d) 80","(a)
+(b) frequency
+(c)
+(d) 80",True
+S05,Kabir Singh,8,Final,Science,Q3,1,3,examples missing,For shine.,For shine.,True
+S05,Kabir Singh,8,Final,Science,Q4,1,3,examples missing,Internal [[is]] inside. External [[is]] outside.,Internal is inside. External is outside.,True
+S05,Kabir Singh,8,Final,Science,Q5,1,3,gases not named,Earth [[is becoming]] hot.,Earth is becoming hot.,True
+S05,Kabir Singh,8,Final,Science,Q6,1,3,only one measure,No horn.,No horn.,True
+S05,Kabir Singh,8,Final,Science,Q7,1.5,3,definition missing,"Egg, tadpole, frog.","Egg, tadpole, frog.",True
+S05,Kabir Singh,8,Final,Science,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,Science,Q9,1,6,incomplete,Sound [[is coming]] from throat.,Sound is coming from throat.,True
+S05,Kabir Singh,8,Final,Science,Q10,0,6,not attempted,,,False
+S06,Meera Joshi,8,Final,Science,Q1,6,6,,"(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide","(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide",True
+S06,Meera Joshi,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S06,Meera Joshi,8,Final,Science,Q3,1,3,definition only; purpose and examples missing,The process of depositing a layer of any desired metal on another material by means of electricity is called electroplating.,The process of depositing a layer of any desired metal on another material by means of electricity is called electroplating.,True
+S06,Meera Joshi,8,Final,Science,Q4,3,3,,"Fertilisation which takes place inside the female body is called internal fertilisation. Example: humans, cows, hens.
+Fertilisation which takes place outside the female body is called external fertilisation. Example: frogs, fish.","Fertilisation which takes place inside the female body is called internal fertilisation. Example: humans, cows, hens.
+Fertilisation which takes place outside the female body is called external fertilisation. Example: frogs, fish.",True
+S06,Meera Joshi,8,Final,Science,Q5,3,3,,The trapping of radiations by the Earth's atmosphere is called the greenhouse effect. Carbon dioxide and methane are greenhouse gases.,The trapping of radiations by the Earth's atmosphere is called the greenhouse effect. Carbon dioxide and methane are greenhouse gases.,True
+S06,Meera Joshi,8,Final,Science,Q6,0.5,3,effects given instead of control measures,"Noise pollution is the presence of excessive or unwanted sound in the environment. It causes lack of sleep, hypertension and anxiety.","Noise pollution is the presence of excessive or unwanted sound in the environment. It causes lack of sleep, hypertension and anxiety.",True
+S06,Meera Joshi,8,Final,Science,Q7,3,3,,The transformation of the larva into an adult through drastic changes is called metamorphosis. Egg -> Tadpole -> Adult frog.,The transformation of the larva into an adult through drastic changes is called metamorphosis. Egg -> Tadpole -> Adult frog.,True
+S06,Meera Joshi,8,Final,Science,Q8,3,3,,"(a) Iris controls the size of the pupil.
+(b) Lens focuses light on the back of the eye.
+(c) Retina has light-sensitive cells.","(a) Iris controls the size of the pupil.
+(b) Lens focuses light on the back of the eye.
+(c) Retina has light-sensitive cells.",True
+S06,Meera Joshi,8,Final,Science,Q9,3,6,hearing not explained,"In humans, the sound is produced by the voice box or the larynx. Two vocal cords are stretched across the voice box. When the lungs force air through the slit, the vocal cords vibrate, producing sound.","In humans, the sound is produced by the voice box or the larynx. Two vocal cords are stretched across the voice box. When the lungs force air through the slit, the vocal cords vibrate, producing sound.",True
+S06,Meera Joshi,8,Final,Science,Q10,3.5,6,"textbook activity reproduced with carbon rod, not the iron key asked",Take 250 mL of distilled water in a clean beaker. Dissolve two teaspoonfuls of copper sulphate in it. Add a few drops of dilute sulphuric acid. Take a copper plate and a carbon rod. Connect them to a battery. Pass the current for 15 minutes. Copper gets deposited on the carbon rod.,Take 250 mL of distilled water in a clean beaker. Dissolve two teaspoonfuls of copper sulphate in it. Add a few drops of dilute sulphuric acid. Take a copper plate and a carbon rod. Connect them to a battery. Pass the current for 15 minutes. Copper gets deposited on the carbon rod.,True
+S07,Arjun Reddy,8,Final,Science,Q1,6,6,,(a) iv (b) ii (c) ii (d) i (e) ii (f) ii,(a) iv (b) ii (c) ii (d) i (e) ii (f) ii,True
+S07,Arjun Reddy,8,Final,Science,Q2,4,4,,(a) zygote (b) frequency (c) salts (d) 80,(a) zygote (b) frequency (c) salts (d) 80,True
+S07,Arjun Reddy,8,Final,Science,Q3,3,3,,"prevent corrosion + shine. Cr on taps, Zn on iron","prevent corrosion + shine. Cr on taps, Zn on iron",True
+S07,Arjun Reddy,8,Final,Science,Q4,3,3,,"internal - inside body, humans
+external - outside in water, frogs","internal - inside body, humans
+external - outside in water, frogs",True
+S07,Arjun Reddy,8,Final,Science,Q5,2.5,3,symbols,"gases trap heat → Earth warms. CO2, CH4","gases trap heat → Earth warms. CO2, CH4",True
+S07,Arjun Reddy,8,Final,Science,Q6,3,3,,"silencers, no honking, trees","silencers, no honking, trees",True
+S07,Arjun Reddy,8,Final,Science,Q7,3,3,,"larva → adult. egg → tadpole (gills, tail) → frog (lungs, legs)","larva → adult. egg → tadpole (gills, tail) → frog (lungs, legs)",True
+S07,Arjun Reddy,8,Final,Science,Q8,3,3,,"(a) pupil size (b) focuses light (c) image forms, signal to brain","(a) pupil size (b) focuses light (c) image forms, signal to brain",True
+S07,Arjun Reddy,8,Final,Science,Q9,2,6,incomplete - ran out of time,larynx - vocal cords vibrate when air passes. ear - eardrum ~~vib~~,larynx - vocal cords vibrate when air passes. ear - eardrum vib,True
+S07,Arjun Reddy,8,Final,Science,Q10,0,6,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,Final,Science,Q1,6,6,,"(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide","(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide",True
+S08,Sneha Patil,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S08,Sneha Patil,8,Final,Science,Q3,3,3,,"Electroplating is done to prevent corrosion and to make objects shiny.
+Examples: chromium plating on taps, zinc coating on iron.","Electroplating is done to prevent corrosion and to make objects shiny.
+Examples: chromium plating on taps, zinc coating on iron.",True
+S08,Sneha Patil,8,Final,Science,Q4,3,3,,"Internal fertilisation: fusion of gametes inside female body. Example: humans.
+External fertilisation: fusion outside female body. Example: frogs.","Internal fertilisation: fusion of gametes inside female body. Example: humans.
+External fertilisation: fusion outside female body. Example: frogs.",True
+S08,Sneha Patil,8,Final,Science,Q5,3,3,,Greenhouse effect is trapping of sun's heat by gases in atmosphere which makes Earth warm. Greenhouse gases are carbon dioxide and methane.,Greenhouse effect is trapping of sun's heat by gases in atmosphere which makes Earth warm. Greenhouse gases are carbon dioxide and methane.,True
+S08,Sneha Patil,8,Final,Science,Q6,3,3,,"1. Fit silencers in vehicles.
+2. Avoid honking.
+3. Plant trees near roads.","1. Fit silencers in vehicles.
+2. Avoid honking.
+3. Plant trees near roads.",True
+S08,Sneha Patil,8,Final,Science,Q7,3,3,subject-verb agreement,"Change of larva into adult by drastic changes is metamorphosis. In frog, egg becomes tadpole. Tadpole [[have]] gills and tail. Later it grows legs, loses tail and becomes adult frog.","Change of larva into adult by drastic changes is metamorphosis. In frog, egg becomes tadpole. Tadpole have gills and tail. Later it grows legs, loses tail and becomes adult frog.",True
+S08,Sneha Patil,8,Final,Science,Q8,3,3,,"(a) Iris controls size of pupil.
+(b) Lens focuses light on retina.
+(c) Retina is where image forms, it sends message to brain.","(a) Iris controls size of pupil.
+(b) Lens focuses light on retina.
+(c) Retina is where image forms, it sends message to brain.",True
+S08,Sneha Patil,8,Final,Science,Q9,6,6,grammar,"Sound in humans is produced by larynx. Vocal cords in larynx vibrate when air from lungs passes through them.
+Outer ear collects sound. Sound goes through ear canal and [[hit]] the eardrum. Eardrum vibrates and sends vibrations to inner ear. Inner ear sends signals to brain and we hear.","Sound in humans is produced by larynx. Vocal cords in larynx vibrate when air from lungs passes through them.
+Outer ear collects sound. Sound goes through ear canal and hit the eardrum. Eardrum vibrates and sends vibrations to inner ear. Inner ear sends signals to brain and we hear.",True
+S08,Sneha Patil,8,Final,Science,Q10,5,6,copper plate observation missing,"1. Take copper sulphate solution in beaker and add few drops of dilute sulphuric acid.
+2. Connect copper plate to positive terminal.
+3. Connect iron key to negative terminal.
+4. Pass current for 15 minutes.
+Observation: Layer of copper is deposited on key.","1. Take copper sulphate solution in beaker and add few drops of dilute sulphuric acid.
+2. Connect copper plate to positive terminal.
+3. Connect iron key to negative terminal.
+4. Pass current for 15 minutes.
+Observation: Layer of copper is deposited on key.",True
+S09,Vihaan Gupta,8,Final,Science,Q1,2,6,MCQ errors,"(a) iv
+(b) [[i]]
+(c) [[iv]]
+(d) i
+(e) [[i]]
+(f) [[i]]","(a) iv
+(b) i
+(c) iv
+(d) i
+(e) i
+(f) i",True
+S09,Vihaan Gupta,8,Final,Science,Q2,1,4,blanks,"(a)
+(b)
+(c)
+(d) 80","(a)
+(b)
+(c)
+(d) 80",True
+S09,Vihaan Gupta,8,Final,Science,Q3,0.5,3,incomplete,shine,shine,True
+S09,Vihaan Gupta,8,Final,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Science,Q5,0.5,3,incomplete,earth hot,earth hot,True
+S09,Vihaan Gupta,8,Final,Science,Q6,1,3,only one measure,no horn,no horn,True
+S09,Vihaan Gupta,8,Final,Science,Q7,1,3,b/d reversal; definition missing,egg tabpole frog,egg tabpole frog,True
+S09,Vihaan Gupta,8,Final,Science,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Science,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Science,Q10,0,6,not attempted,,,False
+S10,Ishita Banerjee,8,Final,Science,Q1,6,6,,"(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide","(a) (iv) vacuum
+(b) (ii) hertz
+(c) (ii) electroplating
+(d) (i) angle of reflection
+(e) (ii) testosterone
+(f) (ii) sulphur dioxide and nitrogen dioxide",True
+S10,Ishita Banerjee,8,Final,Science,Q2,4,4,,"(a) zygote
+(b) frequency
+(c) salts
+(d) 80","(a) zygote
+(b) frequency
+(c) salts
+(d) 80",True
+S10,Ishita Banerjee,8,Final,Science,Q3,3,3,,Electroplating prevents corrosion and gives a lustrous finish. Examples: chromium plating on taps and car parts; tin plating on food cans.,Electroplating prevents corrosion and gives a lustrous finish. Examples: chromium plating on taps and car parts; tin plating on food cans.,True
+S10,Ishita Banerjee,8,Final,Science,Q4,3,3,,"Internal fertilisation occurs inside the female's body (e.g. humans, hens), while external fertilisation occurs outside, usually in water (e.g. frogs, fish).","Internal fertilisation occurs inside the female's body (e.g. humans, hens), while external fertilisation occurs outside, usually in water (e.g. frogs, fish).",True
+S10,Ishita Banerjee,8,Final,Science,Q5,3,3,,"The greenhouse effect is the trapping of the sun's heat by atmospheric gases, keeping Earth warm. Excess gases like carbon dioxide and methane are causing global warming.","The greenhouse effect is the trapping of the sun's heat by atmospheric gases, keeping Earth warm. Excess gases like carbon dioxide and methane are causing global warming.",True
+S10,Ishita Banerjee,8,Final,Science,Q6,3,3,,"Fit silencers in vehicles and machines, avoid needless honking, and plant trees along roads as natural sound barriers.","Fit silencers in vehicles and machines, avoid needless honking, and plant trees along roads as natural sound barriers.",True
+S10,Ishita Banerjee,8,Final,Science,Q7,3,3,,"Metamorphosis is the drastic transformation of a larva into an adult. A frog's egg hatches into a gilled, tailed tadpole that gradually grows legs, absorbs its tail and develops lungs.","Metamorphosis is the drastic transformation of a larva into an adult. A frog's egg hatches into a gilled, tailed tadpole that gradually grows legs, absorbs its tail and develops lungs.",True
+S10,Ishita Banerjee,8,Final,Science,Q8,3,3,,"(a) Iris: regulates pupil size, controlling light entry.
+(b) Lens: focuses light on the retina.
+(c) Retina: light-sensitive screen where images form; sends signals to the brain.","(a) Iris: regulates pupil size, controlling light entry.
+(b) Lens: focuses light on the retina.
+(c) Retina: light-sensitive screen where images form; sends signals to the brain.",True
+S10,Ishita Banerjee,8,Final,Science,Q9,6,6,,"Our voice comes from the larynx, where two vocal cords vibrate as air from the lungs rushes through the narrow slit between them; tighter cords give higher pitch.
+We hear when the outer ear funnels sound into the ear canal, making the eardrum vibrate. These vibrations travel to the inner ear, which converts them into nerve signals that the brain interprets as sound.","Our voice comes from the larynx, where two vocal cords vibrate as air from the lungs rushes through the narrow slit between them; tighter cords give higher pitch.
+We hear when the outer ear funnels sound into the ear canal, making the eardrum vibrate. These vibrations travel to the inner ear, which converts them into nerve signals that the brain interprets as sound.",True
+S10,Ishita Banerjee,8,Final,Science,Q10,6,6,,"Dissolve copper sulphate in distilled water and add a few drops of dilute sulphuric acid. Connect a copper plate to the positive terminal and an iron key to the negative terminal of a battery, and immerse both. Pass current for 15 minutes.
+Observations: The key gets coated with a reddish-brown copper layer, while the copper plate thins as copper dissolves into the solution.","Dissolve copper sulphate in distilled water and add a few drops of dilute sulphuric acid. Connect a copper plate to the positive terminal and an iron key to the negative terminal of a battery, and immerse both. Pass current for 15 minutes.
+Observations: The key gets coated with a reddish-brown copper layer, while the copper plate thins as copper dissolves into the solution.",True
+S01,Aarav Sharma,8,Final,Maths,Q1,6,6,,"(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04","(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04",True
+S01,Aarav Sharma,8,Final,Maths,Q2,4,4,,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5",True
+S01,Aarav Sharma,8,Final,Maths,Q3,3,3,,x² + 7x + 12 = x² + 3x + 4x + 12 = x(x + 3) + 4(x + 3) = (x + 3)(x + 4),x² + 7x + 12 = x² + 3x + 4x + 12 = x(x + 3) + 4(x + 3) = (x + 3)(x + 4),True
+S01,Aarav Sharma,8,Final,Maths,Q4,3,3,,4a² - 9b² = (2a)² - (3b)² = (2a + 3b)(2a - 3b),4a² - 9b² = (2a)² - (3b)² = (2a + 3b)(2a - 3b),True
+S01,Aarav Sharma,8,Final,Maths,Q5,3,3,,"Multiplying by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5","Multiplying by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5",True
+S01,Aarav Sharma,8,Final,Maths,Q6,3,3,,"More workers, less time: inverse proportion.
+15 x 48 = x x 30
+x = 720/30 = 24 workers","More workers, less time: inverse proportion.
+15 x 48 = x x 30
+x = 720/30 = 24 workers",True
+S01,Aarav Sharma,8,Final,Maths,Q7,3,3,,"More petrol, more distance: direct proportion.
+210/14 = x/20
+x = 210 x 20/14 = 300 km","More petrol, more distance: direct proportion.
+210/14 = x/20
+x = 210 x 20/14 = 300 km",True
+S01,Aarav Sharma,8,Final,Maths,Q8,3,3,,"x² + 7x + 10 = (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2","x² + 7x + 10 = (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2",True
+S01,Aarav Sharma,8,Final,Maths,Q9,6,6,,"CP = Rs 800
+MP = 800 + 25% of 800 = 800 + 200 = Rs 1000
+Discount = 10% of 1000 = Rs 100
+SP = 1000 - 100 = Rs 900
+Profit = 900 - 800 = Rs 100
+Profit % = 100/800 x 100 = 12.5%","CP = Rs 800
+MP = 800 + 25% of 800 = 800 + 200 = Rs 1000
+Discount = 10% of 1000 = Rs 100
+SP = 1000 - 100 = Rs 900
+Profit = 900 - 800 = Rs 100
+Profit % = 100/800 x 100 = 12.5%",True
+S01,Aarav Sharma,8,Final,Maths,Q10,6,6,,"Volume = 2 x 1.5 x 1 = 3 m³
+1 m³ = 1000 litres, so capacity = 3000 litres
+Time = 3000 ÷ 25 = 120 minutes = 2 hours","Volume = 2 x 1.5 x 1 = 3 m³
+1 m³ = 1000 litres, so capacity = 3000 litres
+Time = 3000 ÷ 25 = 120 minutes = 2 hours",True
+S02,Priya Nair,8,Final,Maths,Q1,6,6,,"(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) i
+(f) ii","(a) ii
+(b) ii
+(c) ii
+(d) ii
+(e) i
+(f) ii",True
+S02,Priya Nair,8,Final,Maths,Q2,4,4,,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5",True
+S02,Priya Nair,8,Final,Maths,Q3,2.5,3,grouping step skipped,x² + 3x + 4x + 12 = (x + 3)(x + 4),x² + 3x + 4x + 12 = (x + 3)(x + 4),True
+S02,Priya Nair,8,Final,Maths,Q4,2,3,working not shown,(2a + 3b)(2a - 3b),(2a + 3b)(2a - 3b),True
+S02,Priya Nair,8,Final,Maths,Q5,1,3,sign: -4 x -2 = +8,"3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x [[- 8]] = 24
+5x = 29
+x = 29/5","3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x - 8 = 24
+5x = 29
+x = 29/5",True
+S02,Priya Nair,8,Final,Maths,Q6,2.5,3,'workers' not written,"15 x 48 = 30x
+x = 24","15 x 48 = 30x
+x = 24",True
+S02,Priya Nair,8,Final,Maths,Q7,3,3,,210/14 x 20 = 300 km,210/14 x 20 = 300 km,True
+S02,Priya Nair,8,Final,Maths,Q8,3,3,,(x + 5)(x + 2) ÷ (x + 5) = x + 2,(x + 5)(x + 2) ÷ (x + 5) = x + 2,True
+S02,Priya Nair,8,Final,Maths,Q9,5,6,working not shown,"MP = Rs 1000
+SP = Rs 900
+Profit = Rs 100
+Profit % = 12.5%","MP = Rs 1000
+SP = Rs 900
+Profit = Rs 100
+Profit % = 12.5%",True
+S02,Priya Nair,8,Final,Maths,Q10,6,6,,"Volume = 3 m³ = 3000 L
+Time = 3000/25 = 120 min = 2 hours","Volume = 3 m³ = 3000 L
+Time = 3000/25 = 120 min = 2 hours",True
+S03,Rohan Verma,8,Final,Maths,Q1,4,6,point on y-axis; odd power of negative,"(a) ii
+(b) ii
+(c) [[i]]
+(d) [[i]]
+(e) i
+(f) ii","(a) ii
+(b) ii
+(c) i
+(d) i
+(e) i
+(f) ii",True
+S03,Rohan Verma,8,Final,Maths,Q2,3,4,inverse proportion,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) [[20]]","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 20",True
+S03,Rohan Verma,8,Final,Maths,Q3,3,3,,"x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)","x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)",True
+S03,Rohan Verma,8,Final,Maths,Q4,2,3,working not shown,(2a + 3b)(2a - 3b),(2a + 3b)(2a - 3b),True
+S03,Rohan Verma,8,Final,Maths,Q5,1,3,sign: -4 x -2 = +8,"3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x [[- 8]] = 24
+5x - 5 = 24
+x = 29/5","3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x - 8 = 24
+5x - 5 = 24
+x = 29/5",True
+S03,Rohan Verma,8,Final,Maths,Q6,3,3,,"15 x 48 = 720
+720 / 30 = 24 workers","15 x 48 = 720
+720 / 30 = 24 workers",True
+S03,Rohan Verma,8,Final,Maths,Q7,3,3,,"210 / 14 = 15 km per litre
+15 x 20 = 300 km","210 / 14 = 15 km per litre
+15 x 20 = 300 km",True
+S03,Rohan Verma,8,Final,Maths,Q8,3,3,,"x² + 7x + 10 = (x + 5)(x + 2)
+answer = x + 2","x² + 7x + 10 = (x + 5)(x + 2)
+answer = x + 2",True
+S03,Rohan Verma,8,Final,Maths,Q9,4.5,6,profit % is on CP,"MP = 800 + 200 = 1000
+discount = 100
+SP = 900
+profit = 100
+profit % = 100/[[900]] x 100 = 11.1%","MP = 800 + 200 = 1000
+discount = 100
+SP = 900
+profit = 100
+profit % = 100/900 x 100 = 11.1%",True
+S03,Rohan Verma,8,Final,Maths,Q10,5,6,not converted to hours,"volume = 2 x 1.5 x 1 = 3 m³ = 3000 litres
+time = 3000 / 25 = 120 minutes","volume = 2 x 1.5 x 1 = 3 m³ = 3000 litres
+time = 3000 / 25 = 120 minutes",True
+S04,Ananya Iyer,8,Final,Maths,Q1,5,6,difference of squares,"(a) [[(i) (x - 4)²]]
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04","(a) (i) (x - 4)²
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04",True
+S04,Ananya Iyer,8,Final,Maths,Q2,4,4,,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5",True
+S04,Ananya Iyer,8,Final,Maths,Q3,0.5,3,middle term split wrongly (need factors of 12 adding to 7),"x² + 7x + 12
+= x² + [[6x + x]] + 12
+= x(x + 6) + 1(x + 12)
+Cannot factorise further.","x² + 7x + 12
+= x² + 6x + x + 12
+= x(x + 6) + 1(x + 12)
+Cannot factorise further.",True
+S04,Ananya Iyer,8,Final,Maths,Q4,0.5,3,a² - b² = (a + b)(a - b),4a² - 9b² = [[(2a - 3b)²]],4a² - 9b² = (2a - 3b)²,True
+S04,Ananya Iyer,8,Final,Maths,Q5,3,3,,"LCM of 4 and 3 = 12
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5","LCM of 4 and 3 = 12
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5",True
+S04,Ananya Iyer,8,Final,Maths,Q6,3,3,,"Workers and time are in inverse proportion.
+15 x 48 = x x 30
+x = 24 workers","Workers and time are in inverse proportion.
+15 x 48 = x x 30
+x = 24 workers",True
+S04,Ananya Iyer,8,Final,Maths,Q7,3,3,,"Distance and petrol are in direct proportion.
+210/14 = x/20
+x = 300 km","Distance and petrol are in direct proportion.
+210/14 = x/20
+x = 300 km",True
+S04,Ananya Iyer,8,Final,Maths,Q8,0,3,cannot divide term by term like this; factorise first,"x² + 7x + 10 ÷ (x + 5)
+= [[x + 7x/x + 10/5]]
+= x + 7 + 2 = x + 9","x² + 7x + 10 ÷ (x + 5)
+= x + 7x/x + 10/5
+= x + 7 + 2 = x + 9",True
+S04,Ananya Iyer,8,Final,Maths,Q9,6,6,,"Marked price = Rs 800 + 25% of Rs 800 = Rs 1000
+Discount = 10% of Rs 1000 = Rs 100
+Selling price = Rs 900
+Profit = Rs 900 - Rs 800 = Rs 100
+Profit percent = 100/800 x 100 = 12.5%","Marked price = Rs 800 + 25% of Rs 800 = Rs 1000
+Discount = 10% of Rs 1000 = Rs 100
+Selling price = Rs 900
+Profit = Rs 900 - Rs 800 = Rs 100
+Profit percent = 100/800 x 100 = 12.5%",True
+S04,Ananya Iyer,8,Final,Maths,Q10,6,6,,"Volume of tank = 2 x 1.5 x 1 = 3 m³
+= 3 x 1000 = 3000 litres
+Time taken = 3000 ÷ 25 = 120 minutes = 2 hours","Volume of tank = 2 x 1.5 x 1 = 3 m³
+= 3 x 1000 = 3000 litres
+Time taken = 3000 ÷ 25 = 120 minutes = 2 hours",True
+S05,Kabir Singh,8,Final,Maths,Q1,1,6,MCQ errors,"(a) [[i]]
+(b) ii
+(c) [[i]]
+(d) [[i]]
+(e) [[ii]]
+(f) [[i]]","(a) i
+(b) ii
+(c) i
+(d) i
+(e) ii
+(f) i",True
+S05,Kabir Singh,8,Final,Maths,Q2,1,4,cube volume; inverse proportion,"(a)
+(b) [[15]]
+(c) 20
+(d) [[20]]","(a)
+(b) 15
+(c) 20
+(d) 20",True
+S05,Kabir Singh,8,Final,Maths,Q3,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,Maths,Q4,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,Maths,Q6,2,3,reasoning not shown,15 x 48 / 30 = 24,15 x 48 / 30 = 24,True
+S05,Kabir Singh,8,Final,Maths,Q7,2.5,3,unit missing,"210 / 14 = 15
+15 x 20 = 300","210 / 14 = 15
+15 x 20 = 300",True
+S05,Kabir Singh,8,Final,Maths,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,8,Final,Maths,Q9,1.5,6,SP and profit not found,"25% of 800 = 200
+800 + 200 = 1000","25% of 800 = 200
+800 + 200 = 1000",True
+S05,Kabir Singh,8,Final,Maths,Q10,1.5,6,unit and litres missing; incomplete,2 x 1.5 x 1 = 3,2 x 1.5 x 1 = 3,True
+S06,Meera Joshi,8,Final,Maths,Q1,6,6,,"(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04","(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04",True
+S06,Meera Joshi,8,Final,Maths,Q2,3,4,inverse proportion,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) [[20]]","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 20",True
+S06,Meera Joshi,8,Final,Maths,Q3,3,3,,"x² + 7x + 12
+= x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)","x² + 7x + 12
+= x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)",True
+S06,Meera Joshi,8,Final,Maths,Q4,3,3,,"4a² - 9b²
+= (2a)² - (3b)²
+Using a² - b² = (a + b)(a - b)
+= (2a + 3b)(2a - 3b)","4a² - 9b²
+= (2a)² - (3b)²
+Using a² - b² = (a + b)(a - b)
+= (2a + 3b)(2a - 3b)",True
+S06,Meera Joshi,8,Final,Maths,Q5,3,3,,"(3x + 1)/4 - (x - 2)/3 = 2
+LCM = 12
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x = 13
+x = 13/5","(3x + 1)/4 - (x - 2)/3 = 2
+LCM = 12
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x = 13
+x = 13/5",True
+S06,Meera Joshi,8,Final,Maths,Q6,0.5,3,treated as direct proportion,"[[15/48 = x/30
+x = 15 x 30/48 = 9.4 workers]]","15/48 = x/30
+x = 15 x 30/48 = 9.4 workers",True
+S06,Meera Joshi,8,Final,Maths,Q7,3,3,,"210/14 = x/20
+x = 300 km","210/14 = x/20
+x = 300 km",True
+S06,Meera Joshi,8,Final,Maths,Q8,3,3,,"x² + 7x + 10 = x² + 5x + 2x + 10 = x(x + 5) + 2(x + 5) = (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2","x² + 7x + 10 = x² + 5x + 2x + 10 = x(x + 5) + 2(x + 5) = (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2",True
+S06,Meera Joshi,8,Final,Maths,Q9,2,6,"10% discount is Rs 100, not Rs 10","MP = 800 + 25% = Rs 1000
+[[SP = 1000 - 10 = Rs 990]]
+Profit = Rs 190","MP = 800 + 25% = Rs 1000
+SP = 1000 - 10 = Rs 990
+Profit = Rs 190",True
+S06,Meera Joshi,8,Final,Maths,Q10,2,6,1 m³ = 1000 litres,"Volume of cuboid = l x b x h = 2 x 1.5 x 1 = 3 m³
+[[= 3 litres]]
+Time = 3/25 minutes","Volume of cuboid = l x b x h = 2 x 1.5 x 1 = 3 m³
+= 3 litres
+Time = 3/25 minutes",True
+S07,Arjun Reddy,8,Final,Maths,Q1,6,6,,"ii, ii, ii, ii, i, ii","ii, ii, ii, ii, i, ii",True
+S07,Arjun Reddy,8,Final,Maths,Q2,4,4,,"x + 2, 125 cm³, 20, 5","x + 2, 125 cm³, 20, 5",True
+S07,Arjun Reddy,8,Final,Maths,Q3,1.5,3,no working,(x + 3)(x + 4),(x + 3)(x + 4),True
+S07,Arjun Reddy,8,Final,Maths,Q4,2,3,no working,(2a + 3b)(2a - 3b),(2a + 3b)(2a - 3b),True
+S07,Arjun Reddy,8,Final,Maths,Q5,2.5,3,steps skipped,"9x + 3 - 4x + 8 = 24, x = 13/5","9x + 3 - 4x + 8 = 24, x = 13/5",True
+S07,Arjun Reddy,8,Final,Maths,Q6,1.5,3,no working,24 workers,24 workers,True
+S07,Arjun Reddy,8,Final,Maths,Q7,1.5,3,no working,300 km,300 km,True
+S07,Arjun Reddy,8,Final,Maths,Q8,1,3,no working,x + 2,x + 2,True
+S07,Arjun Reddy,8,Final,Maths,Q9,4.5,6,steps skipped,"MP 1000, SP 900, P = 100, P% = 12.5%","MP 1000, SP 900, P = 100, P% = 12.5%",True
+S07,Arjun Reddy,8,Final,Maths,Q10,2.5,6,incomplete - ran out of time,3 m³ = 3000 L,3 m³ = 3000 L,True
+S08,Sneha Patil,8,Final,Maths,Q1,6,6,,"(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04","(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04",True
+S08,Sneha Patil,8,Final,Maths,Q2,4,4,,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5",True
+S08,Sneha Patil,8,Final,Maths,Q3,3,3,,"x² + 7x + 12
+Factors of 12 adding to 7: 3 and 4
+= x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)","x² + 7x + 12
+Factors of 12 adding to 7: 3 and 4
+= x² + 3x + 4x + 12
+= x(x + 3) + 4(x + 3)
+= (x + 3)(x + 4)",True
+S08,Sneha Patil,8,Final,Maths,Q4,3,3,,"4a² - 9b²
+= (2a)² - (3b)²
+= (2a + 3b)(2a - 3b)","4a² - 9b²
+= (2a)² - (3b)²
+= (2a + 3b)(2a - 3b)",True
+S08,Sneha Patil,8,Final,Maths,Q5,3,3,,"(3x + 1)/4 - (x - 2)/3 = 2
+Multiply by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5","(3x + 1)/4 - (x - 2)/3 = 2
+Multiply by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24
+5x + 11 = 24
+5x = 13
+x = 13/5",True
+S08,Sneha Patil,8,Final,Maths,Q6,3,3,,"Workers and hours are inversely proportional.
+15 x 48 = x x 30
+x = (15 x 48)/30
+x = 24
+24 workers are needed.","Workers and hours are inversely proportional.
+15 x 48 = x x 30
+x = (15 x 48)/30
+x = 24
+24 workers are needed.",True
+S08,Sneha Patil,8,Final,Maths,Q7,3,3,,"Petrol and distance are directly proportional.
+14 L → 210 km
+20 L → x km
+14/210 = 20/x
+x = 210 x 20/14 = 300 km","Petrol and distance are directly proportional.
+14 L → 210 km
+20 L → x km
+14/210 = 20/x
+x = 210 x 20/14 = 300 km",True
+S08,Sneha Patil,8,Final,Maths,Q8,3,3,,"x² + 7x + 10
+= x² + 5x + 2x + 10
+= x(x + 5) + 2(x + 5)
+= (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2","x² + 7x + 10
+= x² + 5x + 2x + 10
+= x(x + 5) + 2(x + 5)
+= (x + 5)(x + 2)
+(x + 5)(x + 2) ÷ (x + 5) = x + 2",True
+S08,Sneha Patil,8,Final,Maths,Q9,6,6,,"CP = Rs 800
+MP = CP + 25% of CP = 800 + 200 = Rs 1000
+Discount = 10% of MP = 10/100 x 1000 = Rs 100
+SP = MP - Discount = 1000 - 100 = Rs 900
+Profit = SP - CP = 900 - 800 = Rs 100
+Profit % = 100/800 x 100 = 12.5%","CP = Rs 800
+MP = CP + 25% of CP = 800 + 200 = Rs 1000
+Discount = 10% of MP = 10/100 x 1000 = Rs 100
+SP = MP - Discount = 1000 - 100 = Rs 900
+Profit = SP - CP = 900 - 800 = Rs 100
+Profit % = 100/800 x 100 = 12.5%",True
+S08,Sneha Patil,8,Final,Maths,Q10,6,6,,"Volume = l x b x h = 2 x 1.5 x 1 = 3 m³
+1 m³ = 1000 L
+Capacity = 3 x 1000 = 3000 L
+Time = 3000 ÷ 25 = 120 minutes = 2 hours","Volume = l x b x h = 2 x 1.5 x 1 = 3 m³
+1 m³ = 1000 L
+Capacity = 3 x 1000 = 3000 L
+Time = 3000 ÷ 25 = 120 minutes = 2 hours",True
+S09,Vihaan Gupta,8,Final,Maths,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) [[iv]]
+(c) ii
+(d) [[i]]
+(e) i
+(f) [[i]]","(a) i
+(b) iv
+(c) ii
+(d) i
+(e) i
+(f) i",True
+S09,Vihaan Gupta,8,Final,Maths,Q2,1,4,blanks,"(a)
+(b)
+(c) 20
+(d)","(a)
+(b)
+(c) 20
+(d)",True
+S09,Vihaan Gupta,8,Final,Maths,Q3,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Maths,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Maths,Q6,0,3,wrong operation,15 + 30 = [[45]],15 + 30 = 45,True
+S09,Vihaan Gupta,8,Final,Maths,Q7,0,3,wrong operation,210 + 20 = [[230]],210 + 20 = 230,True
+S09,Vihaan Gupta,8,Final,Maths,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Final,Maths,Q9,0,6,percentage not calculated,800 + 25 = [[825]],800 + 25 = 825,True
+S09,Vihaan Gupta,8,Final,Maths,Q10,1,6,incomplete,2 x 1.5 x 1 = 3,2 x 1.5 x 1 = 3,True
+S10,Ishita Banerjee,8,Final,Maths,Q1,6,6,,"(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04","(a) (ii) (x + 4)(x - 4)
+(b) (ii) 20
+(c) (ii) y-axis
+(d) (ii) -1/8
+(e) (i) 5
+(f) (ii) 0.04",True
+S10,Ishita Banerjee,8,Final,Maths,Q2,4,4,,"(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5","(a) x + 2
+(b) 125 cm³
+(c) 20
+(d) 5",True
+S10,Ishita Banerjee,8,Final,Maths,Q3,3,3,,"We need two numbers that multiply to 12 and add to 7: 3 and 4.
+x² + 7x + 12 = (x + 3)(x + 4)","We need two numbers that multiply to 12 and add to 7: 3 and 4.
+x² + 7x + 12 = (x + 3)(x + 4)",True
+S10,Ishita Banerjee,8,Final,Maths,Q4,3,3,,4a² - 9b² is a difference of squares: (2a)² - (3b)² = (2a + 3b)(2a - 3b),4a² - 9b² is a difference of squares: (2a)² - (3b)² = (2a + 3b)(2a - 3b),True
+S10,Ishita Banerjee,8,Final,Maths,Q5,3,3,,"Multiplying both sides by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24 (note -4 x -2 = +8)
+5x = 13, x = 13/5","Multiplying both sides by 12:
+3(3x + 1) - 4(x - 2) = 24
+9x + 3 - 4x + 8 = 24 (note -4 x -2 = +8)
+5x = 13, x = 13/5",True
+S10,Ishita Banerjee,8,Final,Maths,Q6,3,3,,"More workers finish faster, so this is inverse proportion.
+15 x 48 = 30 x, so x = 24 workers.","More workers finish faster, so this is inverse proportion.
+15 x 48 = 30 x, so x = 24 workers.",True
+S10,Ishita Banerjee,8,Final,Maths,Q7,3,3,,"The car gives 210 ÷ 14 = 15 km per litre, so on 20 litres it travels 300 km.","The car gives 210 ÷ 14 = 15 km per litre, so on 20 litres it travels 300 km.",True
+S10,Ishita Banerjee,8,Final,Maths,Q8,3,3,,"x² + 7x + 10 = (x + 5)(x + 2), so dividing by (x + 5) gives x + 2.","x² + 7x + 10 = (x + 5)(x + 2), so dividing by (x + 5) gives x + 2.",True
+S10,Ishita Banerjee,8,Final,Maths,Q9,6,6,,"MP = 800 + 25% of 800 = Rs 1000
+Discount = 10% of 1000 = Rs 100, so SP = Rs 900
+Profit = Rs 100 and profit % = 100/800 x 100 = 12.5%
+Clever shopkeeper: he gives a discount and still makes a profit!","MP = 800 + 25% of 800 = Rs 1000
+Discount = 10% of 1000 = Rs 100, so SP = Rs 900
+Profit = Rs 100 and profit % = 100/800 x 100 = 12.5%
+Clever shopkeeper: he gives a discount and still makes a profit!",True
+S10,Ishita Banerjee,8,Final,Maths,Q10,6,6,,"Volume = 2 x 1.5 x 1 = 3 m³ = 3000 litres
+Time = 3000 ÷ 25 = 120 minutes = 2 hours","Volume = 2 x 1.5 x 1 = 3 m³ = 3000 litres
+Time = 3000 ÷ 25 = 120 minutes = 2 hours",True

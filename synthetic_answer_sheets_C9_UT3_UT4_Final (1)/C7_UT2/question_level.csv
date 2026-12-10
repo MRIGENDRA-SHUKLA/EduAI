@@ -1,0 +1,919 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,7,UT-2,English,Q1,5,5,,"(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather went to the terrace with him.
+(d) A green kite from the next building cut its thread, and the red kite drifted away over the houses.
+(e) Grandfather meant that real happiness is not in the kite itself but in the time we spend flying it with people we love.","(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather went to the terrace with him.
+(d) A green kite from the next building cut its thread, and the red kite drifted away over the houses.
+(e) Grandfather meant that real happiness is not in the kite itself but in the time we spend flying it with people we love.",True
+S01,Aarav Sharma,7,UT-2,English,Q2,3,3,,"(a) mine
+(b) I
+(c) its","(a) mine
+(b) I
+(c) its",True
+S01,Aarav Sharma,7,UT-2,English,Q3,2,2,,"(a) highest
+(b) narrower","(a) highest
+(b) narrower",True
+S01,Aarav Sharma,7,UT-2,English,Q4,4.5,5,wrote own name instead of ABC,"To
+The Principal
+Sample Public School
+New Delhi
+
+Date: 12 September 2024
+
+Subject: Application for two days' leave
+
+Respected Ma'am,
+I am a student of Class VII A. I have to attend my cousin's wedding in Jaipur on 13th and 14th September. Therefore, I will not be able to attend school on these two days. Kindly grant me leave for these days. I will complete all the work I miss.
+
+Thanking you,
+Yours obediently,
+[[Aarav Sharma]]
+Class VII A","To
+The Principal
+Sample Public School
+New Delhi
+
+Date: 12 September 2024
+
+Subject: Application for two days' leave
+
+Respected Ma'am,
+I am a student of Class VII A. I have to attend my cousin's wedding in Jaipur on 13th and 14th September. Therefore, I will not be able to attend school on these two days. Kindly grant me leave for these days. I will complete all the work I miss.
+
+Thanking you,
+Yours obediently,
+Aarav Sharma
+Class VII A",True
+S01,Aarav Sharma,7,UT-2,English,Q5,2,2,,"Spring did not come because the Giant was selfish. He built a high wall and did not let the children play in his garden, so the birds did not sing and the trees forgot to blossom.","Spring did not come because the Giant was selfish. He built a high wall and did not let the children play in his garden, so the birds did not sing and the trees forgot to blossom.",True
+S01,Aarav Sharma,7,UT-2,English,Q6,3,3,,"At the end, the Giant realised that he had been selfish. He knocked down the wall and let the children play in his garden. He became kind and loving, especially towards the little boy, and spring returned to his garden.","At the end, the Giant realised that he had been selfish. He knocked down the wall and let the children play in his garden. He became kind and loving, especially towards the little boy, and spring returned to his garden.",True
+S02,Priya Nair,7,UT-2,English,Q1,4,5,(d) incomplete; (e) not explained,"(a) January
+(b) 2 months
+(c) grandfather
+(d) It got cut.
+(e) Joy is in flying together not in the kite.","(a) January
+(b) 2 months
+(c) grandfather
+(d) It got cut.
+(e) Joy is in flying together not in the kite.",True
+S02,Priya Nair,7,UT-2,English,Q2,2,3,its vs it's,"(a) mine
+(b) I
+(c) [[it's]]","(a) mine
+(b) I
+(c) it's",True
+S02,Priya Nair,7,UT-2,English,Q3,2,2,,"(a) highest
+(b) narrower","(a) highest
+(b) narrower",True
+S02,Priya Nair,7,UT-2,English,Q4,3.5,5,subject line missing; too brief; dates of leave not given,"To
+The Principal
+Sample Public School
+
+12/9/24
+
+Respected Sir,
+I am Priya of class 7A. I want leave for 2 days as I have fever. Please give me leave.
+
+Thanking you
+Yours obediently
+Priya","To
+The Principal
+Sample Public School
+
+12/9/24
+
+Respected Sir,
+I am Priya of class 7A. I want leave for 2 days as I have fever. Please give me leave.
+
+Thanking you
+Yours obediently
+Priya",True
+S02,Priya Nair,7,UT-2,English,Q5,2,2,missing articles,Because Giant was selfish and did not let children play.,Because Giant was selfish and did not let children play.,True
+S02,Priya Nair,7,UT-2,English,Q6,2,3,below word limit; realisation not mentioned,Giant broke the wall and let children play. He became kind.,Giant broke the wall and let children play. He became kind.,True
+S03,Rohan Verma,7,UT-2,English,Q1,4,5,spelling; no capital letters; (e) partly explained,"(a) january
+(b) two months
+(c) his grandfather
+(d) a green kite cut the [[thred]] and the kite flew away
+(e) he [[ment]] that kite is only paper and we should be happy together and not cry for kite","(a) january
+(b) two months
+(c) his grandfather
+(d) a green kite cut the thred and the kite flew away
+(e) he ment that kite is only paper and we should be happy together and not cry for kite",True
+S03,Rohan Verma,7,UT-2,English,Q2,2,3,subject pronoun,"(a) mine
+(b) [[me]]
+(c) its","(a) mine
+(b) me
+(c) its",True
+S03,Rohan Verma,7,UT-2,English,Q3,1,2,superlative form,"(a) [[most high]]
+(b) narrower","(a) most high
+(b) narrower",True
+S03,Rohan Verma,7,UT-2,English,Q4,2.5,5,spelling; no capital letters; run-on sentence; date missing,"To
+the principal
+sample public school
+
+subject - for leave
+
+respected sir
+i am Rohan of class 7 and i am not well because i have [[feaver]] and the doctor told me to rest so [[plz]] give me two days leave and i will come on monday.
+
+thank you
+[[your]] [[obidiently]]
+Rohan","To
+the principal
+sample public school
+
+subject - for leave
+
+respected sir
+i am Rohan of class 7 and i am not well because i have feaver and the doctor told me to rest so plz give me two days leave and i will come on monday.
+
+thank you
+your obidiently
+Rohan",True
+S03,Rohan Verma,7,UT-2,English,Q5,1.5,2,spelling; incomplete,spring did not come [[becuase]] the giant was selfish and he made a wall,spring did not come becuase the giant was selfish and he made a wall,True
+S03,Rohan Verma,7,UT-2,English,Q6,2,3,spelling; run-on sentence,the giant became good and he broke the wall and the children came and played and spring also came [[agian]].,the giant became good and he broke the wall and the children came and played and spring also came agian.,True
+S04,Ananya Iyer,7,UT-2,English,Q1,5,5,,"(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather accompanied him to the terrace.
+(d) A green kite crossed and cut its thread, and the red kite drifted away over the houses.
+(e) He meant that the happiness of a festival lies in sharing it with loved ones, not in owning an expensive kite.","(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather accompanied him to the terrace.
+(d) A green kite crossed and cut its thread, and the red kite drifted away over the houses.
+(e) He meant that the happiness of a festival lies in sharing it with loved ones, not in owning an expensive kite.",True
+S04,Ananya Iyer,7,UT-2,English,Q2,3,3,,"(a) mine
+(b) I
+(c) its","(a) mine
+(b) I
+(c) its",True
+S04,Ananya Iyer,7,UT-2,English,Q3,2,2,,"(a) highest
+(b) narrower","(a) highest
+(b) narrower",True
+S04,Ananya Iyer,7,UT-2,English,Q4,5,5,,"To
+The Principal
+Sample Public School
+Chennai
+
+12 September 2024
+
+Subject: Request for leave on 13th and 14th September
+
+Respected Sir,
+With due respect, I wish to inform you that my grandmother is unwell and my family has to travel to Madurai to be with her. As a result, I will be unable to attend school on 13th and 14th September. I request you to kindly grant me leave for these two days. I shall make sure to catch up on the lessons I miss.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VII A","To
+The Principal
+Sample Public School
+Chennai
+
+12 September 2024
+
+Subject: Request for leave on 13th and 14th September
+
+Respected Sir,
+With due respect, I wish to inform you that my grandmother is unwell and my family has to travel to Madurai to be with her. As a result, I will be unable to attend school on 13th and 14th September. I request you to kindly grant me leave for these two days. I shall make sure to catch up on the lessons I miss.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VII A",True
+S04,Ananya Iyer,7,UT-2,English,Q5,2,2,,"Spring did not come because the Giant was selfish. He shut the children out with a high wall, and without the children the birds did not sing and the trees forgot to blossom.","Spring did not come because the Giant was selfish. He shut the children out with a high wall, and without the children the birds did not sing and the trees forgot to blossom.",True
+S04,Ananya Iyer,7,UT-2,English,Q6,2,3,change in his nature (kind/loving) not stated clearly,"The Giant's heart melted when he saw the little boy who could not climb the tree. He understood why spring had not come, knocked down the wall and let the children play.","The Giant's heart melted when he saw the little boy who could not climb the tree. He understood why spring had not come, knocked down the wall and let the children play.",True
+S05,Kabir Singh,7,UT-2,English,Q1,3.5,5,incorrect verb form; (e) blank,"(a) January
+(b) 2 month
+(c) grandfather
+(d) kite is [[cutted]]
+(e)","(a) January
+(b) 2 month
+(c) grandfather
+(d) kite is cutted
+(e)",True
+S05,Kabir Singh,7,UT-2,English,Q2,1,3,possessive pronoun; subject pronoun,"(a) [[my]]
+(b) [[me]]
+(c) its","(a) my
+(b) me
+(c) its",True
+S05,Kabir Singh,7,UT-2,English,Q3,0,2,degrees of comparison,"(a) [[more high]]
+(b) [[more narrow]]","(a) more high
+(b) more narrow",True
+S05,Kabir Singh,7,UT-2,English,Q4,1.5,5,format incomplete; Hindi-influenced structure; too brief,"To principal
+
+Respected Mam
+[[Myself Kabir]]. I [[am having]] fever since yesterday. Kindly [[do one thing]] give me two days leave.
+
+Thanks
+Kabir","To principal
+
+Respected Mam
+Myself Kabir. I am having fever since yesterday. Kindly do one thing give me two days leave.
+
+Thanks
+Kabir",True
+S05,Kabir Singh,7,UT-2,English,Q5,1,2,incomplete,Giant is selfish.,Giant is selfish.,True
+S05,Kabir Singh,7,UT-2,English,Q6,0,3,not attempted,,,False
+S06,Meera Joshi,7,UT-2,English,Q1,3.5,5,"(e) copied line, not explained; (d) incomplete","(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather went to the terrace with Ravi.
+(d) A green kite cut its thread.
+(e) The grandfather said, 'A kite is only paper. The joy is in flying it together.'","(a) Uttarayan is celebrated in January.
+(b) Ravi saved his pocket money for two months.
+(c) His grandfather went to the terrace with Ravi.
+(d) A green kite cut its thread.
+(e) The grandfather said, 'A kite is only paper. The joy is in flying it together.'",True
+S06,Meera Joshi,7,UT-2,English,Q2,3,3,,"(a) mine
+(b) I
+(c) its","(a) mine
+(b) I
+(c) its",True
+S06,Meera Joshi,7,UT-2,English,Q3,2,2,,"(a) highest
+(b) narrower","(a) highest
+(b) narrower",True
+S06,Meera Joshi,7,UT-2,English,Q4,3.5,5,memorised template; leave dates and two days not mentioned,"Examination Hall
+
+To
+The Principal
+Sample Public School
+Indore
+
+Date: 12th September, 2024
+
+Subject: Application for leave
+
+Respected Madam,
+Most respectfully, I beg to state that I am suffering from fever. Therefore, I am unable to attend school. Kindly grant me leave.
+
+Thanking you,
+Yours obediently,
+ABC","Examination Hall
+
+To
+The Principal
+Sample Public School
+Indore
+
+Date: 12th September, 2024
+
+Subject: Application for leave
+
+Respected Madam,
+Most respectfully, I beg to state that I am suffering from fever. Therefore, I am unable to attend school. Kindly grant me leave.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S06,Meera Joshi,7,UT-2,English,Q5,0.5,2,retold story instead of answering,"[[Once there was a selfish Giant who had a beautiful garden. The children used to play there. When the Giant came back after seven years, he drove the children out and built a high wall. He put up a notice board: TRESPASSERS WILL BE PROSECUTED.]]","Once there was a selfish Giant who had a beautiful garden. The children used to play there. When the Giant came back after seven years, he drove the children out and built a high wall. He put up a notice board: TRESPASSERS WILL BE PROSECUTED.",True
+S06,Meera Joshi,7,UT-2,English,Q6,1.5,3,below word limit; missing points,The Giant's heart melted. He knocked down the wall and the garden became the children's playground.,The Giant's heart melted. He knocked down the wall and the garden became the children's playground.,True
+S07,Arjun Reddy,7,UT-2,English,Q1,4,5,abbreviation; (d) too brief,"(a) [[jan]]
+(b) 2 months
+(c) ~~father~~ grandfather
+(d) cut by green kite
+(e) happiness is in flying with family","(a) jan
+(b) 2 months
+(c) father grandfather
+(d) cut by green kite
+(e) happiness is in flying with family",True
+S07,Arjun Reddy,7,UT-2,English,Q2,3,3,,(a) mine (b) I (c) ~~it's~~ its,(a) mine (b) I (c) it's its,True
+S07,Arjun Reddy,7,UT-2,English,Q3,2,2,,(a) highest (b) ~~more narrow~~ narrower,(a) highest (b) more narrow narrower,True
+S07,Arjun Reddy,7,UT-2,English,Q4,2.5,5,date and subject missing; abbreviations; crossings-out,"To
+The Principal
+[[SPS]]
+
+Sir,
+I ~~want~~ request leave for 2 days as I have to go to my ~~gran~~ grandmother's house. [[Plz]] grant.
+
+Yours obediently
+Arjun","To
+The Principal
+SPS
+
+Sir,
+I want request leave for 2 days as I have to go to my gran grandmother's house. Plz grant.
+
+Yours obediently
+Arjun",True
+S07,Arjun Reddy,7,UT-2,English,Q5,1.5,2,abbreviation; incomplete,"bcoz giant was selfish, did not let children play","bcoz giant was selfish, did not let children play",True
+S07,Arjun Reddy,7,UT-2,English,Q6,0.5,3,incomplete - ran out of time,giant became ~~kin~~ kind and broke the,giant became kin kind and broke the,True
+S08,Sneha Patil,7,UT-2,English,Q1,4,5,missing articles; tense,"(a) Uttarayan is in January.
+(b) Ravi saved money for two months.
+(c) His grandfather.
+(d) Green kite [[cut]] its thread and kite [[drift]] away.
+(e) Grandfather meant that happiness is in flying kite with family, not in kite.","(a) Uttarayan is in January.
+(b) Ravi saved money for two months.
+(c) His grandfather.
+(d) Green kite cut its thread and kite drift away.
+(e) Grandfather meant that happiness is in flying kite with family, not in kite.",True
+S08,Sneha Patil,7,UT-2,English,Q2,3,3,,"(a) mine
+(b) I
+(c) its","(a) mine
+(b) I
+(c) its",True
+S08,Sneha Patil,7,UT-2,English,Q3,1,2,double comparative,"(a) highest
+(b) [[more narrower]]","(a) highest
+(b) more narrower",True
+S08,Sneha Patil,7,UT-2,English,Q4,3,5,tense mixing; advice vs advised; missing article,"To
+The Principal
+Sample Public School
+Pune
+
+Date: 12 September 2024
+
+Subject: Leave for two days
+
+Respected Madam,
+I am a student of class VII A. Yesterday I [[have]] high fever and doctor [[advice]] me to take rest. So I [[was]] not able to come to school for two days. Kindly grant me leave.
+
+Thanking you,
+Yours obediently,
+ABC","To
+The Principal
+Sample Public School
+Pune
+
+Date: 12 September 2024
+
+Subject: Leave for two days
+
+Respected Madam,
+I am a student of class VII A. Yesterday I have high fever and doctor advice me to take rest. So I was not able to come to school for two days. Kindly grant me leave.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S08,Sneha Patil,7,UT-2,English,Q5,1.5,2,tense; missing articles,Spring did not come because Giant was selfish and he [[don't]] allow children in garden.,Spring did not come because Giant was selfish and he don't allow children in garden.,True
+S08,Sneha Patil,7,UT-2,English,Q6,2.5,3,tense; missing articles,Giant [[realise]] his mistake. He broke wall and children came back. Spring also came in garden. He loved little boy very much.,Giant realise his mistake. He broke wall and children came back. Spring also came in garden. He loved little boy very much.,True
+S09,Vihaan Gupta,7,UT-2,English,Q1,2.5,5,spelling; b/d reversal; blanks,"(a) [[januri]]
+(b) 2
+(c) [[granbfather]]
+(d)
+(e)","(a) januri
+(b) 2
+(c) granbfather
+(d)
+(e)",True
+S09,Vihaan Gupta,7,UT-2,English,Q2,1,3,pronouns,"(a) [[my]]
+(b) [[me]]
+(c) its","(a) my
+(b) me
+(c) its",True
+S09,Vihaan Gupta,7,UT-2,English,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,7,UT-2,English,Q4,1,5,b/d reversal; missing letters; no format; no punctuation,"to [[princpl]]
+sir i want [[leev]] for 2 [[bays]] i am [[sik]]
+vihaan","to princpl
+sir i want leev for 2 bays i am sik
+vihaan",True
+S09,Vihaan Gupta,7,UT-2,English,Q5,0.5,2,b/d reversal; too short,giant is [[bab]],giant is bab,True
+S09,Vihaan Gupta,7,UT-2,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,7,UT-2,English,Q1,4.5,5,(e) drifts into opinion,"(a) Uttarayan, the joyous kite festival, is celebrated in January.
+(b) Ravi diligently saved his pocket money for two whole months.
+(c) His beloved grandfather went to the terrace with him.
+(d) A mischievous green kite from the neighbouring building crossed and cut its thread, and the red kite drifted away like a lost bird.
+(e) He meant that happiness does not come from material things but from shared moments, which is a lesson many adults also forget.","(a) Uttarayan, the joyous kite festival, is celebrated in January.
+(b) Ravi diligently saved his pocket money for two whole months.
+(c) His beloved grandfather went to the terrace with him.
+(d) A mischievous green kite from the neighbouring building crossed and cut its thread, and the red kite drifted away like a lost bird.
+(e) He meant that happiness does not come from material things but from shared moments, which is a lesson many adults also forget.",True
+S10,Ishita Banerjee,7,UT-2,English,Q2,3,3,,"(a) mine
+(b) I
+(c) its","(a) mine
+(b) I
+(c) its",True
+S10,Ishita Banerjee,7,UT-2,English,Q3,2,2,,"(a) highest
+(b) narrower","(a) highest
+(b) narrower",True
+S10,Ishita Banerjee,7,UT-2,English,Q4,3,5,unnecessary details; word misuse: ameliorate,"To
+The Principal
+Sample Public School
+Kolkata
+
+12 September 2024
+
+Subject: Leave for two days
+
+Respected Madam,
+I am writing to inform you that my elder cousin is getting married in Shantiniketan this week. [[The wedding preparations have been going on for months, and my aunt has ordered beautiful Baluchari sarees for everyone. There will also be a traditional gaye holud ceremony.]] Hence I will not be able to attend school on 13th and 14th September. I would be extremely obliged if you could [[ameliorate]] my request.
+
+Thanking you,
+Yours obediently,
+ABC","To
+The Principal
+Sample Public School
+Kolkata
+
+12 September 2024
+
+Subject: Leave for two days
+
+Respected Madam,
+I am writing to inform you that my elder cousin is getting married in Shantiniketan this week. The wedding preparations have been going on for months, and my aunt has ordered beautiful Baluchari sarees for everyone. There will also be a traditional gaye holud ceremony. Hence I will not be able to attend school on 13th and 14th September. I would be extremely obliged if you could ameliorate my request.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S10,Ishita Banerjee,7,UT-2,English,Q5,2,2,,"Spring did not come to the Giant's garden because the Giant was extremely selfish and built a wall to keep the children out. The birds did not care to sing there as there were no children, and the trees forgot to blossom. Only the Snow and the Frost were happy.","Spring did not come to the Giant's garden because the Giant was extremely selfish and built a wall to keep the children out. The birds did not care to sing there as there were no children, and the trees forgot to blossom. Only the Snow and the Frost were happy.",True
+S10,Ishita Banerjee,7,UT-2,English,Q6,2,3,off-topic; over word limit,"Oscar Wilde, the famous Irish writer, shows a beautiful transformation. [[Wilde himself wrote many fairy tales for his own sons.]] The Giant realised his selfishness, knocked down the wall and allowed the children to play. He became gentle and loving, especially towards the little boy, and his garden was filled with spring once again.","Oscar Wilde, the famous Irish writer, shows a beautiful transformation. Wilde himself wrote many fairy tales for his own sons. The Giant realised his selfishness, knocked down the wall and allowed the children to play. He became gentle and loving, especially towards the little boy, and his garden was filled with spring once again.",True
+S01,Aarav Sharma,7,UT-2,Science,Q1,4,4,,"(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) (ii) acetic acid","(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) (ii) acetic acid",True
+S01,Aarav Sharma,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S01,Aarav Sharma,7,UT-2,Science,Q3,2,2,,Dark-coloured clothes absorb more heat from the sun than light-coloured clothes. So they keep us warm in winter.,Dark-coloured clothes absorb more heat from the sun than light-coloured clothes. So they keep us warm in winter.,True
+S01,Aarav Sharma,7,UT-2,Science,Q4,3,3,,"Neutralisation is the reaction between an acid and a base in which salt and water are formed and heat is given out.
+Acid + Base --> Salt + Water (+ heat)","Neutralisation is the reaction between an acid and a base in which salt and water are formed and heat is given out.
+Acid + Base --> Salt + Water (+ heat)",True
+S01,Aarav Sharma,7,UT-2,Science,Q5,2.5,3,lab thermometer range is -10 to 110°C,"1. Range: Clinical thermometer 35°C to 42°C; Laboratory thermometer -10°C to [[100°C]].
+2. Clinical thermometer has a kink; laboratory thermometer does not.
+3. Clinical thermometer measures body temperature; laboratory thermometer measures temperature of other things.","1. Range: Clinical thermometer 35°C to 42°C; Laboratory thermometer -10°C to 100°C.
+2. Clinical thermometer has a kink; laboratory thermometer does not.
+3. Clinical thermometer measures body temperature; laboratory thermometer measures temperature of other things.",True
+S01,Aarav Sharma,7,UT-2,Science,Q6,3,3,,"Conduction: Heat moves from the hotter end to the colder end of a solid. Example: a metal spoon in hot tea becomes hot.
+Convection: Heat is carried by the movement of particles of a liquid or gas. Example: water heating in a pan.
+Radiation: Heat is transferred without a medium. Example: heat from the sun reaches us.","Conduction: Heat moves from the hotter end to the colder end of a solid. Example: a metal spoon in hot tea becomes hot.
+Convection: Heat is carried by the movement of particles of a liquid or gas. Example: water heating in a pan.
+Radiation: Heat is transferred without a medium. Example: heat from the sun reaches us.",True
+S01,Aarav Sharma,7,UT-2,Science,Q7,3,3,,"An ant bite injects formic acid into the skin. Baking soda is a base, so it neutralises the acid and gives relief.","An ant bite injects formic acid into the skin. Baking soda is a base, so it neutralises the acid and gives relief.",True
+S02,Priya Nair,7,UT-2,Science,Q1,3,4,careless MCQ,"(a) i
+(b) i
+(c) [[iii]]
+(d) ii","(a) i
+(b) i
+(c) iii
+(d) ii",True
+S02,Priya Nair,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S02,Priya Nair,7,UT-2,Science,Q3,1.5,2,incomplete,They absorb heat.,They absorb heat.,True
+S02,Priya Nair,7,UT-2,Science,Q4,2,3,definition missing,Acid + base = salt + water,Acid + base = salt + water,True
+S02,Priya Nair,7,UT-2,Science,Q5,2,3,only two differences,"Clinical: 35-42°C, used for body.
+Lab: -10 to 110°C, used in lab.","Clinical: 35-42°C, used for body.
+Lab: -10 to 110°C, used in lab.",True
+S02,Priya Nair,7,UT-2,Science,Q6,2,3,no explanations,"Conduction - spoon
+Convection - water boiling
+Radiation - sun","Conduction - spoon
+Convection - water boiling
+Radiation - sun",True
+S02,Priya Nair,7,UT-2,Science,Q7,2.5,3,formic acid not named,Baking soda is base and neutralises acid.,Baking soda is base and neutralises acid.,True
+S03,Rohan Verma,7,UT-2,Science,Q1,3,4,conduction vs convection,"(a) i
+(b) [[ii]]
+(c) i
+(d) ii","(a) i
+(b) ii
+(c) i
+(d) ii",True
+S03,Rohan Verma,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S03,Rohan Verma,7,UT-2,Science,Q3,2,2,spelling,[[becoz]] dark colours absorb more heat and keep us warm,becoz dark colours absorb more heat and keep us warm,True
+S03,Rohan Verma,7,UT-2,Science,Q4,1.5,3,spelling; word equation missing,when acid and base mix they make salt and water. this is called [[nutralisation]],when acid and base mix they make salt and water. this is called nutralisation,True
+S03,Rohan Verma,7,UT-2,Science,Q5,1,3,only one difference; spelling,clinical thermometer is for checking [[feaver]] and lab thermometer is for lab,clinical thermometer is for checking feaver and lab thermometer is for lab,True
+S03,Rohan Verma,7,UT-2,Science,Q6,1.5,3,run-on sentence; explanations weak,conduction is in solids like spoon gets hot and convection is in water and air and radiation is from sun and fire,conduction is in solids like spoon gets hot and convection is in water and air and radiation is from sun and fire,True
+S03,Rohan Verma,7,UT-2,Science,Q7,2.5,3,spelling; formic acid not named,ant bite has acid and baking soda is base so it [[nutralise]] it,ant bite has acid and baking soda is base so it nutralise it,True
+S04,Ananya Iyer,7,UT-2,Science,Q1,3,4,MCQ error,"(a) (i) 37°C
+(b) (i) conduction
+(c) [[(iii) china rose]]
+(d) (ii) acetic acid","(a) (i) 37°C
+(b) (i) conduction
+(c) (iii) china rose
+(d) (ii) acetic acid",True
+S04,Ananya Iyer,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S04,Ananya Iyer,7,UT-2,Science,Q3,2,2,,Dark colours are good absorbers of heat. Wearing them in winter helps our body stay warm.,Dark colours are good absorbers of heat. Wearing them in winter helps our body stay warm.,True
+S04,Ananya Iyer,7,UT-2,Science,Q4,3,3,,"Neutralisation is a reaction in which an acid and a base cancel each other's effect, forming salt and water. Heat is also released.
+Acid + Base --> Salt + Water","Neutralisation is a reaction in which an acid and a base cancel each other's effect, forming salt and water. Heat is also released.
+Acid + Base --> Salt + Water",True
+S04,Ananya Iyer,7,UT-2,Science,Q5,1.5,3,concept: lab thermometer has no kink; not in point form,A clinical thermometer has a range of 35°C to 42°C and a kink that prevents the mercury from falling. A laboratory thermometer [[also has a kink]] and is used to measure the temperature of objects.,A clinical thermometer has a range of 35°C to 42°C and a kink that prevents the mercury from falling. A laboratory thermometer also has a kink and is used to measure the temperature of objects.,True
+S04,Ananya Iyer,7,UT-2,Science,Q6,1.5,3,concept: radiation needs no medium,"Conduction: heat flows through a solid from hot to cold, like a pan handle getting hot.
+Convection: hot liquid rises and cold liquid sinks, like water boiling.
+Radiation: heat travels as rays [[and needs air to travel]], like the warmth of the sun.","Conduction: heat flows through a solid from hot to cold, like a pan handle getting hot.
+Convection: hot liquid rises and cold liquid sinks, like water boiling.
+Radiation: heat travels as rays and needs air to travel, like the warmth of the sun.",True
+S04,Ananya Iyer,7,UT-2,Science,Q7,3,3,,"When an ant bites, it injects formic acid into our skin, which causes pain. Baking soda is a base, so it neutralises the acid and soothes the skin.","When an ant bites, it injects formic acid into our skin, which causes pain. Baking soda is a base, so it neutralises the acid and soothes the skin.",True
+S05,Kabir Singh,7,UT-2,Science,Q1,2,4,MCQ errors,"(a) i
+(b) [[ii]]
+(c) i
+(d) [[iv]]","(a) i
+(b) ii
+(c) i
+(d) iv",True
+S05,Kabir Singh,7,UT-2,Science,Q2,1,2,litmus colour,"(a) sea
+(b) [[blue]]","(a) sea
+(b) blue",True
+S05,Kabir Singh,7,UT-2,Science,Q3,1,2,grammar; reason missing,Dark clothes [[is giving]] warm.,Dark clothes is giving warm.,True
+S05,Kabir Singh,7,UT-2,Science,Q4,1,3,incomplete equation; definition missing,Acid + base = salt,Acid + base = salt,True
+S05,Kabir Singh,7,UT-2,Science,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-2,Science,Q6,0.5,3,incomplete,Conduction is spoon.,Conduction is spoon.,True
+S05,Kabir Singh,7,UT-2,Science,Q7,1.5,3,incomplete,Baking soda is base.,Baking soda is base.,True
+S06,Meera Joshi,7,UT-2,Science,Q1,3,4,MCQ error,"(a) (i) 37°C
+(b) (i) conduction
+(c) [[(iii) china rose]]
+(d) (ii) acetic acid","(a) (i) 37°C
+(b) (i) conduction
+(c) (iii) china rose
+(d) (ii) acetic acid",True
+S06,Meera Joshi,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S06,Meera Joshi,7,UT-2,Science,Q3,1.5,2,not linked to winter,Dark-coloured objects absorb more heat than light-coloured objects.,Dark-coloured objects absorb more heat than light-coloured objects.,True
+S06,Meera Joshi,7,UT-2,Science,Q4,3,3,,"The reaction between an acid and a base is known as neutralisation. Salt and water are produced in this process with the evolution of heat.
+Acid + Base --> Salt + Water (Heat is evolved)","The reaction between an acid and a base is known as neutralisation. Salt and water are produced in this process with the evolution of heat.
+Acid + Base --> Salt + Water (Heat is evolved)",True
+S06,Meera Joshi,7,UT-2,Science,Q5,2,3,kink difference missing,"Clinical thermometer: It is used to measure our body temperature. Its range is from 35°C to 42°C.
+Laboratory thermometer: It is used to measure the temperature of other objects. Its range is generally from -10°C to 110°C.","Clinical thermometer: It is used to measure our body temperature. Its range is from 35°C to 42°C.
+Laboratory thermometer: It is used to measure the temperature of other objects. Its range is generally from -10°C to 110°C.",True
+S06,Meera Joshi,7,UT-2,Science,Q6,1.5,3,examples missing,"Conduction: The process by which heat is transferred from the hotter end to the colder end of an object.
+Convection: The mode of heat transfer in liquids and gases.
+Radiation: The transfer of heat in which no medium is required.","Conduction: The process by which heat is transferred from the hotter end to the colder end of an object.
+Convection: The mode of heat transfer in liquids and gases.
+Radiation: The transfer of heat in which no medium is required.",True
+S06,Meera Joshi,7,UT-2,Science,Q7,1,3,"answered generally, not applied; formic acid not named",[[Acids are sour in taste. Bases are bitter and soapy to touch.]] Baking soda is a base.,Acids are sour in taste. Bases are bitter and soapy to touch. Baking soda is a base.,True
+S07,Arjun Reddy,7,UT-2,Science,Q1,4,4,,"(a) i
+(b) i
+(c) ~~ii~~ i
+(d) ii","(a) i
+(b) i
+(c) ii i
+(d) ii",True
+S07,Arjun Reddy,7,UT-2,Science,Q2,2,2,,(a) sea (b) red,(a) sea (b) red,True
+S07,Arjun Reddy,7,UT-2,Science,Q3,1,2,incomplete,absorb heat,absorb heat,True
+S07,Arjun Reddy,7,UT-2,Science,Q4,2,3,definition missing,acid + base -> salt + H2O,acid + base -> salt + H2O,True
+S07,Arjun Reddy,7,UT-2,Science,Q5,2,3,third difference missing; units missing,"clinical - 35-42, kink
+lab - -10 to 110","clinical - 35-42, kink
+lab - -10 to 110",True
+S07,Arjun Reddy,7,UT-2,Science,Q6,1.5,3,no explanations; incomplete,"cond - spoon
+conv - ~~air~~ water
+rad -","cond - spoon
+conv - air water
+rad -",True
+S07,Arjun Reddy,7,UT-2,Science,Q7,0,3,incomplete - ran out of time,ant bite has ~~form~~,ant bite has form,True
+S08,Sneha Patil,7,UT-2,Science,Q1,3,4,MCQ error,"(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) [[(i) citric acid]]","(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) (i) citric acid",True
+S08,Sneha Patil,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S08,Sneha Patil,7,UT-2,Science,Q3,1.5,2,tense; missing article,Dark clothes [[absorbed]] more heat from sun and keep us warm.,Dark clothes absorbed more heat from sun and keep us warm.,True
+S08,Sneha Patil,7,UT-2,Science,Q4,3,3,grammar,"Reaction between acid and base is called neutralisation. In this salt and water [[formed]] and heat is given out.
+Acid + Base --> Salt + Water + Heat","Reaction between acid and base is called neutralisation. In this salt and water formed and heat is given out.
+Acid + Base --> Salt + Water + Heat",True
+S08,Sneha Patil,7,UT-2,Science,Q5,2,3,third difference missing,"Clinical thermometer: range 35°C to 42°C, has kink.
+Laboratory thermometer: range -10°C to 110°C, no kink.","Clinical thermometer: range 35°C to 42°C, has kink.
+Laboratory thermometer: range -10°C to 110°C, no kink.",True
+S08,Sneha Patil,7,UT-2,Science,Q6,2.5,3,grammar: transfers,"Conduction - heat [[transfer]] in solid, example spoon in hot milk.
+Convection - heat [[transfer]] in liquid and gas, example boiling water.
+Radiation - heat [[transfer]] without medium, example sun.","Conduction - heat transfer in solid, example spoon in hot milk.
+Convection - heat transfer in liquid and gas, example boiling water.
+Radiation - heat transfer without medium, example sun.",True
+S08,Sneha Patil,7,UT-2,Science,Q7,3,3,subject-verb agreement,"Ant [[inject]] formic acid. Baking soda is base, it [[neutralise]] acid.","Ant inject formic acid. Baking soda is base, it neutralise acid.",True
+S09,Vihaan Gupta,7,UT-2,Science,Q1,3,4,MCQ error,"(a) i
+(b) [[iii]]
+(c) i
+(d) ii","(a) i
+(b) iii
+(c) i
+(d) ii",True
+S09,Vihaan Gupta,7,UT-2,Science,Q2,0.5,2,b/d reversal; wrong answer (a),"(a) [[lanb]]
+(b) [[reb]]","(a) lanb
+(b) reb",True
+S09,Vihaan Gupta,7,UT-2,Science,Q3,0,2,b/d reversal; incomplete,[[bark]] clothes,bark clothes,True
+S09,Vihaan Gupta,7,UT-2,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-2,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-2,Science,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-2,Science,Q7,0,3,b/d reversal; incomplete,baking [[soba]],baking soba,True
+S10,Ishita Banerjee,7,UT-2,Science,Q1,3,4,MCQ error,"(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) [[(iii) lactic acid]]","(a) (i) 37°C
+(b) (i) conduction
+(c) (i) lichens
+(d) (iii) lactic acid",True
+S10,Ishita Banerjee,7,UT-2,Science,Q2,2,2,,"(a) sea
+(b) red","(a) sea
+(b) red",True
+S10,Ishita Banerjee,7,UT-2,Science,Q3,1.5,2,off-topic,"Dark colours absorb heat, so they keep us warm. [[This is also why polar bears have black skin under their white fur, which is a fascinating adaptation of nature!]]","Dark colours absorb heat, so they keep us warm. This is also why polar bears have black skin under their white fur, which is a fascinating adaptation of nature!",True
+S10,Ishita Banerjee,7,UT-2,Science,Q4,3,3,,"Neutralisation is a chemical reaction in which an acid and a base react with each other and cancel out each other's properties. Salt and water are formed, and heat is released.
+Acid + Base --> Salt + Water (+ heat)","Neutralisation is a chemical reaction in which an acid and a base react with each other and cancel out each other's properties. Salt and water are formed, and heat is released.
+Acid + Base --> Salt + Water (+ heat)",True
+S10,Ishita Banerjee,7,UT-2,Science,Q5,2.5,3,use not clearly differentiated,"The clinical thermometer is specially designed for the human body, with a range of only 35°C to 42°C because our body temperature never goes beyond this. It also has a tiny kink. The laboratory thermometer has a much wider range of -10°C to 110°C, so scientists can measure boiling water too.","The clinical thermometer is specially designed for the human body, with a range of only 35°C to 42°C because our body temperature never goes beyond this. It also has a tiny kink. The laboratory thermometer has a much wider range of -10°C to 110°C, so scientists can measure boiling water too.",True
+S10,Ishita Banerjee,7,UT-2,Science,Q6,2.5,3,convection example not clearly stated,"Conduction is how heat travels through solids, like when my mother's steel ladle becomes hot in the dal. Convection happens in liquids and gases, as hot water rises and cold water sinks. Radiation needs no medium at all; that is how the sun's heat crosses empty space to reach us.","Conduction is how heat travels through solids, like when my mother's steel ladle becomes hot in the dal. Convection happens in liquids and gases, as hot water rises and cold water sinks. Radiation needs no medium at all; that is how the sun's heat crosses empty space to reach us.",True
+S10,Ishita Banerjee,7,UT-2,Science,Q7,2.5,3,relief not mentioned,"The ant injects formic acid, which is what makes the bite sting so painfully. Baking soda (sodium hydrogencarbonate) is a base, so it neutralises the acid. Nature has its own chemistry lab!","The ant injects formic acid, which is what makes the bite sting so painfully. Baking soda (sodium hydrogencarbonate) is a base, so it neutralises the acid. Nature has its own chemistry lab!",True
+S01,Aarav Sharma,7,UT-2,Maths,Q1,4,4,,"(a) (ii) 6
+(b) (iii) 3
+(c) (ii) 7
+(d) (ii) 5","(a) (ii) 6
+(b) (iii) 3
+(c) (ii) 7
+(d) (ii) 5",True
+S01,Aarav Sharma,7,UT-2,Maths,Q2,2,2,,"(a) 6
+(b) 13","(a) 6
+(b) 13",True
+S01,Aarav Sharma,7,UT-2,Maths,Q3,2,2,,"2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 14/2
+x = 7","2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 14/2
+x = 7",True
+S01,Aarav Sharma,7,UT-2,Maths,Q4,2,2,,"Arranging in ascending order: 5, 7, 9, 12, 20
+Median = middle value = 9","Arranging in ascending order: 5, 7, 9, 12, 20
+Median = middle value = 9",True
+S01,Aarav Sharma,7,UT-2,Maths,Q5,3,3,,"Sum of marks = 40 + 35 + 50 + 45 + 30 = 200
+Mean = 200/5 = 40
+Mean marks = 40","Sum of marks = 40 + 35 + 50 + 45 + 30 = 200
+Mean = 200/5 = 40
+Mean marks = 40",True
+S01,Aarav Sharma,7,UT-2,Maths,Q6,2.5,3,check not written,"4(m + 3) = 20
+m + 3 = 20/4
+m + 3 = 5
+m = 5 - 3
+m = 2","4(m + 3) = 20
+m + 3 = 20/4
+m + 3 = 5
+m = 5 - 3
+m = 2",True
+S01,Aarav Sharma,7,UT-2,Maths,Q7,4,4,,"Let Rahul's age be x years.
+Father's age = 3x + 5
+3x + 5 = 41
+3x = 41 - 5
+3x = 36
+x = 12
+Rahul is 12 years old.","Let Rahul's age be x years.
+Father's age = 3x + 5
+3x + 5 = 41
+3x = 41 - 5
+3x = 36
+x = 12
+Rahul is 12 years old.",True
+S02,Priya Nair,7,UT-2,Maths,Q1,3,4,careless MCQ,"(a) ii
+(b) iii
+(c) ii
+(d) [[i]]","(a) ii
+(b) iii
+(c) ii
+(d) i",True
+S02,Priya Nair,7,UT-2,Maths,Q2,1,2,careless subtraction,"(a) 6
+(b) [[11]]","(a) 6
+(b) 11",True
+S02,Priya Nair,7,UT-2,Maths,Q3,2,2,,"2x = 14
+x = 7","2x = 14
+x = 7",True
+S02,Priya Nair,7,UT-2,Maths,Q4,2,2,,"5, 7, 9, 12, 20
+median = 9","5, 7, 9, 12, 20
+median = 9",True
+S02,Priya Nair,7,UT-2,Maths,Q5,1.5,3,addition slip,"Sum = [[190]]
+Mean = 190/5 = 38","Sum = 190
+Mean = 190/5 = 38",True
+S02,Priya Nair,7,UT-2,Maths,Q6,2,3,check not written,"m + 3 = 5
+m = 2","m + 3 = 5
+m = 2",True
+S02,Priya Nair,7,UT-2,Maths,Q7,3.5,4,'let' and final statement missing,"3x + 5 = 41
+3x = 36
+x = 12","3x + 5 = 41
+3x = 36
+x = 12",True
+S03,Rohan Verma,7,UT-2,Maths,Q1,3,4,mode,"(a) ii
+(b) [[i]]
+(c) ii
+(d) ii","(a) ii
+(b) i
+(c) ii
+(d) ii",True
+S03,Rohan Verma,7,UT-2,Maths,Q2,2,2,,"(a) 6
+(b) 13","(a) 6
+(b) 13",True
+S03,Rohan Verma,7,UT-2,Maths,Q3,0.5,2,transposition sign error,"2x = 11 [[- 3]]
+2x = 8
+x = 4","2x = 11 - 3
+2x = 8
+x = 4",True
+S03,Rohan Verma,7,UT-2,Maths,Q4,1,2,data not arranged,median is middle number = 9,median is middle number = 9,True
+S03,Rohan Verma,7,UT-2,Maths,Q5,3,3,,"40 + 35 + 50 + 45 + 30 = 200
+mean = 200 / 5 = 40 marks","40 + 35 + 50 + 45 + 30 = 200
+mean = 200 / 5 = 40 marks",True
+S03,Rohan Verma,7,UT-2,Maths,Q6,0.5,3,bracket not expanded correctly,"[[4m + 3]] = 20
+4m = 17
+m = 17/4","4m + 3 = 20
+4m = 17
+m = 17/4",True
+S03,Rohan Verma,7,UT-2,Maths,Q7,3,4,equation not formed,"41 - 5 = 36
+36 / 3 = 12
+Rahul is 12 years","41 - 5 = 36
+36 / 3 = 12
+Rahul is 12 years",True
+S04,Ananya Iyer,7,UT-2,Maths,Q1,3,4,sign when transposing,"(a) (ii) 6
+(b) (iii) 3
+(c) [[(iii) -7]]
+(d) (ii) 5","(a) (ii) 6
+(b) (iii) 3
+(c) (iii) -7
+(d) (ii) 5",True
+S04,Ananya Iyer,7,UT-2,Maths,Q2,2,2,,"(a) 6
+(b) 13","(a) 6
+(b) 13",True
+S04,Ananya Iyer,7,UT-2,Maths,Q3,0.5,2,transposition sign error,"2x - 3 = 11
+2x = 11 [[- 3]]
+2x = 8
+x = 4","2x - 3 = 11
+2x = 11 - 3
+2x = 8
+x = 4",True
+S04,Ananya Iyer,7,UT-2,Maths,Q4,2,2,,"Arranging the data in ascending order: 5, 7, 9, 12, 20
+The median is the middle value, which is 9.","Arranging the data in ascending order: 5, 7, 9, 12, 20
+The median is the middle value, which is 9.",True
+S04,Ananya Iyer,7,UT-2,Maths,Q5,3,3,,"Sum of marks = 40 + 35 + 50 + 45 + 30 = 200
+Number of students = 5
+Mean = 200 / 5 = 40 marks","Sum of marks = 40 + 35 + 50 + 45 + 30 = 200
+Number of students = 5
+Mean = 200 / 5 = 40 marks",True
+S04,Ananya Iyer,7,UT-2,Maths,Q6,0.5,3,transposition sign error,"4(m + 3) = 20
+4m + 12 = 20
+4m = 20 [[+ 12]]
+4m = 32
+m = 8","4(m + 3) = 20
+4m + 12 = 20
+4m = 20 + 12
+4m = 32
+m = 8",True
+S04,Ananya Iyer,7,UT-2,Maths,Q7,1,4,transposition sign error; answer not sensible,"Let Rahul's age be x.
+3x + 5 = 41
+3x = 41 [[+ 5]]
+3x = 46
+x = 46/3 = 15 1/3
+Rahul is 15 1/3 years old.","Let Rahul's age be x.
+3x + 5 = 41
+3x = 41 + 5
+3x = 46
+x = 46/3 = 15 1/3
+Rahul is 15 1/3 years old.",True
+S05,Kabir Singh,7,UT-2,Maths,Q1,3,4,median,"(a) ii
+(b) iii
+(c) ii
+(d) [[i]]","(a) ii
+(b) iii
+(c) ii
+(d) i",True
+S05,Kabir Singh,7,UT-2,Maths,Q2,1,2,range: wrote highest value,"(a) 6
+(b) [[15]]","(a) 6
+(b) 15",True
+S05,Kabir Singh,7,UT-2,Maths,Q3,1,2,no working,x = 7,x = 7,True
+S05,Kabir Singh,7,UT-2,Maths,Q4,1,2,no working,9,9,True
+S05,Kabir Singh,7,UT-2,Maths,Q5,1,3,did not divide by 5,40 + 35 + 50 + 45 + 30 = 200,40 + 35 + 50 + 45 + 30 = 200,True
+S05,Kabir Singh,7,UT-2,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-2,Maths,Q7,0,4,not attempted,,,False
+S06,Meera Joshi,7,UT-2,Maths,Q1,4,4,,"(a) (ii) 6
+(b) (iii) 3
+(c) (ii) 7
+(d) (ii) 5","(a) (ii) 6
+(b) (iii) 3
+(c) (ii) 7
+(d) (ii) 5",True
+S06,Meera Joshi,7,UT-2,Maths,Q2,1,2,"range: used first value, not lowest","(a) 6
+(b) [[15 - 4 = 11]]","(a) 6
+(b) 15 - 4 = 11",True
+S06,Meera Joshi,7,UT-2,Maths,Q3,2,2,,"2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 7","2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 7",True
+S06,Meera Joshi,7,UT-2,Maths,Q4,1,2,data not arranged,Median = 9,Median = 9,True
+S06,Meera Joshi,7,UT-2,Maths,Q5,3,3,,"Mean = Sum of observations / Number of observations
+= (40 + 35 + 50 + 45 + 30) / 5
+= 200 / 5
+= 40","Mean = Sum of observations / Number of observations
+= (40 + 35 + 50 + 45 + 30) / 5
+= 200 / 5
+= 40",True
+S06,Meera Joshi,7,UT-2,Maths,Q6,3,3,,"4(m + 3) = 20
+m + 3 = 5
+m = 2
+Check: LHS = 4(2 + 3) = 4 x 5 = 20 = RHS","4(m + 3) = 20
+m + 3 = 5
+m = 2
+Check: LHS = 4(2 + 3) = 4 x 5 = 20 = RHS",True
+S06,Meera Joshi,7,UT-2,Maths,Q7,0,4,word problem: wrong equation,[[41 x 3 + 5 = 128]],41 x 3 + 5 = 128,True
+S07,Arjun Reddy,7,UT-2,Maths,Q1,4,4,,"ii, iii, ii, ~~iii~~ ii","ii, iii, ii, iii ii",True
+S07,Arjun Reddy,7,UT-2,Maths,Q2,2,2,,"6, 13","6, 13",True
+S07,Arjun Reddy,7,UT-2,Maths,Q3,1,2,no working,x = 7,x = 7,True
+S07,Arjun Reddy,7,UT-2,Maths,Q4,1,2,no working,9,9,True
+S07,Arjun Reddy,7,UT-2,Maths,Q5,2,3,sum not shown,200/5 = 40,200/5 = 40,True
+S07,Arjun Reddy,7,UT-2,Maths,Q6,1,3,no working; no check,m = 2,m = 2,True
+S07,Arjun Reddy,7,UT-2,Maths,Q7,1,4,incomplete - ran out of time,3x+5 = 41,3x+5 = 41,True
+S08,Sneha Patil,7,UT-2,Maths,Q1,3,4,mode,"(a) (ii) 6
+(b) [[(i) 5]]
+(c) (ii) 7
+(d) (ii) 5","(a) (ii) 6
+(b) (i) 5
+(c) (ii) 7
+(d) (ii) 5",True
+S08,Sneha Patil,7,UT-2,Maths,Q2,2,2,,"(a) 6
+(b) 13","(a) 6
+(b) 13",True
+S08,Sneha Patil,7,UT-2,Maths,Q3,2,2,,"2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 14 ÷ 2
+x = 7","2x - 3 = 11
+2x = 11 + 3
+2x = 14
+x = 14 ÷ 2
+x = 7",True
+S08,Sneha Patil,7,UT-2,Maths,Q4,2,2,,"Ascending order: 5, 7, 9, 12, 20
+Number of values = 5 (odd)
+Median = 3rd value = 9","Ascending order: 5, 7, 9, 12, 20
+Number of values = 5 (odd)
+Median = 3rd value = 9",True
+S08,Sneha Patil,7,UT-2,Maths,Q5,2,3,addition slip,"Sum = 40 + 35 + 50 + 45 + 30
+= [[210]]
+Mean = 210 ÷ 5 = 42","Sum = 40 + 35 + 50 + 45 + 30
+= 210
+Mean = 210 ÷ 5 = 42",True
+S08,Sneha Patil,7,UT-2,Maths,Q6,3,3,,"4(m + 3) = 20
+4m + 12 = 20
+4m = 20 - 12
+4m = 8
+m = 2
+Check: 4(2 + 3) = 4 x 5 = 20","4(m + 3) = 20
+4m + 12 = 20
+4m = 20 - 12
+4m = 8
+m = 2
+Check: 4(2 + 3) = 4 x 5 = 20",True
+S08,Sneha Patil,7,UT-2,Maths,Q7,2.5,4,final steps not written - ran out of time,"Let Rahul's age = x years
+Father's age = 3x + 5
+3x + 5 = 41
+3x = 36","Let Rahul's age = x years
+Father's age = 3x + 5
+3x + 5 = 41
+3x = 36",True
+S09,Vihaan Gupta,7,UT-2,Maths,Q1,2,4,mode; mixed up operations,"(a) ii
+(b) [[i]]
+(c) [[i]]
+(d) ii","(a) ii
+(b) i
+(c) i
+(d) ii",True
+S09,Vihaan Gupta,7,UT-2,Maths,Q2,0,2,added instead of dividing; added instead of finding range,"(a) [[15]]
+(b) [[37]]","(a) 15
+(b) 37",True
+S09,Vihaan Gupta,7,UT-2,Maths,Q3,0,2,transposition; incomplete,2x = [[8]],2x = 8,True
+S09,Vihaan Gupta,7,UT-2,Maths,Q4,0,2,took first value,[[12]],12,True
+S09,Vihaan Gupta,7,UT-2,Maths,Q5,1,3,did not divide,40 + 35 + 50 + 45 + 30 = 200,40 + 35 + 50 + 45 + 30 = 200,True
+S09,Vihaan Gupta,7,UT-2,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-2,Maths,Q7,0,4,wrong operation,41 + 5 = [[46]],41 + 5 = 46,True
+S10,Ishita Banerjee,7,UT-2,Maths,Q1,3,4,mode confused with mean,"(a) (ii) 6
+(b) [[(iv) 4]]
+(c) (ii) 7
+(d) (ii) 5","(a) (ii) 6
+(b) (iv) 4
+(c) (ii) 7
+(d) (ii) 5",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q2,2,2,,"(a) 6
+(b) 13","(a) 6
+(b) 13",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q3,0.5,2,transposition sign error,"To find x, we first move -3 to the other side.
+2x = 11 [[- 3]]
+2x = 8, so x = 4","To find x, we first move -3 to the other side.
+2x = 11 - 3
+2x = 8, so x = 4",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q4,2,2,,"First we must arrange the numbers in order: 5, 7, 9, 12, 20.
+The middle number is the median, so the median is 9.","First we must arrange the numbers in order: 5, 7, 9, 12, 20.
+The middle number is the median, so the median is 9.",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q5,3,3,,"Mean is the average, which tells us how the class performed overall.
+Sum = 40 + 35 + 50 + 45 + 30 = 200
+Mean = 200 ÷ 5 = 40 marks
+So on average each student scored 40 marks.","Mean is the average, which tells us how the class performed overall.
+Sum = 40 + 35 + 50 + 45 + 30 = 200
+Mean = 200 ÷ 5 = 40 marks
+So on average each student scored 40 marks.",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q6,2.5,3,check not written,"4(m + 3) = 20
+Dividing both sides by 4, m + 3 = 5
+Therefore m = 2","4(m + 3) = 20
+Dividing both sides by 4, m + 3 = 5
+Therefore m = 2",True
+S10,Ishita Banerjee,7,UT-2,Maths,Q7,4,4,,"Let Rahul's age be x years.
+Three times his age is 3x, and five more is 3x + 5.
+3x + 5 = 41
+3x = 36
+x = 12
+Rahul is 12 years old, which means his father was 29 when Rahul was born!","Let Rahul's age be x years.
+Three times his age is 3x, and five more is 3x + 5.
+3x + 5 = 41
+3x = 36
+x = 12
+Rahul is 12 years old, which means his father was 29 when Rahul was born!",True

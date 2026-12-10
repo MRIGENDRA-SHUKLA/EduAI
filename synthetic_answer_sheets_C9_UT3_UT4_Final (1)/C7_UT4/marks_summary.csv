@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,UT-4,English,20,20,2,"Excellent, as always."
+S02,Priya Nair,7,UT-4,English,16.0,20,1,Good. Your message needs a date and time.
+S03,Rohan Verma,7,UT-4,English,16.0,20,2,Well done! Spellings are much better. Keep going.
+S04,Ananya Iyer,7,UT-4,English,20,20,2,"Excellent message, crisp and complete."
+S05,Kabir Singh,7,UT-4,English,8.5,20,1,Better than before! Learn the message format.
+S06,Meera Joshi,7,UT-4,English,17.5,20,2,Good grammar. Answer the second part of Q6.
+S07,Arjun Reddy,7,UT-4,English,16.0,20,1,"Good, and you finished! Keep it up."
+S08,Sneha Patil,7,UT-4,English,17.0,20,2,Good message! Revise subject-verb agreement.
+S09,Vihaan Gupta,7,UT-4,English,6.0,20,1,Good try. Practise writing full sentences.
+S10,Ishita Banerjee,7,UT-4,English,18.5,20,2,"Good, but a message must be brief!"
+S01,Aarav Sharma,7,UT-4,Science,20,20,2,Excellent!
+S02,Priya Nair,7,UT-4,Science,16.0,20,1,Good. Explain the AMBULANCE reason fully.
+S03,Rohan Verma,7,UT-4,Science,16.0,20,1,Good answers! Write in proper sentences.
+S04,Ananya Iyer,7,UT-4,Science,19,20,2,Very good. Revise the cell symbol.
+S05,Kabir Singh,7,UT-4,Science,6.5,20,1,Learn the answers properly. Good attempt.
+S06,Meera Joshi,7,UT-4,Science,13,20,2,Good definitions. Q5 and Q7 need reasons.
+S07,Arjun Reddy,7,UT-4,Science,17.0,20,1,Good knowledge. Complete sentences please.
+S08,Sneha Patil,7,UT-4,Science,19,20,2,"Very good science, Sneha!"
+S09,Vihaan Gupta,7,UT-4,Science,3,20,1,Good try in MCQs. Write more next time.
+S10,Ishita Banerjee,7,UT-4,Science,18,20,2,Good. Finish Q7 before writing extra facts.
+S01,Aarav Sharma,7,UT-4,Maths,20,20,1,Excellent!
+S02,Priya Nair,7,UT-4,Maths,17.0,20,1,Good. Units! cm vs cm².
+S03,Rohan Verma,7,UT-4,Maths,16.0,20,1,"Good. Remember: area = cm², perimeter = cm."
+S04,Ananya Iyer,7,UT-4,Maths,17,20,2,Very good in mensuration. Signs in rational numbers need care.
+S05,Kabir Singh,7,UT-4,Maths,5.5,20,1,Good try in Q6! Learn formulas of area.
+S06,Meera Joshi,7,UT-4,Maths,13.5,20,1,Formulas are strong. Think about what the wire's length means in Q7.
+S07,Arjun Reddy,7,UT-4,Maths,14.5,20,1,"Answers right, steps missing. You finished, well done!"
+S08,Sneha Patil,7,UT-4,Maths,19,20,2,"Neat and correct. Well done, Sneha!"
+S09,Vihaan Gupta,7,UT-4,Maths,2.5,20,1,Learn formulas with me. Good that you tried Q6.
+S10,Ishita Banerjee,7,UT-4,Maths,19,20,1,Very good. Watch the sign in standard form.

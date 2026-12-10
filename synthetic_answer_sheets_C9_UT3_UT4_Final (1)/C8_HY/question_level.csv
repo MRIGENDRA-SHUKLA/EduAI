@@ -1,0 +1,1617 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,8,Half-Yearly,English,Q1,6,6,,"(a) He was losing his memory and often forgot to take his medicines.
+(b) An old mobile phone, a small speaker and parts from a broken toy car.
+(c) It lit up and played a recorded message in her voice reminding him to take his medicine.
+(d) A message was sent to her mother's phone.
+(e) It won the first prize at the state science fair.
+(f) She hopes to make the box cheap enough for every family that needs one.","(a) He was losing his memory and often forgot to take his medicines.
+(b) An old mobile phone, a small speaker and parts from a broken toy car.
+(c) It lit up and played a recorded message in her voice reminding him to take his medicine.
+(d) A message was sent to her mother's phone.
+(e) It won the first prize at the state science fair.
+(f) She hopes to make the box cheap enough for every family that needs one.",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q3,4,4,,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q4,4,4,,"(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking","(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+The Science Club is organising an Inter-School Science Exhibition on 25th September 2025 from 9 a.m. to 1 p.m. in the school hall. Students of Classes VI to VIII who wish to display models may register with the undersigned by 18th September.
+ABC
+Secretary, Science Club","SAMPLE PUBLIC SCHOOL
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+The Science Club is organising an Inter-School Science Exhibition on 25th September 2025 from 9 a.m. to 1 p.m. in the school hall. Students of Classes VI to VIII who wish to display models may register with the undersigned by 18th September.
+ABC
+Secretary, Science Club",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q6,6,6,,"Examination Hall
+ABC School
+10 September 2025
+
+The Principal
+Sample Public School
+New Delhi
+
+Subject: Request for better sports facilities
+
+Respected Ma'am,
+I am writing on behalf of the students of Class VIII to request better sports facilities in our school. At present, our playground has only one football goalpost, the basketball court has broken nets, and there is not enough equipment for all students during games periods. Many of us are interested in athletics and table tennis, but there is no coach or table.
+I kindly request you to repair the courts, buy more equipment and, if possible, appoint a coach for athletics. Better facilities will help us stay fit and perform well in inter-school competitions.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VIII A","Examination Hall
+ABC School
+10 September 2025
+
+The Principal
+Sample Public School
+New Delhi
+
+Subject: Request for better sports facilities
+
+Respected Ma'am,
+I am writing on behalf of the students of Class VIII to request better sports facilities in our school. At present, our playground has only one football goalpost, the basketball court has broken nets, and there is not enough equipment for all students during games periods. Many of us are interested in athletics and table tennis, but there is no coach or table.
+I kindly request you to repair the courts, buy more equipment and, if possible, appoint a coach for athletics. Better facilities will help us stay fit and perform well in inter-school competitions.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VIII A",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q7,3,3,,"Behrman was an old painter of over sixty who had failed in his art. He always talked about painting a masterpiece but never did. He looked rough and drank a lot, but he was very protective of Sue and Johnsy. In the end he showed his true greatness by painting the last leaf on a stormy night to save Johnsy, sacrificing his own life.","Behrman was an old painter of over sixty who had failed in his art. He always talked about painting a masterpiece but never did. He looked rough and drank a lot, but he was very protective of Sue and Johnsy. In the end he showed his true greatness by painting the last leaf on a stormy night to save Johnsy, sacrificing his own life.",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q8,3,3,,"Alan Trevor told Hughie that the 'beggar' was actually Baron Hausberg, one of the richest men in Europe. Hughie was horrified and embarrassed. He felt he had made a complete fool of himself by giving a sovereign to a millionaire.","Alan Trevor told Hughie that the 'beggar' was actually Baron Hausberg, one of the richest men in Europe. Hughie was horrified and embarrassed. He felt he had made a complete fool of himself by giving a sovereign to a millionaire.",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q9,3,3,,"Mathilde and her husband were invited to a grand ball at the Ministry. She had no jewellery and felt she would look poor among the rich women. So she borrowed a diamond necklace from her rich friend, Madame Forestier.","Mathilde and her husband were invited to a grand ball at the Ministry. She had no jewellery and felt she would look poor among the rich women. So she borrowed a diamond necklace from her rich friend, Madame Forestier.",True
+S01,Aarav Sharma,8,Half-Yearly,English,Q10,5,5,,"After losing the necklace, Mathilde and her husband searched everywhere but could not find it. They bought a similar diamond necklace for thirty-six thousand francs, using their savings and borrowing money from moneylenders. For ten years they lived in poverty. Mathilde did all the heavy housework herself and her husband worked extra hours. She grew old and lost her beauty. Finally, when she met Madame Forestier and told her the truth, she learnt that the original necklace was fake and worth only five hundred francs.","After losing the necklace, Mathilde and her husband searched everywhere but could not find it. They bought a similar diamond necklace for thirty-six thousand francs, using their savings and borrowing money from moneylenders. For ten years they lived in poverty. Mathilde did all the heavy housework herself and her husband worked extra hours. She grew old and lost her beauty. Finally, when she met Madame Forestier and told her the truth, she learnt that the original necklace was fake and worth only five hundred francs.",True
+S02,Priya Nair,8,Half-Yearly,English,Q1,5.5,6,(e) incomplete,"(a) He forgot his medicines.
+(b) Old phone, speaker, toy car parts.
+(c) Played a message.
+(d) Message sent to mother.
+(e) First prize.
+(f) Make it cheap for everyone.","(a) He forgot his medicines.
+(b) Old phone, speaker, toy car parts.
+(c) Played a message.
+(d) Message sent to mother.
+(e) First prize.
+(f) Make it cheap for everyone.",True
+S02,Priya Nair,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S02,Priya Nair,8,Half-Yearly,English,Q3,3,4,negative imperative: not to,"(a) He said that he was going to the market.
+(b) The teacher told us [[don't]] make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us don't make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S02,Priya Nair,8,Half-Yearly,English,Q4,3,4,present perfect continuous with 'since',"(a) [[am living]]
+(b) will cancel
+(c) should
+(d) was cooking","(a) am living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S02,Priya Nair,8,Half-Yearly,English,Q5,3,4,school name missing; time and last date missing,"NOTICE
+10 Sept 2025
+Science Exhibition
+There will be an inter-school science exhibition on 25 September in school hall. Register with me.
+Priya
+Secretary","NOTICE
+10 Sept 2025
+Science Exhibition
+There will be an inter-school science exhibition on 25 September in school hall. Register with me.
+Priya
+Secretary",True
+S02,Priya Nair,8,Half-Yearly,English,Q6,3.5,6,sender's address missing; below word limit,"The Principal
+Sample Public School
+Kochi
+
+10 September 2025
+
+Subject: Sports facilities
+
+Respected Sir,
+We need better sports facilities. Our playground is small and we have very few balls and bats. Please buy more equipment and repair the basketball court.
+
+Thank you
+Yours obediently
+Priya","The Principal
+Sample Public School
+Kochi
+
+10 September 2025
+
+Subject: Sports facilities
+
+Respected Sir,
+We need better sports facilities. Our playground is small and we have very few balls and bats. Please buy more equipment and repair the basketball court.
+
+Thank you
+Yours obediently
+Priya",True
+S02,Priya Nair,8,Half-Yearly,English,Q7,2,3,character traits not developed,Behrman was an old painter who never made a masterpiece. He painted the last leaf and died.,Behrman was an old painter who never made a masterpiece. He painted the last leaf and died.,True
+S02,Priya Nair,8,Half-Yearly,English,Q8,2.5,3,brief,"Beggar was Baron Hausberg, a millionaire. Hughie was embarrassed.","Beggar was Baron Hausberg, a millionaire. Hughie was embarrassed.",True
+S02,Priya Nair,8,Half-Yearly,English,Q9,3,3,,She was going to a party and had no jewels. She borrowed from Madame Forestier.,She was going to a party and had no jewels. She borrowed from Madame Forestier.,True
+S02,Priya Nair,8,Half-Yearly,English,Q10,3.5,5,below word limit; value of fake necklace missing,"They bought a new necklace for 36,000 francs. They worked hard for 10 years to repay. Mathilde became old. The real necklace was fake.","They bought a new necklace for 36,000 francs. They worked hard for 10 years to repay. Mathilde became old. The real necklace was fake.",True
+S03,Rohan Verma,8,Half-Yearly,English,Q1,6,6,no capital letters,"(a) he was forgetting things and did not take his medicines
+(b) she used an old mobile phone and a speaker and toy car parts
+(c) it lighted up and said dadu it is time for your medicine
+(d) a message went to her mother
+(e) first prize at the state science fair
+(f) she wants to make it cheap for all families","(a) he was forgetting things and did not take his medicines
+(b) she used an old mobile phone and a speaker and toy car parts
+(c) it lighted up and said dadu it is time for your medicine
+(d) a message went to her mother
+(e) first prize at the state science fair
+(f) she wants to make it cheap for all families",True
+S03,Rohan Verma,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S03,Rohan Verma,8,Half-Yearly,English,Q3,2,4,tense in reported speech; present perfect passive,"(a) he said that he [[is]] going to the market
+(b) the teacher told us not to make a noise
+(c) a delicious meal was cooked by the chef
+(d) my bag [[is]] stolen","(a) he said that he is going to the market
+(b) the teacher told us not to make a noise
+(c) a delicious meal was cooked by the chef
+(d) my bag is stolen",True
+S03,Rohan Verma,8,Half-Yearly,English,Q4,2,4,present perfect continuous; past continuous,"(a) [[live]]
+(b) will cancel
+(c) should
+(d) [[cooked]]","(a) live
+(b) will cancel
+(c) should
+(d) cooked",True
+S03,Rohan Verma,8,Half-Yearly,English,Q5,2.5,4,spelling; no capital letters; time missing,"sample public school
+notice
+10 september 2025
+science [[exibition]]
+all students are told that there is a science exhibition on 25 september in the hall and those who want to make models give names to me
+Rohan
+secretary science club","sample public school
+notice
+10 september 2025
+science exibition
+all students are told that there is a science exhibition on 25 september in the hall and those who want to make models give names to me
+Rohan
+secretary science club",True
+S03,Rohan Verma,8,Half-Yearly,English,Q6,3.5,6,sender's address missing; run-on sentence; no capital letters,"The Principal
+Sample Public School
+Lucknow
+
+10 september 2025
+
+subject - better sports facilities
+
+respected sir
+i am writing to tell you that our school needs better sports things because the football ground is full of stones and the cricket bats are broken and there is no net in the basketball court and many students get hurt. please give us new things and also a coach for football so that our school team can win matches.
+
+thanking you
+yours obediently
+Rohan","The Principal
+Sample Public School
+Lucknow
+
+10 september 2025
+
+subject - better sports facilities
+
+respected sir
+i am writing to tell you that our school needs better sports things because the football ground is full of stones and the cricket bats are broken and there is no net in the basketball court and many students get hurt. please give us new things and also a coach for football so that our school team can win matches.
+
+thanking you
+yours obediently
+Rohan",True
+S03,Rohan Verma,8,Half-Yearly,English,Q7,2.5,3,run-on sentence,behrman was an old painter and he drank a lot and he always said he will make a masterpiece. he was rude but he was kind from inside and he saved johnsy,behrman was an old painter and he drank a lot and he always said he will make a masterpiece. he was rude but he was kind from inside and he saved johnsy,True
+S03,Rohan Verma,8,Half-Yearly,English,Q8,2.5,3,spelling,he told hughie that the beggar was a rich [[baran]] and hughie felt very [[embarased]],he told hughie that the beggar was a rich baran and hughie felt very embarased,True
+S03,Rohan Verma,8,Half-Yearly,English,Q9,3,3,,she wanted to look rich at the party so she borrowed a necklace from her friend madame forestier,she wanted to look rich at the party so she borrowed a necklace from her friend madame forestier,True
+S03,Rohan Verma,8,Half-Yearly,English,Q10,3.5,5,run-on sentence; price details missing,they bought a new necklace which was very costly and they took loan and then they worked very hard for ten years and mathilde became old and ugly. then she met her friend and her friend told her that the necklace was fake,they bought a new necklace which was very costly and they took loan and then they worked very hard for ten years and mathilde became old and ugly. then she met her friend and her friend told her that the necklace was fake,True
+S04,Ananya Iyer,8,Half-Yearly,English,Q1,6,6,,"(a) He had begun losing his memory and often forgot his medicines.
+(b) An old mobile phone, a small speaker and parts of a broken toy car.
+(c) It lit up and played Tenzin's recorded voice reminding him to take his medicine.
+(d) A message was sent to her mother's phone.
+(e) First prize at the state science fair.
+(f) To make it affordable for every family that needs one.","(a) He had begun losing his memory and often forgot his medicines.
+(b) An old mobile phone, a small speaker and parts of a broken toy car.
+(c) It lit up and played Tenzin's recorded voice reminding him to take his medicine.
+(d) A message was sent to her mother's phone.
+(e) First prize at the state science fair.
+(f) To make it affordable for every family that needs one.",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q3,4,4,,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q4,4,4,,"(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking","(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+The Science Club will host an Inter-School Science Exhibition on 25 September 2025, 9 a.m.-1 p.m., in the Multipurpose Hall. Students of Classes VI-VIII wishing to exhibit working models may register with the undersigned by 18 September.
+ABC
+Secretary, Science Club","SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+The Science Club will host an Inter-School Science Exhibition on 25 September 2025, 9 a.m.-1 p.m., in the Multipurpose Hall. Students of Classes VI-VIII wishing to exhibit working models may register with the undersigned by 18 September.
+ABC
+Secretary, Science Club",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q6,6,6,,"14, Gandhi Nagar
+Adyar, Chennai
+10 September 2025
+
+The Principal
+Sample Public School
+Chennai
+
+Subject: Request for improved sports facilities
+
+Respected Sir,
+I write on behalf of the students of Class VIII to bring to your notice the poor state of our sports facilities. The basketball court has cracked flooring, there is only one set of cricket gear for the whole school, and the girls' kho-kho and throwball teams have no proper practice area. Several talented students are unable to train for inter-school events.
+We humbly request you to repair the court, purchase additional equipment and allot a separate practice area. A trained coach for athletics would also be a great help. Such facilities would encourage fitness, teamwork and school pride.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VIII A","14, Gandhi Nagar
+Adyar, Chennai
+10 September 2025
+
+The Principal
+Sample Public School
+Chennai
+
+Subject: Request for improved sports facilities
+
+Respected Sir,
+I write on behalf of the students of Class VIII to bring to your notice the poor state of our sports facilities. The basketball court has cracked flooring, there is only one set of cricket gear for the whole school, and the girls' kho-kho and throwball teams have no proper practice area. Several talented students are unable to train for inter-school events.
+We humbly request you to repair the court, purchase additional equipment and allot a separate practice area. A trained coach for athletics would also be a great help. Such facilities would encourage fitness, teamwork and school pride.
+
+Thanking you,
+Yours obediently,
+ABC
+Class VIII A",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q7,3,3,,"Behrman was a sixty-year-old painter who had failed in his art for forty years, though he always spoke of the masterpiece he would one day paint. He appeared gruff, drank heavily and mocked others' weaknesses, yet he saw himself as a protector of the two young artists. His final act, painting the leaf on a freezing night, revealed a heart of great tenderness and self-sacrifice.","Behrman was a sixty-year-old painter who had failed in his art for forty years, though he always spoke of the masterpiece he would one day paint. He appeared gruff, drank heavily and mocked others' weaknesses, yet he saw himself as a protector of the two young artists. His final act, painting the leaf on a freezing night, revealed a heart of great tenderness and self-sacrifice.",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q8,3,3,,"Alan revealed that the old 'beggar' was Baron Hausberg, one of the wealthiest men in Europe, who had simply wanted his portrait painted as a beggar. Hughie was mortified. He felt he had made an utter fool of himself and imagined the Baron laughing at him.","Alan revealed that the old 'beggar' was Baron Hausberg, one of the wealthiest men in Europe, who had simply wanted his portrait painted as a beggar. Hughie was mortified. He felt he had made an utter fool of himself and imagined the Baron laughing at him.",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q9,3,3,,"Mathilde received an invitation to a ball at the Ministry. Although her husband bought her a new dress, she was miserable because she had no jewels and feared looking poor among wealthy women. On his suggestion, she borrowed a diamond necklace from her rich school friend, Madame Forestier.","Mathilde received an invitation to a ball at the Ministry. Although her husband bought her a new dress, she was miserable because she had no jewels and feared looking poor among wealthy women. On his suggestion, she borrowed a diamond necklace from her rich school friend, Madame Forestier.",True
+S04,Ananya Iyer,8,Half-Yearly,English,Q10,4.5,5,slightly over word limit,"When Mathilde discovered the necklace was missing, she and her husband searched in vain. They bought an identical one for thirty-six thousand francs, using his inheritance and borrowing heavily. For ten long years they lived in a tiny attic; Mathilde scrubbed floors and bargained at the market, while her husband worked late into the night. Hardship stole her beauty. When she finally met Madame Forestier again, the friend revealed that the original necklace had been fake, worth at most five hundred francs.","When Mathilde discovered the necklace was missing, she and her husband searched in vain. They bought an identical one for thirty-six thousand francs, using his inheritance and borrowing heavily. For ten long years they lived in a tiny attic; Mathilde scrubbed floors and bargained at the market, while her husband worked late into the night. Hardship stole her beauty. When she finally met Madame Forestier again, the friend revealed that the original necklace had been fake, worth at most five hundred francs.",True
+S05,Kabir Singh,8,Half-Yearly,English,Q1,3.5,6,incomplete answers; blank,"(a) He [[is forgetting]] medicine.
+(b) phone
+(c) message
+(d) mother
+(e) first prize
+(f)","(a) He is forgetting medicine.
+(b) phone
+(c) message
+(d) mother
+(e) first prize
+(f)",True
+S05,Kabir Singh,8,Half-Yearly,English,Q2,1,2,blank,"(a) invention
+(b)","(a) invention
+(b)",True
+S05,Kabir Singh,8,Half-Yearly,English,Q3,0.5,4,tense; blanks,"(a) He said he [[is]] going to market.
+(b)
+(c) A delicious meal [[is cooked]] by the chef.
+(d)","(a) He said he is going to market.
+(b)
+(c) A delicious meal is cooked by the chef.
+(d)",True
+S05,Kabir Singh,8,Half-Yearly,English,Q4,2,4,verb forms,"(a) [[living]]
+(b) will cancel
+(c) should
+(d) [[cooking]]","(a) living
+(b) will cancel
+(c) should
+(d) cooking",True
+S05,Kabir Singh,8,Half-Yearly,English,Q5,1.5,4,format incomplete; details missing,"NOTICE
+Science exhibition [[is there]] on 25 September. Come.
+Kabir","NOTICE
+Science exhibition is there on 25 September. Come.
+Kabir",True
+S05,Kabir Singh,8,Half-Yearly,English,Q6,2,6,format incomplete; Hindi-influenced structure; below word limit,"To Principal
+Sir
+Our school [[is having]] small ground. Please give bat and ball. [[Do one thing]], make new court.
+Kabir","To Principal
+Sir
+Our school is having small ground. Please give bat and ball. Do one thing, make new court.
+Kabir",True
+S05,Kabir Singh,8,Half-Yearly,English,Q7,0.5,3,incomplete,Behrman [[is]] old painter.,Behrman is old painter.,True
+S05,Kabir Singh,8,Half-Yearly,English,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,8,Half-Yearly,English,Q9,1,3,incomplete,She [[is going]] to party.,She is going to party.,True
+S05,Kabir Singh,8,Half-Yearly,English,Q10,1,5,incomplete; tense,Necklace [[is lost]]. She [[is working]] hard.,Necklace is lost. She is working hard.,True
+S06,Meera Joshi,8,Half-Yearly,English,Q1,6,6,,"(a) Tenzin's grandfather began to lose his memory.
+(b) She used an old mobile phone, a small speaker and parts from a broken toy car.
+(c) Every morning and evening the box lit up and played a recorded message.
+(d) It sent a message to her mother's phone.
+(e) It won the first prize at the state science fair.
+(f) She hopes to make the box cheap enough for every family that needs one.","(a) Tenzin's grandfather began to lose his memory.
+(b) She used an old mobile phone, a small speaker and parts from a broken toy car.
+(c) Every morning and evening the box lit up and played a recorded message.
+(d) It sent a message to her mother's phone.
+(e) It won the first prize at the state science fair.
+(f) She hopes to make the box cheap enough for every family that needs one.",True
+S06,Meera Joshi,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S06,Meera Joshi,8,Half-Yearly,English,Q3,4,4,,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S06,Meera Joshi,8,Half-Yearly,English,Q4,4,4,,"(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking","(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S06,Meera Joshi,8,Half-Yearly,English,Q5,3,4,"date, time, venue of event missing","SAMPLE PUBLIC SCHOOL
+NOTICE
+10th September, 2025
+SCIENCE EXHIBITION
+This is to inform all the students that a Science Exhibition will be held in our school. Interested students may give their names to the undersigned.
+ABC
+Secretary, Science Club","SAMPLE PUBLIC SCHOOL
+NOTICE
+10th September, 2025
+SCIENCE EXHIBITION
+This is to inform all the students that a Science Exhibition will be held in our school. Interested students may give their names to the undersigned.
+ABC
+Secretary, Science Club",True
+S06,Meera Joshi,8,Half-Yearly,English,Q6,3.5,6,general content; specific problems and requests missing,"Examination Hall
+ABC City
+10th September, 2025
+
+The Principal
+Sample Public School
+Indore
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+[[Most respectfully, I beg to state that sports are very important for the all-round development of children. A healthy mind lives in a healthy body. Games teach us discipline and team spirit.]] Therefore, I request you to provide better sports facilities in our school.
+
+Thanking you,
+Yours obediently,
+ABC","Examination Hall
+ABC City
+10th September, 2025
+
+The Principal
+Sample Public School
+Indore
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+Most respectfully, I beg to state that sports are very important for the all-round development of children. A healthy mind lives in a healthy body. Games teach us discipline and team spirit. Therefore, I request you to provide better sports facilities in our school.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S06,Meera Joshi,8,Half-Yearly,English,Q7,1,3,"narrated events, did not describe character",[[Behrman painted the last leaf on the wall on the night of the storm. Johnsy saw the leaf and wanted to live.]],Behrman painted the last leaf on the wall on the night of the storm. Johnsy saw the leaf and wanted to live.,True
+S06,Meera Joshi,8,Half-Yearly,English,Q8,1.5,3,Hughie's reaction not described,"Alan Trevor told Hughie that the beggar was Baron Hausberg, one of the richest men in Europe.","Alan Trevor told Hughie that the beggar was Baron Hausberg, one of the richest men in Europe.",True
+S06,Meera Joshi,8,Half-Yearly,English,Q9,3,3,,Mathilde was invited to a ball. She had no jewels. She borrowed a diamond necklace from Madame Forestier.,Mathilde was invited to a ball. She had no jewels. She borrowed a diamond necklace from Madame Forestier.,True
+S06,Meera Joshi,8,Half-Yearly,English,Q10,3.5,5,below word limit; effects on Mathilde not described,"Mathilde and her husband bought a new necklace for thirty-six thousand francs. They had to work hard for ten years to pay back the money. At the end, Madame Forestier told her that the necklace was false.","Mathilde and her husband bought a new necklace for thirty-six thousand francs. They had to work hard for ten years to pay back the money. At the end, Madame Forestier told her that the necklace was false.",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q1,5.5,6,abbreviations,"(a) memory loss, forgot medicines
+(b) old phone, speaker, toy car parts
+(c) lit up + played voice message
+(d) msg to mom's phone
+(e) 1st prize, state science fair
+(f) make it cheap for all families","(a) memory loss, forgot medicines
+(b) old phone, speaker, toy car parts
+(c) lit up + played voice message
+(d) msg to mom's phone
+(e) 1st prize, state science fair
+(f) make it cheap for all families",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q2,2,2,,(a) invention (b) cheap,(a) invention (b) cheap,True
+S07,Arjun Reddy,8,Half-Yearly,English,Q3,4,4,,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q4,4,4,,(a) have been living (b) will cancel (c) should (d) was cooking,(a) have been living (b) will cancel (c) should (d) was cooking,True
+S07,Arjun Reddy,8,Half-Yearly,English,Q5,2.5,4,date of notice missing; abbreviations,"SPS
+NOTICE
+SCIENCE ~~EXHI~~ EXHIBITION
+25 Sep, 9am, school hall. Register with me by 18 Sep.
+Arjun, Sec. Sci Club","SPS
+NOTICE
+SCIENCE EXHI EXHIBITION
+25 Sep, 9am, school hall. Register with me by 18 Sep.
+Arjun, Sec. Sci Club",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q6,3.5,6,abbreviations; below word limit,"45, MG Road
+Hyderabad
+10.9.25
+
+The Principal
+SPS
+
+Sub: Better sports facilities
+
+Sir,
+Our ground has stones, nets are torn and we have only 2 footballs. ~~Many~~ Several students want to play but can't. Please repair the court, buy equipment and get a football coach.
+
+Yours ~~obed~~ obediently
+ABC","45, MG Road
+Hyderabad
+10.9.25
+
+The Principal
+SPS
+
+Sub: Better sports facilities
+
+Sir,
+Our ground has stones, nets are torn and we have only 2 footballs. Many Several students want to play but can't. Please repair the court, buy equipment and get a football coach.
+
+Yours obed obediently
+ABC",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q7,2,3,not in sentences,"old failed painter, drank, rough, but kind, saved Johnsy","old failed painter, drank, rough, but kind, saved Johnsy",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q8,2.5,3,not in sentences,"beggar = Baron Hausberg, millionaire. Hughie felt ~~stup~~ foolish","beggar = Baron Hausberg, millionaire. Hughie felt stup foolish",True
+S07,Arjun Reddy,8,Half-Yearly,English,Q9,0,3,not attempted - ran out of time,,,False
+S07,Arjun Reddy,8,Half-Yearly,English,Q10,0,5,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,Half-Yearly,English,Q1,6,6,,"(a) He was losing his memory and forgot to take medicines.
+(b) Old mobile phone, small speaker and parts of broken toy car.
+(c) It lit up and played a message in her voice.
+(d) A message was sent to her mother's phone.
+(e) First prize at state science fair.
+(f) She wants to make it cheap for every family.","(a) He was losing his memory and forgot to take medicines.
+(b) Old mobile phone, small speaker and parts of broken toy car.
+(c) It lit up and played a message in her voice.
+(d) A message was sent to her mother's phone.
+(e) First prize at state science fair.
+(f) She wants to make it cheap for every family.",True
+S08,Sneha Patil,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S08,Sneha Patil,8,Half-Yearly,English,Q3,3,4,present perfect passive: has been,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag [[was]] stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag was stolen.",True
+S08,Sneha Patil,8,Half-Yearly,English,Q4,4,4,,"(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking","(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S08,Sneha Patil,8,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+All students are informed that an Inter-School Science Exhibition will be held on 25 September 2025 from 9 a.m. in the school auditorium. Students who want to participate should give their names to the undersigned by 18 September.
+ABC
+Secretary, Science Club","SAMPLE PUBLIC SCHOOL
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+All students are informed that an Inter-School Science Exhibition will be held on 25 September 2025 from 9 a.m. in the school auditorium. Students who want to participate should give their names to the undersigned by 18 September.
+ABC
+Secretary, Science Club",True
+S08,Sneha Patil,8,Half-Yearly,English,Q6,5,6,subject-verb agreement,"22, Shivaji Nagar
+Pune
+10 September 2025
+
+The Principal
+Sample Public School
+Pune
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+I am a student of Class VIII A. I want to bring to your notice that our school needs better sports facilities. The playground is uneven and many students [[gets]] hurt. We have only few badminton rackets and no table tennis table. There is also no coach for kabaddi, though many students are interested.
+I request you to level the playground, buy more equipment and appoint a coach. This will help students stay healthy and win competitions.
+
+Thanking you,
+Yours obediently,
+ABC","22, Shivaji Nagar
+Pune
+10 September 2025
+
+The Principal
+Sample Public School
+Pune
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+I am a student of Class VIII A. I want to bring to your notice that our school needs better sports facilities. The playground is uneven and many students gets hurt. We have only few badminton rackets and no table tennis table. There is also no coach for kabaddi, though many students are interested.
+I request you to level the playground, buy more equipment and appoint a coach. This will help students stay healthy and win competitions.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S08,Sneha Patil,8,Half-Yearly,English,Q7,2.5,3,tense,"Behrman was an old painter who [[fail]] in his life. He always talked about painting a masterpiece. He drank a lot and looked rough, but he cared for Sue and Johnsy. He painted the last leaf in a storm and saved Johnsy's life but he died.","Behrman was an old painter who fail in his life. He always talked about painting a masterpiece. He drank a lot and looked rough, but he cared for Sue and Johnsy. He painted the last leaf in a storm and saved Johnsy's life but he died.",True
+S08,Sneha Patil,8,Half-Yearly,English,Q8,3,3,,"Alan told Hughie that the beggar was Baron Hausberg, a very rich man. Hughie felt very embarrassed and foolish.","Alan told Hughie that the beggar was Baron Hausberg, a very rich man. Hughie felt very embarrassed and foolish.",True
+S08,Sneha Patil,8,Half-Yearly,English,Q9,3,3,tense,Mathilde was invited to a ball at the Ministry. She had no jewellery so she felt she [[will]] look poor. She borrowed a diamond necklace from her friend Madame Forestier.,Mathilde was invited to a ball at the Ministry. She had no jewellery so she felt she will look poor. She borrowed a diamond necklace from her friend Madame Forestier.,True
+S08,Sneha Patil,8,Half-Yearly,English,Q10,3,5,incomplete - ran out of time,"Mathilde lost the necklace after the ball. She and her husband bought a new one for 36,000 francs. They borrowed money and worked hard for ten years. Mathilde did all housework and became old and rough. One day she met Madame Forestier and told her the truth. Madame Forestier","Mathilde lost the necklace after the ball. She and her husband bought a new one for 36,000 francs. They borrowed money and worked hard for ten years. Mathilde did all housework and became old and rough. One day she met Madame Forestier and told her the truth. Madame Forestier",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q1,2.5,6,incomplete; blanks,"(a) he forgot
+(b) phone
+(c)
+(d)
+(e) first prize
+(f)","(a) he forgot
+(b) phone
+(c)
+(d)
+(e) first prize
+(f)",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q2,1,2,blank,"(a)
+(b) cheap","(a)
+(b) cheap",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q3,0,4,tense; blanks,"(a) he said he [[is]] going
+(b)
+(c)
+(d)","(a) he said he is going
+(b)
+(c)
+(d)",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q4,2,4,blanks,"(a)
+(b) will cancel
+(c) should
+(d)","(a)
+(b) will cancel
+(c) should
+(d)",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q5,0.5,4,spelling; no format,"notice
+science [[exibishun]] on 25","notice
+science exibishun on 25",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q6,1,6,format incomplete; far below word limit,"to principal
+sir we want [[balls]] and [[bats]]
+vihaan","to principal
+sir we want balls and bats
+vihaan",True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,English,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,English,Q9,0.5,3,b/d reversal; incomplete,she [[borrowb]] necklace,she borrowb necklace,True
+S09,Vihaan Gupta,8,Half-Yearly,English,Q10,0,5,not attempted,,,False
+S10,Ishita Banerjee,8,Half-Yearly,English,Q1,6,6,,"(a) He was gradually losing his memory and kept forgetting his medicines.
+(b) An old mobile phone, a tiny speaker and the innards of a broken toy car.
+(c) It glowed and played her recorded voice: 'Dadu, it is time for your medicine.'
+(d) It sent an alert to her mother's phone.
+(e) First prize at the state science fair.
+(f) To make it affordable for every family that needs it.","(a) He was gradually losing his memory and kept forgetting his medicines.
+(b) An old mobile phone, a tiny speaker and the innards of a broken toy car.
+(c) It glowed and played her recorded voice: 'Dadu, it is time for your medicine.'
+(d) It sent an alert to her mother's phone.
+(e) First prize at the state science fair.
+(f) To make it affordable for every family that needs it.",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q2,2,2,,"(a) invention
+(b) cheap","(a) invention
+(b) cheap",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q3,4,4,,"(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.","(a) He said that he was going to the market.
+(b) The teacher told us not to make a noise.
+(c) A delicious meal was cooked by the chef.
+(d) My bag has been stolen.",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q4,4,4,,"(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking","(a) have been living
+(b) will cancel
+(c) should
+(d) was cooking",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q5,3,4,over word limit; unnecessary detail,"SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+Calling all young scientists! Our school will host an Inter-School Science Exhibition on 25 September 2025, 9 a.m. to 1 p.m., in the auditorium. [[Last year, our team's model of a solar-powered irrigation pump won accolades, so let us aim even higher this time!]] Register with the undersigned by 18 September.
+ABC
+Secretary, Science Club","SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+10 September 2025
+INTER-SCHOOL SCIENCE EXHIBITION
+Calling all young scientists! Our school will host an Inter-School Science Exhibition on 25 September 2025, 9 a.m. to 1 p.m., in the auditorium. Last year, our team's model of a solar-powered irrigation pump won accolades, so let us aim even higher this time! Register with the undersigned by 18 September.
+ABC
+Secretary, Science Club",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q6,4.5,6,over word limit; digression,"7B, Lake Gardens
+Kolkata
+10 September 2025
+
+The Principal
+Sample Public School
+Kolkata
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+With due respect, I wish to highlight the inadequate sports facilities in our school. The football field becomes a swamp during the monsoon, the badminton court has no proper lighting, and our equipment is worn out. [[Sports are not just games; as the famous saying goes, the Battle of Waterloo was won on the playing fields of Eton! Countries like Australia invest heavily in school sports, which is why they win so many Olympic medals.]] I request you to install drainage in the field, provide lighting, purchase new equipment and appoint coaches.
+
+Thanking you,
+Yours obediently,
+ABC","7B, Lake Gardens
+Kolkata
+10 September 2025
+
+The Principal
+Sample Public School
+Kolkata
+
+Subject: Request for better sports facilities
+
+Respected Madam,
+With due respect, I wish to highlight the inadequate sports facilities in our school. The football field becomes a swamp during the monsoon, the badminton court has no proper lighting, and our equipment is worn out. Sports are not just games; as the famous saying goes, the Battle of Waterloo was won on the playing fields of Eton! Countries like Australia invest heavily in school sports, which is why they win so many Olympic medals. I request you to install drainage in the field, provide lighting, purchase new equipment and appoint coaches.
+
+Thanking you,
+Yours obediently,
+ABC",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q7,3,3,,"Old Behrman was a gnarled, sixty-year-old artist with a Michelangelo beard, who had wielded the brush for forty years without success. He was cantankerous and drank excessively, yet he regarded himself as the fierce guardian of the two young artists upstairs. His ultimate sacrifice, painting the leaf in a freezing storm, proved that beneath his rough exterior lay a heart of gold.","Old Behrman was a gnarled, sixty-year-old artist with a Michelangelo beard, who had wielded the brush for forty years without success. He was cantankerous and drank excessively, yet he regarded himself as the fierce guardian of the two young artists upstairs. His ultimate sacrifice, painting the leaf in a freezing storm, proved that beneath his rough exterior lay a heart of gold.",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q8,3,3,,"Alan revealed that the 'beggar' was none other than Baron Hausberg, one of the richest men in Europe, who could buy all of London tomorrow! Hughie was mortified and turned red; he felt like an utter fool for offering a sovereign to a millionaire.","Alan revealed that the 'beggar' was none other than Baron Hausberg, one of the richest men in Europe, who could buy all of London tomorrow! Hughie was mortified and turned red; he felt like an utter fool for offering a sovereign to a millionaire.",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q9,3,3,,"Mathilde, invited to a glittering ball at the Ministry, was distraught because she had no jewels to complement her new gown and feared she would look impoverished. Hence she borrowed a dazzling diamond necklace from her affluent friend, Madame Forestier.","Mathilde, invited to a glittering ball at the Ministry, was distraught because she had no jewels to complement her new gown and feared she would look impoverished. Hence she borrowed a dazzling diamond necklace from her affluent friend, Madame Forestier.",True
+S10,Ishita Banerjee,8,Half-Yearly,English,Q10,3,5,incomplete - ran out of time,"Losing the necklace plunged Mathilde into ten years of misery. She and her husband bought a replacement for thirty-six thousand francs, mortgaging their future to moneylenders. They moved to a garret; Mathilde scrubbed pots, carried water and haggled with grocers, while her husband did copying work at night. Her beauty faded and her hands grew rough. Then one Sunday on the Champs-Élysées she met Madame Forestier, who","Losing the necklace plunged Mathilde into ten years of misery. She and her husband bought a replacement for thirty-six thousand francs, mortgaging their future to moneylenders. They moved to a garret; Mathilde scrubbed pots, carried water and haggled with grocers, while her husband did copying work at night. Her beauty faded and her hands grew rough. Then one Sunday on the Champs-Élysées she met Madame Forestier, who",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q1,6,6,,"(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone","(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q2,4,4,,"(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q3,3,3,,"Water is a conductor of electricity, so using it on electrical fires can cause electric shock to the person.
+Oil is lighter than water and floats on it. So the oil keeps burning on top of the water and the fire spreads.","Water is a conductor of electricity, so using it on electrical fires can cause electric shock to the person.
+Oil is lighter than water and floats on it. So the oil keeps burning on top of the water and the fire spreads.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible resources are present in limited quantity and can be used up by human activities. Examples: coal, petroleum.
+Inexhaustible resources are present in unlimited quantity and will not be used up. Examples: sunlight, air.","Exhaustible resources are present in limited quantity and can be used up by human activities. Examples: coal, petroleum.
+Inexhaustible resources are present in unlimited quantity and will not be used up. Examples: sunlight, air.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q5,3,3,,"1. They cause diseases in humans such as cholera, typhoid and malaria.
+2. They cause diseases in plants, like rust of wheat, and in animals, like anthrax.
+3. Some microorganisms spoil food and cause food poisoning.","1. They cause diseases in humans such as cholera, typhoid and malaria.
+2. They cause diseases in plants, like rust of wheat, and in animals, like anthrax.
+3. Some microorganisms spoil food and cause food poisoning.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q6,3,3,,"1. It should be readily available and cheap.
+2. It should have a high calorific value.
+3. It should burn easily without leaving residue or causing pollution.","1. It should be readily available and cheap.
+2. It should have a high calorific value.
+3. It should burn easily without leaving residue or causing pollution.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q7,3,3,,"(a) Aluminium is malleable, so it can be beaten into thin foils.
+(b) Copper is ductile and a good conductor of electricity.
+(c) Metals are good conductors of heat.","(a) Aluminium is malleable, so it can be beaten into thin foils.
+(b) Copper is ductile and a good conductor of electricity.
+(c) Metals are good conductors of heat.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q8,3,3,,"Irrigation is the supply of water to crops at regular intervals.
+1. Sprinkler system: Water flows through pipes and sprinkles over crops like rain. It is useful on uneven and sandy land.
+2. Drip system: Water falls drop by drop directly near the roots. It saves water.","Irrigation is the supply of water to crops at regular intervals.
+1. Sprinkler system: Water flows through pipes and sprinkles over crops like rain. It is useful on uneven and sandy land.
+2. Drip system: Water falls drop by drop directly near the roots. It saves water.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q9,6,6,,"A candle flame has three zones:
+1. Innermost zone: dark zone of unburnt wax vapours. It is the least hot.
+2. Middle zone: luminous yellow zone where partial combustion takes place. It is moderately hot.
+3. Outermost zone: non-luminous blue zone where complete combustion takes place. It is the hottest.
+A goldsmith uses the outermost zone of the flame to melt gold and silver because it is the hottest part.","A candle flame has three zones:
+1. Innermost zone: dark zone of unburnt wax vapours. It is the least hot.
+2. Middle zone: luminous yellow zone where partial combustion takes place. It is moderately hot.
+3. Outermost zone: non-luminous blue zone where complete combustion takes place. It is the hottest.
+A goldsmith uses the outermost zone of the flame to melt gold and silver because it is the hottest part.",True
+S01,Aarav Sharma,8,Half-Yearly,Science,Q10,6,6,,"1. LPG - fuel for cooking
+2. Petrol - fuel for cars and motorcycles
+3. Kerosene - fuel for stoves and jet planes
+4. Diesel - fuel for trucks and generators
+5. Paraffin wax - making candles and Vaseline
+6. Bitumen - surfacing roads","1. LPG - fuel for cooking
+2. Petrol - fuel for cars and motorcycles
+3. Kerosene - fuel for stoves and jet planes
+4. Diesel - fuel for trucks and generators
+5. Paraffin wax - making candles and Vaseline
+6. Bitumen - surfacing roads",True
+S02,Priya Nair,8,Half-Yearly,Science,Q1,6,6,,"(a) iii
+(b) iii
+(c) ii
+(d) ii
+(e) ii
+(f) iii","(a) iii
+(b) iii
+(c) ii
+(d) ii
+(e) ii
+(f) iii",True
+S02,Priya Nair,8,Half-Yearly,Science,Q2,3,4,Edward Jenner,"(a) ignition temperature
+(b) black gold
+(c) [[Louis Pasteur]]
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Louis Pasteur
+(d) bromine",True
+S02,Priya Nair,8,Half-Yearly,Science,Q3,2,3,consequences not explained,Water conducts electricity. Oil floats on water.,Water conducts electricity. Oil floats on water.,True
+S02,Priya Nair,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible - limited, coal, petroleum.
+Inexhaustible - unlimited, sunlight, air.","Exhaustible - limited, coal, petroleum.
+Inexhaustible - unlimited, sunlight, air.",True
+S02,Priya Nair,8,Half-Yearly,Science,Q5,2,3,no examples,"Diseases, food spoilage, plant diseases.","Diseases, food spoilage, plant diseases.",True
+S02,Priya Nair,8,Half-Yearly,Science,Q6,3,3,,"Cheap, available, high calorific value.","Cheap, available, high calorific value.",True
+S02,Priya Nair,8,Half-Yearly,Science,Q7,2.5,3,(b) ductility not mentioned,"(a) malleable
+(b) good conductor
+(c) conduct heat","(a) malleable
+(b) good conductor
+(c) conduct heat",True
+S02,Priya Nair,8,Half-Yearly,Science,Q8,2,3,methods not described,Supply of water to crops. Sprinkler and drip.,Supply of water to crops. Sprinkler and drip.,True
+S02,Priya Nair,8,Half-Yearly,Science,Q9,4,6,zones not explained,"Innermost - dark, middle - yellow, outermost - blue, hottest. Goldsmith uses outermost.","Innermost - dark, middle - yellow, outermost - blue, hottest. Goldsmith uses outermost.",True
+S02,Priya Nair,8,Half-Yearly,Science,Q10,5,6,only five products,"LPG - cooking, petrol - cars, diesel - trucks, kerosene - stove, wax - candles","LPG - cooking, petrol - cars, diesel - trucks, kerosene - stove, wax - candles",True
+S03,Rohan Verma,8,Half-Yearly,Science,Q1,4,6,malaria is caused by protozoa; outermost zone is hottest,"(a) iii
+(b) [[i]]
+(c) ii
+(d) ii
+(e) ii
+(f) [[ii]]","(a) iii
+(b) i
+(c) ii
+(d) ii
+(e) ii
+(f) ii",True
+S03,Rohan Verma,8,Half-Yearly,Science,Q2,3.5,4,spelling,"(a) ignition temperature
+(b) black gold
+(c) [[edward jenar]]
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) edward jenar
+(d) bromine",True
+S03,Rohan Verma,8,Half-Yearly,Science,Q3,2.5,3,run-on sentence,because water carries electricity and we will get a shock and oil comes on top of water and burns more,because water carries electricity and we will get a shock and oil comes on top of water and burns more,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q4,3,3,,exhaustible are things which can finish like coal and petrol and inexhaustible are things which never finish like sun and air,exhaustible are things which can finish like coal and petrol and inexhaustible are things which never finish like sun and air,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q5,2.5,3,plant disease example missing,they give diseases like cholera and they spoil food and they give diseases to plants,they give diseases like cholera and they spoil food and they give diseases to plants,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q6,2.5,3,spelling,it should be cheap and easily [[availible]] and it should not make smoke,it should be cheap and easily availible and it should not make smoke,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q7,2.5,3,scientific terms missing,"(a) because it can be made thin
+(b) because it carries electricity
+(c) because metal gets hot fast","(a) because it can be made thin
+(b) because it carries electricity
+(c) because metal gets hot fast",True
+S03,Rohan Verma,8,Half-Yearly,Science,Q8,3,3,,irrigation is giving water to crops. sprinkler system sprays water like rain and drip system gives water drop by drop to roots,irrigation is giving water to crops. sprinkler system sprays water like rain and drip system gives water drop by drop to roots,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q9,5,6,combustion type not mentioned,there are three zones. the inner zone is black and it has wax gas. the middle zone is yellow and it is bright. the outer zone is blue and it is the hottest. the goldsmith uses the blue zone because it is the hottest,there are three zones. the inner zone is black and it has wax gas. the middle zone is yellow and it is bright. the outer zone is blue and it is the hottest. the goldsmith uses the blue zone because it is the hottest,True
+S03,Rohan Verma,8,Half-Yearly,Science,Q10,5,6,coal tar is from coal; bitumen is from petroleum,"petrol for bikes, diesel for trucks, kerosene for stove, LPG for cooking, wax for candles, [[coal tar]] for roads","petrol for bikes, diesel for trucks, kerosene for stove, LPG for cooking, wax for candles, coal tar for roads",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q1,6,6,,"(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone","(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q2,4,4,,"(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q3,3,3,,"Water conducts electricity, so the person putting out the fire could receive a fatal shock. Oil, being lighter than water, floats on top and continues burning, so water only spreads the fire further.","Water conducts electricity, so the person putting out the fire could receive a fatal shock. Oil, being lighter than water, floats on top and continues burning, so water only spreads the fire further.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible resources exist in limited amounts and may be depleted, e.g. coal, natural gas. Inexhaustible resources are unlimited, e.g. solar energy, wind.","Exhaustible resources exist in limited amounts and may be depleted, e.g. coal, natural gas. Inexhaustible resources are unlimited, e.g. solar energy, wind.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q5,3,3,,"Microorganisms cause diseases in humans, such as tuberculosis and malaria. They also cause diseases in crops, like citrus canker, reducing yield. Moreover, certain fungi and bacteria spoil food and produce toxins that cause food poisoning.","Microorganisms cause diseases in humans, such as tuberculosis and malaria. They also cause diseases in crops, like citrus canker, reducing yield. Moreover, certain fungi and bacteria spoil food and produce toxins that cause food poisoning.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q6,3,3,,"An ideal fuel should be cheap and easily available, should have a high calorific value and should burn without producing harmful gases or residue.","An ideal fuel should be cheap and easily available, should have a high calorific value and should burn without producing harmful gases or residue.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q7,3,3,,"(a) Aluminium is highly malleable and can be rolled into thin foils.
+(b) Copper is ductile and an excellent conductor of electricity.
+(c) Metals are good conductors of heat, so they transfer heat to water quickly.","(a) Aluminium is highly malleable and can be rolled into thin foils.
+(b) Copper is ductile and an excellent conductor of electricity.
+(c) Metals are good conductors of heat, so they transfer heat to water quickly.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q8,3,3,,"Irrigation is the artificial supply of water to crops at intervals. In the sprinkler system, rotating nozzles spray water over crops like rainfall, ideal for uneven land. In drip irrigation, water is delivered drop by drop at the base of each plant, minimising wastage.","Irrigation is the artificial supply of water to crops at intervals. In the sprinkler system, rotating nozzles spray water over crops like rainfall, ideal for uneven land. In drip irrigation, water is delivered drop by drop at the base of each plant, minimising wastage.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q9,6,6,,"The innermost zone is dark and contains unburnt wax vapour; it is the least hot. The middle zone is luminous and yellow, where partial combustion occurs. The outermost zone is non-luminous and blue, where complete combustion takes place; it is the hottest. Goldsmiths blow through a metal pipe onto the outermost zone because its high temperature melts gold quickly.","The innermost zone is dark and contains unburnt wax vapour; it is the least hot. The middle zone is luminous and yellow, where partial combustion occurs. The outermost zone is non-luminous and blue, where complete combustion takes place; it is the hottest. Goldsmiths blow through a metal pipe onto the outermost zone because its high temperature melts gold quickly.",True
+S04,Ananya Iyer,8,Half-Yearly,Science,Q10,6,6,,"1. LPG - domestic cooking fuel
+2. Petrol - fuel for cars
+3. Diesel - fuel for buses and generators
+4. Kerosene - fuel for stoves and aircraft
+5. Lubricating oil - reduces friction in machines
+6. Paraffin wax - candles and ointments","1. LPG - domestic cooking fuel
+2. Petrol - fuel for cars
+3. Diesel - fuel for buses and generators
+4. Kerosene - fuel for stoves and aircraft
+5. Lubricating oil - reduces friction in machines
+6. Paraffin wax - candles and ointments",True
+S05,Kabir Singh,8,Half-Yearly,Science,Q1,3,6,MCQ errors,"(a) [[i]]
+(b) iii
+(c) ii
+(d) [[i]]
+(e) [[i]]
+(f) iii","(a) i
+(b) iii
+(c) ii
+(d) i
+(e) i
+(f) iii",True
+S05,Kabir Singh,8,Half-Yearly,Science,Q2,1,4,blanks,"(a)
+(b) black gold
+(c)
+(d)","(a)
+(b) black gold
+(c)
+(d)",True
+S05,Kabir Singh,8,Half-Yearly,Science,Q3,1,3,oil part missing; grammar,Water and electricity is [[giving]] shock.,Water and electricity is giving shock.,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q4,1,3,definitions missing; grammar,Coal [[is finishing]]. Sun [[is not finishing]].,Coal is finishing. Sun is not finishing.,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q5,0.5,3,incomplete,Diseases,Diseases,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q6,0.5,3,only one point,Cheap,Cheap,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q7,0.5,3,incomplete,(b) Copper [[is giving]] current.,(b) Copper is giving current.,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q8,1,3,methods missing,Giving water to crops.,Giving water to crops.,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q9,1.5,6,incomplete,Three zones. Blue is hot.,Three zones. Blue is hot.,True
+S05,Kabir Singh,8,Half-Yearly,Science,Q10,3,6,only three products,"Petrol - bike
+Diesel - truck
+LPG - cooking","Petrol - bike
+Diesel - truck
+LPG - cooking",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q1,6,6,,"(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone","(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q2,4,4,,"(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q3,0,3,"explained why water is used, not why it should not be",[[Water is the most common fire extinguisher. It cools the combustible material so that its temperature is brought below its ignition temperature.]],Water is the most common fire extinguisher. It cools the combustible material so that its temperature is brought below its ignition temperature.,True
+S06,Meera Joshi,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible natural resources: The amount of these resources in nature is limited. They can be exhausted by human activities. Examples: forests, coal.
+Inexhaustible natural resources: These resources are present in unlimited quantity in nature. Examples: sunlight, air.","Exhaustible natural resources: The amount of these resources in nature is limited. They can be exhausted by human activities. Examples: forests, coal.
+Inexhaustible natural resources: These resources are present in unlimited quantity in nature. Examples: sunlight, air.",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q5,2,3,examples missing,"Microorganisms cause diseases in human beings, plants and animals. Some microorganisms spoil food, clothing and leather.","Microorganisms cause diseases in human beings, plants and animals. Some microorganisms spoil food, clothing and leather.",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q6,3,3,,"An ideal fuel is cheap, readily available, burns easily in air at a moderate rate, produces a large amount of heat and does not leave behind any undesirable substances.","An ideal fuel is cheap, readily available, burns easily in air at a moderate rate, produces a large amount of heat and does not leave behind any undesirable substances.",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q7,2,3,reasons not linked to the uses,"(a) Metals are malleable.
+(b) Metals are ductile.
+(c) Metals are good conductors.","(a) Metals are malleable.
+(b) Metals are ductile.
+(c) Metals are good conductors.",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q8,2,3,methods not described,The supply of water to crops at regular intervals is called irrigation. Modern methods: sprinkler system and drip system.,The supply of water to crops at regular intervals is called irrigation. Modern methods: sprinkler system and drip system.,True
+S06,Meera Joshi,8,Half-Yearly,Science,Q9,4.5,6,goldsmith part not answered,"Dark zone (innermost): unburnt wax vapours, least hot.
+Luminous zone (middle): moderately hot, partial combustion.
+Non-luminous zone (outermost): hottest part, complete combustion.","Dark zone (innermost): unburnt wax vapours, least hot.
+Luminous zone (middle): moderately hot, partial combustion.
+Non-luminous zone (outermost): hottest part, complete combustion.",True
+S06,Meera Joshi,8,Half-Yearly,Science,Q10,6,6,,"Petroleum gas in liquid form (LPG) - fuel for home and industry.
+Petrol - motor fuel, aviation fuel.
+Kerosene - fuel for stoves, lamps and jet aircraft.
+Diesel - fuel for heavy motor vehicles, electric generators.
+Lubricating oil - lubrication.
+Paraffin wax - ointments, candles, vaseline.","Petroleum gas in liquid form (LPG) - fuel for home and industry.
+Petrol - motor fuel, aviation fuel.
+Kerosene - fuel for stoves, lamps and jet aircraft.
+Diesel - fuel for heavy motor vehicles, electric generators.
+Lubricating oil - lubrication.
+Paraffin wax - ointments, candles, vaseline.",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q1,6,6,,(a) iii (b) iii (c) ii (d) ii (e) ii (f) iii,(a) iii (b) iii (c) ii (d) ii (e) ii (f) iii,True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q2,4,4,,(a) ignition temp (b) black gold (c) Jenner (d) bromine,(a) ignition temp (b) black gold (c) Jenner (d) bromine,True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q3,3,3,,"water conducts elec - shock
+oil floats on water, keeps burning","water conducts elec - shock
+oil floats on water, keeps burning",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q4,3,3,,"exhaustible - limited, coal, ~~gas~~ petroleum
+inexhaustible - unlimited, sun, air","exhaustible - limited, coal, gas petroleum
+inexhaustible - unlimited, sun, air",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q5,3,3,,"diseases (cholera), plant diseases (rust), food spoil","diseases (cholera), plant diseases (rust), food spoil",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q6,3,3,,"cheap, available, high CV, no pollution","cheap, available, high CV, no pollution",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q7,3,3,,(a) malleable (b) ductile + conductor (c) conduct heat,(a) malleable (b) ductile + conductor (c) conduct heat,True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q8,3,3,,water supply to crops. sprinkler - like rain. drip - ~~dro~~ drops at roots,water supply to crops. sprinkler - like rain. drip - dro drops at roots,True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q9,1,6,incomplete - ran out of time,"inner - dark, wax vapour","inner - dark, wax vapour",True
+S07,Arjun Reddy,8,Half-Yearly,Science,Q10,0,6,not attempted - ran out of time,,,False
+S08,Sneha Patil,8,Half-Yearly,Science,Q1,6,6,,"(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone","(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q2,4,4,,"(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q3,3,3,,Water is a good conductor of electricity so person can get electric shock. Oil is lighter than water so it floats on top and keeps burning.,Water is a good conductor of electricity so person can get electric shock. Oil is lighter than water so it floats on top and keeps burning.,True
+S08,Sneha Patil,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible resources are limited and can finish. Examples: coal, petroleum.
+Inexhaustible resources are unlimited. Examples: sunlight, air.","Exhaustible resources are limited and can finish. Examples: coal, petroleum.
+Inexhaustible resources are unlimited. Examples: sunlight, air.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q5,3,3,,"1. They cause diseases in humans like typhoid.
+2. They cause diseases in plants like rust of wheat.
+3. They spoil food.","1. They cause diseases in humans like typhoid.
+2. They cause diseases in plants like rust of wheat.
+3. They spoil food.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q6,3,3,,"1. Cheap and easily available.
+2. High calorific value.
+3. Does not cause pollution.","1. Cheap and easily available.
+2. High calorific value.
+3. Does not cause pollution.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q7,3,3,,"(a) Aluminium is malleable.
+(b) Copper is ductile and good conductor of electricity.
+(c) Metals are good conductors of heat.","(a) Aluminium is malleable.
+(b) Copper is ductile and good conductor of electricity.
+(c) Metals are good conductors of heat.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q8,3,3,,"Supply of water to crops at different intervals is called irrigation.
+Sprinkler: water is sprinkled on crops like rain.
+Drip: water falls drop by drop near roots.","Supply of water to crops at different intervals is called irrigation.
+Sprinkler: water is sprinkled on crops like rain.
+Drip: water falls drop by drop near roots.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q9,6,6,,"1. Innermost zone - dark, has unburnt wax vapour, least hot.
+2. Middle zone - yellow and bright, partial combustion.
+3. Outermost zone - blue, complete combustion, hottest.
+Goldsmith uses outermost zone because it is hottest.","1. Innermost zone - dark, has unburnt wax vapour, least hot.
+2. Middle zone - yellow and bright, partial combustion.
+3. Outermost zone - blue, complete combustion, hottest.
+Goldsmith uses outermost zone because it is hottest.",True
+S08,Sneha Patil,8,Half-Yearly,Science,Q10,4,6,incomplete - ran out of time,"1. LPG - cooking
+2. Petrol - cars
+3. Diesel - trucks
+4. Kerosene - stoves
+5. Paraffin wax -","1. LPG - cooking
+2. Petrol - cars
+3. Diesel - trucks
+4. Kerosene - stoves
+5. Paraffin wax -",True
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) iii
+(c) ii
+(d) [[i]]
+(e) [[iv]]
+(f) [[i]]","(a) i
+(b) iii
+(c) ii
+(d) i
+(e) iv
+(f) i",True
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q2,0.5,4,spelling; blanks,"(a)
+(b) [[blak]] gold
+(c)
+(d)","(a)
+(b) blak gold
+(c)
+(d)",True
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q3,0.5,3,spelling; incomplete,water [[shok]],water shok,True
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q8,1,3,incomplete,water to crops,water to crops,True
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Science,Q10,1,6,incomplete,petrol - bike,petrol - bike,True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q1,6,6,,"(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone","(a) (iii) wheat
+(b) (iii) protozoa
+(c) (ii) cotton
+(d) (ii) gold
+(e) (ii) coke
+(f) (iii) outermost zone",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q2,4,4,,"(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine","(a) ignition temperature
+(b) black gold
+(c) Edward Jenner
+(d) bromine",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q3,3,3,,"Water conducts electricity, so pouring it on an electrical fire could electrocute the firefighter. Oil is lighter than water and floats on it, so the burning oil spreads across the water's surface. Fire extinguishers using carbon dioxide are best for both.","Water conducts electricity, so pouring it on an electrical fire could electrocute the firefighter. Oil is lighter than water and floats on it, so the burning oil spreads across the water's surface. Fire extinguishers using carbon dioxide are best for both.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q4,3,3,,"Exhaustible resources, like coal and petroleum, are limited and will one day run out. Inexhaustible resources, like sunlight and wind, are practically endless. [[India's solar parks in Rajasthan are among the largest in the world.]]","Exhaustible resources, like coal and petroleum, are limited and will one day run out. Inexhaustible resources, like sunlight and wind, are practically endless. India's solar parks in Rajasthan are among the largest in the world.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q5,3,3,,"Microorganisms are not always friendly! They cause human diseases like malaria and tuberculosis, plant diseases like rust of wheat, and spoil our food, causing food poisoning. [[The 1918 flu killed more people than the First World War.]]","Microorganisms are not always friendly! They cause human diseases like malaria and tuberculosis, plant diseases like rust of wheat, and spoil our food, causing food poisoning. The 1918 flu killed more people than the First World War.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q6,3,3,,"An ideal fuel should be cheap and easily available, have a high calorific value, and burn cleanly without leaving residue or polluting the air.","An ideal fuel should be cheap and easily available, have a high calorific value, and burn cleanly without leaving residue or polluting the air.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q7,3,3,,"(a) Aluminium is highly malleable, so it can be rolled into thin foils.
+(b) Copper is ductile and a superb conductor of electricity.
+(c) Metals conduct heat efficiently.","(a) Aluminium is highly malleable, so it can be rolled into thin foils.
+(b) Copper is ductile and a superb conductor of electricity.
+(c) Metals conduct heat efficiently.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q8,3,3,,"Irrigation is the supply of water to crops at regular intervals. Sprinklers spray water like artificial rain, perfect for sandy soil. Drip irrigation, popular in Israel, delivers water drop by drop to roots, saving up to 60% water.","Irrigation is the supply of water to crops at regular intervals. Sprinklers spray water like artificial rain, perfect for sandy soil. Drip irrigation, popular in Israel, delivers water drop by drop to roots, saving up to 60% water.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q9,6,6,,"A candle flame is a fascinating structure with three zones. The innermost dark zone holds unburnt wax vapour and is the least hot. The middle luminous zone glows yellow because of partial combustion. The outermost non-luminous blue zone undergoes complete combustion and is the hottest. Goldsmiths therefore use the outermost zone, blowing air through a pipe to direct it onto the gold.","A candle flame is a fascinating structure with three zones. The innermost dark zone holds unburnt wax vapour and is the least hot. The middle luminous zone glows yellow because of partial combustion. The outermost non-luminous blue zone undergoes complete combustion and is the hottest. Goldsmiths therefore use the outermost zone, blowing air through a pipe to direct it onto the gold.",True
+S10,Ishita Banerjee,8,Half-Yearly,Science,Q10,2,6,incomplete - ran out of time,"Petroleum refining is like separating a family of siblings! It gives:
+1. LPG - cooking gas
+2. Petrol - fuel for cars
+3. Kerosene -","Petroleum refining is like separating a family of siblings! It gives:
+1. LPG - cooking gas
+2. Petrol - fuel for cars
+3. Kerosene -",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q1,6,6,,"(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides","(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q3,3,3,,"2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x + 1 = x + 7
+x = 6","2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x + 1 = x + 7
+x = 6",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q4,3,3,,"Sum of angles of a quadrilateral = 360°
+90° + 80° + 110° + x = 360°
+280° + x = 360°
+x = 80°","Sum of angles of a quadrilateral = 360°
+90° + 80° + 110° + x = 360°
+280° + x = 360°
+x = 80°",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q5,3,3,,"(a) P(4) = 1/6
+(b) Even numbers: 2, 4, 6. P(even) = 3/6 = 1/2
+(c) P(number > 6) = 0/6 = 0","(a) P(4) = 1/6
+(b) Even numbers: 2, 4, 6. P(even) = 3/6 = 1/2
+(c) P(number > 6) = 0/6 = 0",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3 x 3 x 7 x 7 x 7
+Divide by 3 x 3 = 9
+3087 ÷ 9 = 343
+∛343 = 7","3087 = 3 x 3 x 7 x 7 x 7
+Divide by 3 x 3 = 9
+3087 ÷ 9 = 343
+∛343 = 7",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q7,3,3,,"Opposite angles are equal: 70°
+Adjacent angles are supplementary: 180° - 70° = 110°
+The angles are 70°, 110°, 70°, 110°.","Opposite angles are equal: 70°
+Adjacent angles are supplementary: 180° - 70° = 110°
+The angles are 70°, 110°, 70°, 110°.",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q8,3,3,,"Central angle for cricket = 90/360 x 360° = 90°
+Central angle for football = 60/360 x 360° = 60°","Central angle for cricket = 90/360 x 360° = 90°
+Central angle for football = 60/360 x 360° = 60°",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q9,6,6,,"Let the units digit be x. Then tens digit = 9 - x.
+Original number = 10(9 - x) + x = 90 - 9x
+On interchanging, new number = 10x + (9 - x) = 9x + 9
+9x + 9 = 90 - 9x + 27
+18x = 108
+x = 6
+Tens digit = 3
+The number is 36.","Let the units digit be x. Then tens digit = 9 - x.
+Original number = 10(9 - x) + x = 90 - 9x
+On interchanging, new number = 10x + (9 - x) = 9x + 9
+9x + 9 = 90 - 9x + 27
+18x = 108
+x = 6
+Tens digit = 3
+The number is 36.",True
+S01,Aarav Sharma,8,Half-Yearly,Maths,Q10,6,6,,"Let breadth = x m, length = (x + 2) m
+2(x + x + 2) = 64
+2(2x + 2) = 64
+4x + 4 = 64
+4x = 60
+x = 15
+Breadth = 15 m, Length = 17 m
+Area = 17 x 15 = 255 m²","Let breadth = x m, length = (x + 2) m
+2(x + x + 2) = 64
+2(2x + 2) = 64
+4x + 4 = 64
+4x = 60
+x = 15
+Breadth = 15 m, Length = 17 m
+Area = 17 x 15 = 255 m²",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q1,5,6,decimal square root,"(a) ii
+(b) ii
+(c) iii
+(d) iii
+(e) [[i]]
+(f) ii","(a) ii
+(b) ii
+(c) iii
+(d) iii
+(e) i
+(f) ii",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q3,2.5,3,step skipped,"2x + 6 - 5 = x + 7
+x = 6","2x + 6 - 5 = x + 7
+x = 6",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q4,2.5,3,angle sum property not stated,360 - 280 = 80°,360 - 280 = 80°,True
+S02,Priya Nair,8,Half-Yearly,Maths,Q5,3,3,,"(a) 1/6
+(b) 1/2
+(c) 0","(a) 1/6
+(b) 1/2
+(c) 0",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3 x 3 x 7 x 7 x 7
+Divide by 9
+∛343 = 7","3087 = 3 x 3 x 7 x 7 x 7
+Divide by 9
+∛343 = 7",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q7,2.5,3,reason not given,"70°, 110°, 70°, 110°","70°, 110°, 70°, 110°",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q8,2,3,working not shown,"Cricket = 90°
+Football = 60°","Cricket = 90°
+Football = 60°",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q9,6,6,,"Units = x, tens = 9 - x
+Number = 90 - 9x
+Reversed = 9x + 9
+9x + 9 - (90 - 9x) = 27
+18x = 108
+x = 6
+Number = 36","Units = x, tens = 9 - x
+Number = 90 - 9x
+Reversed = 9x + 9
+9x + 9 - (90 - 9x) = 27
+18x = 108
+x = 6
+Number = 36",True
+S02,Priya Nair,8,Half-Yearly,Maths,Q10,5,6,'let' and units missing,"2(x + x + 2) = 64
+4x + 4 = 64
+x = 15
+L = 17, B = 15
+Area = 255","2(x + x + 2) = 64
+4x + 4 = 64
+x = 15
+L = 17, B = 15
+Area = 255",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q1,4,6,decimal square root; exterior angle sum,"(a) ii
+(b) ii
+(c) iii
+(d) iii
+(e) [[i]]
+(f) [[i]]","(a) ii
+(b) ii
+(c) iii
+(d) iii
+(e) i
+(f) i",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q2,3.5,4,degree symbol missing,"(a) 8
+(b) square
+(c) 360
+(d) 1/2","(a) 8
+(b) square
+(c) 360
+(d) 1/2",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q3,3,3,,"2x + 6 - 5 = x + 7
+2x - x = 7 - 1
+x = 6","2x + 6 - 5 = x + 7
+2x - x = 7 - 1
+x = 6",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q4,3,3,,"90 + 80 + 110 = 280
+360 - 280 = 80","90 + 80 + 110 = 280
+360 - 280 = 80",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q5,2,3,impossible event has probability 0,"(a) 1/6
+(b) 3/6
+(c) [[1/6]]","(a) 1/6
+(b) 3/6
+(c) 1/6",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3 x 3 x 7 x 7 x 7
+divide by 9
+343
+cube root = 7","3087 = 3 x 3 x 7 x 7 x 7
+divide by 9
+343
+cube root = 7",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q7,2.5,3,reason not given,"70, 110, 70, 110","70, 110, 70, 110",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q8,3,3,,"cricket = 90/360 x 360 = 90
+football = 60/360 x 360 = 60","cricket = 90/360 x 360 = 90
+football = 60/360 x 360 = 60",True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q9,2,6,"trial method, no equation",[[36 because 3 + 6 = 9 and 63 - 36 = 27]],36 because 3 + 6 = 9 and 63 - 36 = 27,True
+S03,Rohan Verma,8,Half-Yearly,Maths,Q10,6,6,,"breadth = x, length = x + 2
+2(x + x + 2) = 64
+2x + 2 = 32
+2x = 30
+x = 15
+length 17, breadth 15
+area = 17 x 15 = 255 m²","breadth = x, length = x + 2
+2(x + x + 2) = 64
+2x + 2 = 32
+2x = 30
+x = 15
+length 17, breadth 15
+area = 17 x 15 = 255 m²",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q1,6,6,,"(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides","(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q3,1,3,bracket not multiplied fully,"2(x + 3) - 5 = x + 7
+[[2x + 3]] - 5 = x + 7
+2x - 2 = x + 7
+x = 9","2(x + 3) - 5 = x + 7
+2x + 3 - 5 = x + 7
+2x - 2 = x + 7
+x = 9",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q4,3,3,,"The angle sum of a quadrilateral is 360°.
+Fourth angle = 360° - (90° + 80° + 110°) = 360° - 280° = 80°","The angle sum of a quadrilateral is 360°.
+Fourth angle = 360° - (90° + 80° + 110°) = 360° - 280° = 80°",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q5,3,3,,"(a) 1/6
+(b) 3/6 = 1/2
+(c) 0, since it is impossible","(a) 1/6
+(b) 3/6 = 1/2
+(c) 0, since it is impossible",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3 x 3 x 7 x 7 x 7
+The two 3s do not form a triplet, so divide by 9.
+3087 ÷ 9 = 343, ∛343 = 7","3087 = 3 x 3 x 7 x 7 x 7
+The two 3s do not form a triplet, so divide by 9.
+3087 ÷ 9 = 343, ∛343 = 7",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q7,3,3,,"In a parallelogram, opposite angles are equal and adjacent angles add up to 180°.
+Angles: 70°, 110°, 70°, 110°","In a parallelogram, opposite angles are equal and adjacent angles add up to 180°.
+Angles: 70°, 110°, 70°, 110°",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q8,3,3,,"Cricket: 90/360 x 360° = 90°
+Football: 60/360 x 360° = 60°","Cricket: 90/360 x 360° = 90°
+Football: 60/360 x 360° = 60°",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q9,1,6,place value not used to form number; incomplete,"Let the digits be x and y.
+x + y = 9
+[[yx = xy + 27]]
+I am not sure how to continue.","Let the digits be x and y.
+x + y = 9
+yx = xy + 27
+I am not sure how to continue.",True
+S04,Ananya Iyer,8,Half-Yearly,Maths,Q10,2.5,6,2(2x + 2) expanded wrongly,"Let breadth = x m. Length = x + 2 m.
+Perimeter = 2(l + b)
+64 = 2(x + x + 2)
+[[64 = 2x + 4]]
+2x = 60, x = 30
+Breadth = 30 m, Length = 32 m
+Area = 960 m²","Let breadth = x m. Length = x + 2 m.
+Perimeter = 2(l + b)
+64 = 2(x + x + 2)
+64 = 2x + 4
+2x = 60, x = 30
+Breadth = 30 m, Length = 32 m
+Area = 960 m²",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) ii
+(c) [[i]]
+(d) iii
+(e) [[i]]
+(f) [[iv]]","(a) i
+(b) ii
+(c) i
+(d) iii
+(e) i
+(f) iv",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q2,2,4,blanks,"(a) 8
+(b) square
+(c)
+(d)","(a) 8
+(b) square
+(c)
+(d)",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q3,0.5,3,transposition,"2x + 6 - 5 = x + 7
+[[3x]] = 6","2x + 6 - 5 = x + 7
+3x = 6",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q4,1,3,fourth angle not found,90 + 80 + 110 = 280,90 + 80 + 110 = 280,True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q5,1,3,blanks,"(a) 1/6
+(b)
+(c)","(a) 1/6
+(b)
+(c)",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q6,0,3,not attempted,,,False
+S05,Kabir Singh,8,Half-Yearly,Maths,Q7,0.5,3,all angles not equal in a parallelogram,"70, [[70, 70, 70]]","70, 70, 70, 70",True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q8,1,3,football not found; no working,90,90,True
+S05,Kabir Singh,8,Half-Yearly,Maths,Q9,0,6,not attempted,,,False
+S05,Kabir Singh,8,Half-Yearly,Maths,Q10,0,6,not attempted,,,False
+S06,Meera Joshi,8,Half-Yearly,Maths,Q1,6,6,,"(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides","(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q3,3,3,,"2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x - x = 7 - 1
+x = 6","2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x - x = 7 - 1
+x = 6",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q4,3,3,,"Sum of angles of a quadrilateral = 360°
+90° + 80° + 110° + x = 360°
+x = 80°","Sum of angles of a quadrilateral = 360°
+90° + 80° + 110° + x = 360°
+x = 80°",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q5,3,3,,"(a) 1/6
+(b) 1/2
+(c) 0","(a) 1/6
+(b) 1/2
+(c) 0",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3 x 3 x 7 x 7 x 7
+Smallest number = 9
+3087 ÷ 9 = 343
+∛343 = 7","3087 = 3 x 3 x 7 x 7 x 7
+Smallest number = 9
+3087 ÷ 9 = 343
+∛343 = 7",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q7,3,3,,"Opposite angles of a parallelogram are equal.
+Adjacent angles are supplementary.
+Angles = 70°, 110°, 70°, 110°","Opposite angles of a parallelogram are equal.
+Adjacent angles are supplementary.
+Angles = 70°, 110°, 70°, 110°",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q8,3,3,,"Central angle = (Value/Total) x 360°
+Cricket = 90/360 x 360° = 90°
+Football = 60/360 x 360° = 60°","Central angle = (Value/Total) x 360°
+Cricket = 90/360 x 360° = 90°
+Football = 60/360 x 360° = 60°",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q9,0,6,digits not represented; word problem not understood,"[[Let the number be x.
+x + 27 = 9
+x = -18]]","Let the number be x.
+x + 27 = 9
+x = -18",True
+S06,Meera Joshi,8,Half-Yearly,Maths,Q10,1,6,treated as square; equation not formed,"[[Perimeter = 64, Length = 64 ÷ 4 = 16 m
+Breadth = 16 - 2 = 14 m
+Area = 16 x 14 = 224 m²]]","Perimeter = 64, Length = 64 ÷ 4 = 16 m
+Breadth = 16 - 2 = 14 m
+Area = 16 x 14 = 224 m²",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q1,6,6,,"ii, ii, iii, iii, ii, ii","ii, ii, iii, iii, ii, ii",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q2,4,4,,"8, square, 360°, 1/2","8, square, 360°, 1/2",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q3,1,3,no working,x = 6,x = 6,True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q4,1.5,3,no working,80°,80°,True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q5,3,3,,"1/6, 1/2, 0","1/6, 1/2, 0",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q6,2,3,factorisation not shown,"÷ 9, ∛343 = 7","÷ 9, ∛343 = 7",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q7,2.5,3,reason not given,"70, 110, 70, 110","70, 110, 70, 110",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q8,2,3,no working,"90°, 60°","90°, 60°",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q9,5,6,steps compressed,"tens = 9-x, units = x
+10(9-x) + x = 90 - 9x
+rev = 9x + 9
+9x + 9 = 117 - 9x
+x = 6, no. = 36","tens = 9-x, units = x
+10(9-x) + x = 90 - 9x
+rev = 9x + 9
+9x + 9 = 117 - 9x
+x = 6, no. = 36",True
+S07,Arjun Reddy,8,Half-Yearly,Maths,Q10,1,6,incomplete - ran out of time,2(2x+2) = 64,2(2x+2) = 64,True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q1,6,6,,"(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides","(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q3,3,3,,"2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x + 1 = x + 7
+2x - x = 7 - 1
+x = 6","2(x + 3) - 5 = x + 7
+2x + 6 - 5 = x + 7
+2x + 1 = x + 7
+2x - x = 7 - 1
+x = 6",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q4,3,3,,"Angle sum property: sum of angles = 360°
+90° + 80° + 110° + x = 360°
+280° + x = 360°
+x = 360° - 280° = 80°","Angle sum property: sum of angles = 360°
+90° + 80° + 110° + x = 360°
+280° + x = 360°
+x = 360° - 280° = 80°",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q5,3,3,,"Total outcomes = 6
+(a) P(4) = 1/6
+(b) Even numbers = 2, 4, 6
+P(even) = 3/6 = 1/2
+(c) No number greater than 6
+P = 0","Total outcomes = 6
+(a) P(4) = 1/6
+(b) Even numbers = 2, 4, 6
+P(even) = 3/6 = 1/2
+(c) No number greater than 6
+P = 0",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q6,3,3,,"3 | 3087
+3 | 1029
+7 | 343
+7 | 49
+7 | 7
+3087 = 3 x 3 x (7 x 7 x 7)
+Divide by 9
+3087 ÷ 9 = 343
+∛343 = 7","3 | 3087
+3 | 1029
+7 | 343
+7 | 49
+7 | 7
+3087 = 3 x 3 x (7 x 7 x 7)
+Divide by 9
+3087 ÷ 9 = 343
+∛343 = 7",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q7,3,3,,"Given angle = 70°
+Opposite angle = 70°
+Adjacent angle = 180° - 70° = 110°
+Angles are 70°, 110°, 70°, 110°","Given angle = 70°
+Opposite angle = 70°
+Adjacent angle = 180° - 70° = 110°
+Angles are 70°, 110°, 70°, 110°",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q8,3,3,,"Total students = 360
+Cricket: 90/360 x 360° = 90°
+Football: 60/360 x 360° = 60°","Total students = 360
+Cricket: 90/360 x 360° = 90°
+Football: 60/360 x 360° = 60°",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q9,5,6,final number not written,"Let units digit = x
+Tens digit = 9 - x
+Number = 10(9 - x) + x = 90 - 10x + x = 90 - 9x
+New number = 10x + (9 - x) = 9x + 9
+New number = Original number + 27
+9x + 9 = 90 - 9x + 27
+9x + 9x = 117 - 9
+18x = 108
+x = 6","Let units digit = x
+Tens digit = 9 - x
+Number = 10(9 - x) + x = 90 - 10x + x = 90 - 9x
+New number = 10x + (9 - x) = 9x + 9
+New number = Original number + 27
+9x + 9 = 90 - 9x + 27
+9x + 9x = 117 - 9
+18x = 108
+x = 6",True
+S08,Sneha Patil,8,Half-Yearly,Maths,Q10,3,6,length and area not found - ran out of time,"Let breadth = x m
+Length = (x + 2) m
+Perimeter = 2(l + b)
+2(x + 2 + x) = 64
+2(2x + 2) = 64
+4x + 4 = 64
+4x = 60
+x = 15","Let breadth = x m
+Length = (x + 2) m
+Perimeter = 2(l + b)
+2(x + 2 + x) = 64
+2(2x + 2) = 64
+4x + 4 = 64
+4x = 60
+x = 15",True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q1,2,6,MCQ errors,"(a) ii
+(b) [[iii]]
+(c) [[i]]
+(d) iii
+(e) [[iv]]
+(f) [[iv]]","(a) ii
+(b) iii
+(c) i
+(d) iii
+(e) iv
+(f) iv",True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q2,1,4,blanks,"(a)
+(b) square
+(c)
+(d)","(a)
+(b) square
+(c)
+(d)",True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q3,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q4,0.5,3,addition error; incomplete,90 + 80 + 110 = [[270]],90 + 80 + 110 = 270,True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q5,0,3,probability not understood,(a) [[4]],(a) 4,True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q7,0.5,3,incomplete,70,70,True
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,8,Half-Yearly,Maths,Q10,0,6,not attempted,,,False
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q1,6,6,,"(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides","(a) (ii) 1
+(b) (ii) 7
+(c) (iii) 360°
+(d) (iii) 1/2
+(e) (ii) 0.3
+(f) (ii) 8 sides",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q2,4,4,,"(a) 8
+(b) square
+(c) 360°
+(d) 1/2","(a) 8
+(b) square
+(c) 360°
+(d) 1/2",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q3,3,3,,"Opening the bracket: 2x + 6 - 5 = x + 7
+2x + 1 = x + 7, so x = 6.","Opening the bracket: 2x + 6 - 5 = x + 7
+2x + 1 = x + 7, so x = 6.",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q4,3,3,,"The angles of a quadrilateral add up to 360°, so the fourth angle = 360° - 280° = 80°.","The angles of a quadrilateral add up to 360°, so the fourth angle = 360° - 280° = 80°.",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q5,3,3,,"A die has six faces.
+(a) P(4) = 1/6
+(b) P(even) = 3/6 = 1/2, since 2, 4 and 6 are even.
+(c) P(greater than 6) = 0, an impossible event!","A die has six faces.
+(a) P(4) = 1/6
+(b) P(even) = 3/6 = 1/2, since 2, 4 and 6 are even.
+(c) P(greater than 6) = 0, an impossible event!",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q6,3,3,,"3087 = 3² x 7³. To make a perfect cube, divide by 3² = 9.
+3087 ÷ 9 = 343 = 7³, so the cube root is 7.","3087 = 3² x 7³. To make a perfect cube, divide by 3² = 9.
+3087 ÷ 9 = 343 = 7³, so the cube root is 7.",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q7,3,3,,"In a parallelogram, opposite angles are equal and consecutive angles are supplementary.
+So the angles are 70°, 110°, 70° and 110°.","In a parallelogram, opposite angles are equal and consecutive angles are supplementary.
+So the angles are 70°, 110°, 70° and 110°.",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q8,3,3,,"Cricket = (90/360) x 360° = 90°, a quarter of the circle!
+Football = (60/360) x 360° = 60°","Cricket = (90/360) x 360° = 90°, a quarter of the circle!
+Football = (60/360) x 360° = 60°",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q9,6,6,,"Let the units digit be x, so the tens digit is 9 - x.
+The number is 10(9 - x) + x = 90 - 9x.
+Reversed, it becomes 10x + (9 - x) = 9x + 9.
+9x + 9 = (90 - 9x) + 27
+18x = 108, so x = 6.
+The number is 36. Check: 63 - 36 = 27.","Let the units digit be x, so the tens digit is 9 - x.
+The number is 10(9 - x) + x = 90 - 9x.
+Reversed, it becomes 10x + (9 - x) = 9x + 9.
+9x + 9 = (90 - 9x) + 27
+18x = 108, so x = 6.
+The number is 36. Check: 63 - 36 = 27.",True
+S10,Ishita Banerjee,8,Half-Yearly,Maths,Q10,3,6,transposition sign error,"Let the breadth be x m, so the length is (x + 2) m.
+2(x + x + 2) = 64
+4x + 4 = 64
+4x = 64 [[+ 4]] = 68, x = 17
+Breadth = 17 m, Length = 19 m
+Area = 323 m²","Let the breadth be x m, so the length is (x + 2) m.
+2(x + x + 2) = 64
+4x + 4 = 64
+4x = 64 + 4 = 68, x = 17
+Breadth = 17 m, Length = 19 m
+Area = 323 m²",True

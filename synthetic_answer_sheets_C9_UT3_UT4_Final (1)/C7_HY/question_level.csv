@@ -1,0 +1,1273 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,7,Half-Yearly,English,Q1,6,6,,"(a) The electricity often failed after sunset, so she had to study by a weak kerosene lamp.
+(b) It filled the room with smoke and made her eyes water.
+(c) A group of engineers came to the village school.
+(d) She used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) It means that she brought light into people's homes using the energy of the sun.","(a) The electricity often failed after sunset, so she had to study by a weak kerosene lamp.
+(b) It filled the room with smoke and made her eyes water.
+(c) A group of engineers came to the village school.
+(d) She used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) It means that she brought light into people's homes using the energy of the sun.",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q3,4,4,,"(a) is raining
+(b) has finished
+(c) visited
+(d) rises","(a) is raining
+(b) has finished
+(c) visited
+(d) rises",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q4,4,4,,"(a) flock - Collective noun
+(b) taller
+(c) me
+(d) an","(a) flock - Collective noun
+(b) taller
+(c) me
+(d) an",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ COMPETITION
+All students of Classes VI to VIII are informed that an Inter-House Quiz Competition will be held on 25th October 2024 in the school auditorium at 10 a.m. Each house will send a team of three students. Interested students may give their names to their House Captain by 20th October.
+ABC
+Head Boy","SAMPLE PUBLIC SCHOOL
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ COMPETITION
+All students of Classes VI to VIII are informed that an Inter-House Quiz Competition will be held on 25th October 2024 in the school auditorium at 10 a.m. Each house will send a team of three students. Interested students may give their names to their House Captain by 20th October.
+ABC
+Head Boy",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q6,5,6,could describe feelings in more detail,"Saturday, 12 October 2024
+9:00 p.m.
+Dear Diary,
+Today was a day I will always remember. While coming back from tuition, I saw an old man struggling to cross the busy road near the market. His bag of vegetables had torn and potatoes were rolling everywhere. I quickly picked them up and gave him my cloth bag. Then I held his hand and helped him cross the road safely. He blessed me and said that young people rarely stop to help these days. I felt proud and happy. I have decided that I will always try to help people in need.
+Good night!","Saturday, 12 October 2024
+9:00 p.m.
+Dear Diary,
+Today was a day I will always remember. While coming back from tuition, I saw an old man struggling to cross the busy road near the market. His bag of vegetables had torn and potatoes were rolling everywhere. I quickly picked them up and gave him my cloth bag. Then I held his hand and helped him cross the road safely. He blessed me and said that young people rarely stop to help these days. I felt proud and happy. I have decided that I will always try to help people in need.
+Good night!",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q7,3,3,,"None of the learned men could give the king satisfactory answers, so he decided to ask a wise hermit. The hermit lived in a wood and met only common people, so the king put on simple clothes and left his bodyguard behind.","None of the learned men could give the king satisfactory answers, so he decided to ask a wise hermit. The hermit lived in a wood and met only common people, so the king put on simple clothes and left his bodyguard behind.",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q8,3,3,,"He saw that the children had crept in through a little hole in the wall and were sitting in the branches of the trees. The trees were so glad that they had covered themselves with blossoms and the birds were singing. Only in one corner was it still winter, where a little boy stood crying because he could not reach the branches.","He saw that the children had crept in through a little hole in the wall and were sitting in the branches of the trees. The trees were so glad that they had covered themselves with blossoms and the birds were singing. Only in one corner was it still winter, where a little boy stood crying because he could not reach the branches.",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q9,3,3,,"When he was alive, he lived in a palace where sorrow was not allowed to enter, so he was always happy. Now, as a statue placed high above the city, he could see all the ugliness and misery of the people, so he cried even though his heart was made of lead.","When he was alive, he lived in a palace where sorrow was not allowed to enter, so he was always happy. Now, as a statue placed high above the city, he could see all the ugliness and misery of the people, so he cried even though his heart was made of lead.",True
+S01,Aarav Sharma,7,Half-Yearly,English,Q10,4.5,5,the Swallow's choice to stay with the blind Prince not explained,"The Swallow stayed with the Happy Prince even though he wanted to fly to Egypt. He took the ruby from the Prince's sword to a poor seamstress whose son was ill. He took one sapphire eye to a young writer who was too cold to write, and the other to a little match girl. Then he took the gold leaf from the Prince's body and gave it to the poor. Finally, the Swallow died of cold at the Prince's feet.","The Swallow stayed with the Happy Prince even though he wanted to fly to Egypt. He took the ruby from the Prince's sword to a poor seamstress whose son was ill. He took one sapphire eye to a young writer who was too cold to write, and the other to a little match girl. Then he took the gold leaf from the Prince's body and gave it to the poor. Finally, the Swallow died of cold at the Prince's feet.",True
+S02,Priya Nair,7,Half-Yearly,English,Q1,4.5,6,incomplete answers; (e) 'more than fifty',"(a) Electricity failed.
+(b) It made smoke.
+(c) Engineers
+(d) Bottle, solar panel, battery
+(e) [[50]]
+(f) She made solar lamps for the village.","(a) Electricity failed.
+(b) It made smoke.
+(c) Engineers
+(d) Bottle, solar panel, battery
+(e) 50
+(f) She made solar lamps for the village.",True
+S02,Priya Nair,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S02,Priya Nair,7,Half-Yearly,English,Q3,3,4,present perfect,"(a) is raining
+(b) [[finished]]
+(c) visited
+(d) rises","(a) is raining
+(b) finished
+(c) visited
+(d) rises",True
+S02,Priya Nair,7,Half-Yearly,English,Q4,3,4,object pronoun,"(a) Collective
+(b) taller
+(c) [[I]]
+(d) an","(a) Collective
+(b) taller
+(c) I
+(d) an",True
+S02,Priya Nair,7,Half-Yearly,English,Q5,2.5,4,school name missing; designation missing; venue and time missing,"NOTICE
+15/10/24
+Quiz Competition
+There will be a quiz on 25th October. Give names to house captain.
+Priya","NOTICE
+15/10/24
+Quiz Competition
+There will be a quiz on 25th October. Give names to house captain.
+Priya",True
+S02,Priya Nair,7,Half-Yearly,English,Q6,3.5,6,below word limit; day and time missing,"12 October
+Dear Diary,
+Today I helped my neighbour aunty. She was carrying heavy bags so I helped her carry them to third floor. She gave me chocolates. I felt good. Helping others makes us happy. I will help people more.
+Priya","12 October
+Dear Diary,
+Today I helped my neighbour aunty. She was carrying heavy bags so I helped her carry them to third floor. She gave me chocolates. I felt good. Helping others makes us happy. I will help people more.
+Priya",True
+S02,Priya Nair,7,Half-Yearly,English,Q7,2.5,3,simple clothes not mentioned; missing articles,No one could answer his questions so he went to hermit. He went alone because hermit met only simple people.,No one could answer his questions so he went to hermit. He went alone because hermit met only simple people.,True
+S02,Priya Nair,7,Half-Yearly,English,Q8,3,3,,Children came through a hole and sat on trees. Trees were blossoming. One corner had winter where a boy was crying.,Children came through a hole and sat on trees. Trees were blossoming. One corner had winter where a boy was crying.,True
+S02,Priya Nair,7,Half-Yearly,English,Q9,2.5,3,brief,When alive he lived in palace and was happy. Now he sees poor people and cries.,When alive he lived in palace and was happy. Now he sees poor people and cries.,True
+S02,Priya Nair,7,Half-Yearly,English,Q10,4,5,below word limit,"Swallow took ruby to seamstress, sapphires to writer and match girl and gold leaf to poor people. He died.","Swallow took ruby to seamstress, sapphires to writer and match girl and gold leaf to poor people. He died.",True
+S03,Rohan Verma,7,Half-Yearly,English,Q1,5.5,6,spelling; no capital letters,"(a) because the light goes after sunset
+(b) it makes smoke and her eyes water
+(c) engineers came
+(d) [[plastik]] bottle solar panel and battery
+(e) more than fifty
+(f) it means she made solar lamps and brought light like the sun","(a) because the light goes after sunset
+(b) it makes smoke and her eyes water
+(c) engineers came
+(d) plastik bottle solar panel and battery
+(e) more than fifty
+(f) it means she made solar lamps and brought light like the sun",True
+S03,Rohan Verma,7,Half-Yearly,English,Q2,1.5,2,spelling,"(a) weak
+(b) [[nieghbours]]","(a) weak
+(b) nieghbours",True
+S03,Rohan Verma,7,Half-Yearly,English,Q3,2,4,present perfect; subject-verb agreement,"(a) is raining
+(b) [[finished]]
+(c) visited
+(d) [[rise]]","(a) is raining
+(b) finished
+(c) visited
+(d) rise",True
+S03,Rohan Verma,7,Half-Yearly,English,Q4,2,4,object pronoun; article before vowel sound,"(a) collective
+(b) taller
+(c) [[I]]
+(d) [[a]]","(a) collective
+(b) taller
+(c) I
+(d) a",True
+S03,Rohan Verma,7,Half-Yearly,English,Q5,2.5,4,date missing; no capital letters; spelling; designation missing,"sample public school
+notice
+quiz [[competion]]
+all students are told that there will be a quiz on 25 october and every house will send students so give names to house captain
+Rohan","sample public school
+notice
+quiz competion
+all students are told that there will be a quiz on 25 october and every house will send students so give names to house captain
+Rohan",True
+S03,Rohan Verma,7,Half-Yearly,English,Q6,3.5,6,run-on sentence; spelling; no capital letters,"saturday 12 october
+dear diary
+today i helped my [[freind]] Aman because he fell from his cycle and his knee was hurt and i took him to his house and his mother put [[medicin]] on it and she gave me a glass of lassi and i felt very happy that i helped him. my mom also said i did a good job and she was proud of me.","saturday 12 october
+dear diary
+today i helped my freind Aman because he fell from his cycle and his knee was hurt and i took him to his house and his mother put medicin on it and she gave me a glass of lassi and i felt very happy that i helped him. my mom also said i did a good job and she was proud of me.",True
+S03,Rohan Verma,7,Half-Yearly,English,Q7,2.5,3,spelling; simple clothes not mentioned,the king went to the hermit [[becoz]] no one gave good answers. he went alone becoz the hermit only met simple people,the king went to the hermit becoz no one gave good answers. he went alone becoz the hermit only met simple people,True
+S03,Rohan Verma,7,Half-Yearly,English,Q8,2.5,3,run-on sentence; spelling,he saw children on the trees and the trees had flowers and birds were singing and in one corner there was a small boy who was [[cryng]],he saw children on the trees and the trees had flowers and birds were singing and in one corner there was a small boy who was cryng,True
+S03,Rohan Verma,7,Half-Yearly,English,Q9,2,3,palace life not mentioned,he was crying becoz he can see all the poor people from up and he cant help them,he was crying becoz he can see all the poor people from up and he cant help them,True
+S03,Rohan Verma,7,Half-Yearly,English,Q10,3,5,below word limit; proper noun not capitalised; run-on sentence,the swallow took the ruby and the eyes and gold to poor people and he did not go to [[egypt]] and he died becoz of cold,the swallow took the ruby and the eyes and gold to poor people and he did not go to egypt and he died becoz of cold,True
+S04,Ananya Iyer,7,Half-Yearly,English,Q1,6,6,,"(a) The electricity in her village often failed after sunset, leaving her to study in poor light.
+(b) It gave a weak light, filled the room with smoke and made her eyes water.
+(c) A group of engineers visited the school.
+(d) She used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) It means she brought light, powered by the sun, into the homes of the villagers.","(a) The electricity in her village often failed after sunset, leaving her to study in poor light.
+(b) It gave a weak light, filled the room with smoke and made her eyes water.
+(c) A group of engineers visited the school.
+(d) She used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) It means she brought light, powered by the sun, into the homes of the villagers.",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q3,4,4,,"(a) is raining
+(b) has finished
+(c) visited
+(d) rises","(a) is raining
+(b) has finished
+(c) visited
+(d) rises",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q4,4,4,,"(a) Collective noun
+(b) taller
+(c) me
+(d) an","(a) Collective noun
+(b) taller
+(c) me
+(d) an",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ
+The Literary Club is organising an Inter-House Quiz Competition on 25 October 2024 at 10 a.m. in the Auditorium. Each house must nominate three students from Classes VI-VIII. Names must reach the undersigned by 20 October.
+ABC
+Head Girl","SAMPLE PUBLIC SCHOOL, CHENNAI
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ
+The Literary Club is organising an Inter-House Quiz Competition on 25 October 2024 at 10 a.m. in the Auditorium. Each house must nominate three students from Classes VI-VIII. Names must reach the undersigned by 20 October.
+ABC
+Head Girl",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q6,5,6,over word limit,"Sunday, 13 October 2024
+8:30 p.m.
+Dear Diary,
+Today I discovered how good it feels to help someone. Our new neighbour, Mrs. Fernandes, is eighty years old and lives alone. This morning I noticed her struggling to read the instructions on her medicine strip because her spectacles had broken. I read the instructions aloud, wrote the timings in big letters on a sheet of paper and stuck it on her fridge. Then I helped her water her plants. She told me stories about her childhood in Goa, and we laughed a lot. When I left, she held my hands and said I had made her day. Honestly, she made mine too. I have promised to visit her every Sunday.
+Good night!","Sunday, 13 October 2024
+8:30 p.m.
+Dear Diary,
+Today I discovered how good it feels to help someone. Our new neighbour, Mrs. Fernandes, is eighty years old and lives alone. This morning I noticed her struggling to read the instructions on her medicine strip because her spectacles had broken. I read the instructions aloud, wrote the timings in big letters on a sheet of paper and stuck it on her fridge. Then I helped her water her plants. She told me stories about her childhood in Goa, and we laughed a lot. When I left, she held my hands and said I had made her day. Honestly, she made mine too. I have promised to visit her every Sunday.
+Good night!",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q7,3,3,,"The king received different answers from the learned men and was not satisfied with any of them. So he decided to consult a hermit who was famous for his wisdom. Since the hermit met only common people, the king dressed in simple clothes and left his bodyguard behind.","The king received different answers from the learned men and was not satisfied with any of them. So he decided to consult a hermit who was famous for his wisdom. Since the hermit met only common people, the king dressed in simple clothes and left his bodyguard behind.",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q8,3,3,,"Through a little hole in the wall, the children had crept in and were sitting in the branches of the trees. The trees were covered with blossoms and the birds were singing with delight. Only in the farthest corner was it still winter, where a tiny boy was crying because he could not climb up.","Through a little hole in the wall, the children had crept in and were sitting in the branches of the trees. The trees were covered with blossoms and the birds were singing with delight. Only in the farthest corner was it still winter, where a tiny boy was crying because he could not climb up.",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q9,3,3,,"During his lifetime he lived in the Palace of Sans-Souci, where sorrow was never allowed to enter, so he had never seen sadness. After his death, his statue was placed so high that he could see all the ugliness and misery of his city, and it made him weep.","During his lifetime he lived in the Palace of Sans-Souci, where sorrow was never allowed to enter, so he had never seen sadness. After his death, his statue was placed so high that he could see all the ugliness and misery of his city, and it made him weep.",True
+S04,Ananya Iyer,7,Half-Yearly,English,Q10,4,5,the Swallow's death and sacrifice not mentioned,"The Swallow, who was on his way to Egypt, agreed to stay with the Happy Prince for one night, and then for many more. He carried the ruby from the Prince's sword to a poor seamstress whose little boy had fever. He plucked out the Prince's sapphire eyes and gave one to a young playwright and the other to a little match girl. After that, he gave the gold leaf to the poor.","The Swallow, who was on his way to Egypt, agreed to stay with the Happy Prince for one night, and then for many more. He carried the ruby from the Prince's sword to a poor seamstress whose little boy had fever. He plucked out the Prince's sapphire eyes and gave one to a young playwright and the other to a little match girl. After that, he gave the gold leaf to the poor.",True
+S05,Kabir Singh,7,Half-Yearly,English,Q1,3,6,incomplete answers; (f) blank,"(a) light is going
+(b) smoke
+(c) engineer
+(d) bottle
+(e) 50
+(f)","(a) light is going
+(b) smoke
+(c) engineer
+(d) bottle
+(e) 50
+(f)",True
+S05,Kabir Singh,7,Half-Yearly,English,Q2,1,2,blank,"(a) weak
+(b)","(a) weak
+(b)",True
+S05,Kabir Singh,7,Half-Yearly,English,Q3,2,4,helping verb missing; present perfect,"(a) [[raining]]
+(b) [[finish]]
+(c) visited
+(d) rises","(a) raining
+(b) finish
+(c) visited
+(d) rises",True
+S05,Kabir Singh,7,Half-Yearly,English,Q4,2,4,noun type; object pronoun,"(a) [[common]]
+(b) taller
+(c) [[I]]
+(d) an","(a) common
+(b) taller
+(c) I
+(d) an",True
+S05,Kabir Singh,7,Half-Yearly,English,Q5,1.5,4,format incomplete; details missing,"NOTICE
+Quiz is there on 25 October. All students come.
+Kabir","NOTICE
+Quiz is there on 25 October. All students come.
+Kabir",True
+S05,Kabir Singh,7,Half-Yearly,English,Q6,2,6,tense; below word limit; date missing,"Dear Diary
+Today I helped my mummy. I [[am cleaning]] the house and going to market for bringing vegetables. Mummy is very happy.","Dear Diary
+Today I helped my mummy. I am cleaning the house and going to market for bringing vegetables. Mummy is very happy.",True
+S05,Kabir Singh,7,Half-Yearly,English,Q7,1,3,tense; incomplete,King [[is going]] because nobody [[is giving]] answer.,King is going because nobody is giving answer.,True
+S05,Kabir Singh,7,Half-Yearly,English,Q8,0,3,not attempted,,,False
+S05,Kabir Singh,7,Half-Yearly,English,Q9,1,3,tense; incomplete,Prince [[is seeing]] poor people.,Prince is seeing poor people.,True
+S05,Kabir Singh,7,Half-Yearly,English,Q10,1,5,tense; far below word limit,Swallow [[is giving]] ruby to poor.,Swallow is giving ruby to poor.,True
+S06,Meera Joshi,7,Half-Yearly,English,Q1,4.5,6,"(a) incomplete; (f) copied, not explained","(a) The electricity often failed after sunset.
+(b) It filled the room with smoke and made her eyes water.
+(c) A group of engineers came to the village school.
+(d) An old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) The village headman called her 'the girl who brought the sun home'.","(a) The electricity often failed after sunset.
+(b) It filled the room with smoke and made her eyes water.
+(c) A group of engineers came to the village school.
+(d) An old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made.
+(f) The village headman called her 'the girl who brought the sun home'.",True
+S06,Meera Joshi,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S06,Meera Joshi,7,Half-Yearly,English,Q3,4,4,,"(a) is raining
+(b) has finished
+(c) visited
+(d) rises","(a) is raining
+(b) has finished
+(c) visited
+(d) rises",True
+S06,Meera Joshi,7,Half-Yearly,English,Q4,4,4,,"(a) Collective noun
+(b) taller
+(c) me
+(d) an","(a) Collective noun
+(b) taller
+(c) me
+(d) an",True
+S06,Meera Joshi,7,Half-Yearly,English,Q5,4,4,,"SAMPLE PUBLIC SCHOOL
+NOTICE
+15th October, 2024
+INTER-HOUSE QUIZ COMPETITION
+This is to inform all the students that an Inter-House Quiz Competition will be held on 25th October, 2024 in the school hall from 10:00 a.m. onwards. Interested students may give their names to the undersigned latest by 20th October.
+ABC
+Head Girl","SAMPLE PUBLIC SCHOOL
+NOTICE
+15th October, 2024
+INTER-HOUSE QUIZ COMPETITION
+This is to inform all the students that an Inter-House Quiz Competition will be held on 25th October, 2024 in the school hall from 10:00 a.m. onwards. Interested students may give their names to the undersigned latest by 20th October.
+ABC
+Head Girl",True
+S06,Meera Joshi,7,Half-Yearly,English,Q6,2.5,6,not in diary format; memorised essay style; below word limit,[[Helping others is a noble deed. We should always help the needy and the poor. God helps those who help others. Yesterday I helped an old lady to cross the road. She blessed me. We should all be kind to others. A friend in need is a friend indeed.]],Helping others is a noble deed. We should always help the needy and the poor. God helps those who help others. Yesterday I helped an old lady to cross the road. She blessed me. We should all be kind to others. A friend in need is a friend indeed.,True
+S06,Meera Joshi,7,Half-Yearly,English,Q7,1,3,answered a different question,"[[The answers to the three questions were that the most important time is now, the most important person is the one with you and the most important thing is to do good to him.]]","The answers to the three questions were that the most important time is now, the most important person is the one with you and the most important thing is to do good to him.",True
+S06,Meera Joshi,7,Half-Yearly,English,Q8,1,3,retold the beginning of the story instead of answering,"[[Every afternoon, as they were coming from school, the children used to go and play in the Giant's garden. It was a large lovely garden with soft green grass.]]","Every afternoon, as they were coming from school, the children used to go and play in the Giant's garden. It was a large lovely garden with soft green grass.",True
+S06,Meera Joshi,7,Half-Yearly,English,Q9,2,3,link to crying not explained,"When the Happy Prince was alive and had a human heart, he lived in the Palace where sorrow was not allowed to enter. Now he can see all the misery of his city.","When the Happy Prince was alive and had a human heart, he lived in the Palace where sorrow was not allowed to enter. Now he can see all the misery of his city.",True
+S06,Meera Joshi,7,Half-Yearly,English,Q10,3,5,Swallow's stay and death not mentioned,The Swallow took the great red ruby to the seamstress. Then he took one sapphire to the young man in the garret and the other sapphire to the little match girl. Then he picked off the fine gold leaf and gave it to the poor.,The Swallow took the great red ruby to the seamstress. Then he took one sapphire to the young man in the garret and the other sapphire to the little match girl. Then he picked off the fine gold leaf and gave it to the poor.,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q1,5,6,too brief,"(a) electricity failed after sunset
+(b) smoke, eyes watered
+(c) engineers
+(d) bottle, solar panel, battery
+(e) more than 50
+(f) she brought light using sun","(a) electricity failed after sunset
+(b) smoke, eyes watered
+(c) engineers
+(d) bottle, solar panel, battery
+(e) more than 50
+(f) she brought light using sun",True
+S07,Arjun Reddy,7,Half-Yearly,English,Q2,2,2,,(a) weak (b) neighbours,(a) weak (b) neighbours,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q3,4,4,,(a) is raining (b) has finished (c) visited (d) ~~rose~~ rises,(a) is raining (b) has finished (c) visited (d) rose rises,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q4,4,4,,(a) collective (b) taller (c) ~~I~~ me (d) an,(a) collective (b) taller (c) I me (d) an,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q5,2.5,4,date missing; abbreviations; crossings-out,"SPS
+NOTICE
+QUIZ ~~COMPET~~ COMPETITION
+Inter house quiz on 25th Oct in ~~hall~~ auditorium. Give names to house ~~capt~~ captain.
+Arjun, Head Boy","SPS
+NOTICE
+QUIZ COMPET COMPETITION
+Inter house quiz on 25th Oct in hall auditorium. Give names to house capt captain.
+Arjun, Head Boy",True
+S07,Arjun Reddy,7,Half-Yearly,English,Q6,3,6,below word limit; informal language; crossings-out,"12 Oct
+Dear Diary,
+Today I helped my ~~sis~~ little sister with her maths homework. She didn't ~~under~~ understand fractions so I explained with a pizza drawing. She got it! Mom was happy. I felt like a teacher lol.","12 Oct
+Dear Diary,
+Today I helped my sis little sister with her maths homework. She didn't under understand fractions so I explained with a pizza drawing. She got it! Mom was happy. I felt like a teacher lol.",True
+S07,Arjun Reddy,7,Half-Yearly,English,Q7,2.5,3,brief; no capital letters,learned men couldn't answer. hermit met only ~~poor~~ simple people so king went alone in simple clothes,learned men couldn't answer. hermit met only poor simple people so king went alone in simple clothes,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q8,2.5,3,not in sentences,"children in trees, flowers, birds singing, little boy in corner ~~cry~~ crying","children in trees, flowers, birds singing, little boy in corner cry crying",True
+S07,Arjun Reddy,7,Half-Yearly,English,Q9,1,3,incomplete - ran out of time,bcoz he sees misery of,bcoz he sees misery of,True
+S07,Arjun Reddy,7,Half-Yearly,English,Q10,0,5,not attempted - ran out of time,,,False
+S08,Sneha Patil,7,Half-Yearly,English,Q1,4.5,6,tense; missing articles,"(a) Because electricity often [[fail]] after sunset.
+(b) Kerosene lamp filled room with smoke and her eyes [[water]].
+(c) Group of engineers came to school.
+(d) She used old plastic bottle, small solar panel and battery.
+(e) More than fifty lamps.
+(f) It means she brought light of sun in homes.","(a) Because electricity often fail after sunset.
+(b) Kerosene lamp filled room with smoke and her eyes water.
+(c) Group of engineers came to school.
+(d) She used old plastic bottle, small solar panel and battery.
+(e) More than fifty lamps.
+(f) It means she brought light of sun in homes.",True
+S08,Sneha Patil,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S08,Sneha Patil,7,Half-Yearly,English,Q3,3,4,present perfect,"(a) is raining
+(b) [[finished]]
+(c) visited
+(d) rises","(a) is raining
+(b) finished
+(c) visited
+(d) rises",True
+S08,Sneha Patil,7,Half-Yearly,English,Q4,4,4,,"(a) Collective noun
+(b) taller
+(c) me
+(d) an","(a) Collective noun
+(b) taller
+(c) me
+(d) an",True
+S08,Sneha Patil,7,Half-Yearly,English,Q5,3.5,4,time and last date missing; missing article,"SAMPLE PUBLIC SCHOOL
+NOTICE
+15 October 2024
+QUIZ COMPETITION
+All students are informed that Inter-House Quiz Competition will be held on 25 October in school auditorium. Each house will send three students. Give your names to House Captain.
+ABC
+Head Girl","SAMPLE PUBLIC SCHOOL
+NOTICE
+15 October 2024
+QUIZ COMPETITION
+All students are informed that Inter-House Quiz Competition will be held on 25 October in school auditorium. Each house will send three students. Give your names to House Captain.
+ABC
+Head Girl",True
+S08,Sneha Patil,7,Half-Yearly,English,Q6,4,6,tense mixing; missing articles,"Sunday, 13 October 2024
+7:00 p.m.
+Dear Diary,
+Today I [[help]] my grandmother in kitchen. She was making modaks for Ganpati and her hands were paining. I [[make]] the stuffing of coconut and jaggery and she taught me how to fold modaks. My first modaks were not nice but after some time they became good. Grandmother was very happy and she [[say]] I am her best helper. I felt proud. I want to help her every Sunday.
+Good night","Sunday, 13 October 2024
+7:00 p.m.
+Dear Diary,
+Today I help my grandmother in kitchen. She was making modaks for Ganpati and her hands were paining. I make the stuffing of coconut and jaggery and she taught me how to fold modaks. My first modaks were not nice but after some time they became good. Grandmother was very happy and she say I am her best helper. I felt proud. I want to help her every Sunday.
+Good night",True
+S08,Sneha Patil,7,Half-Yearly,English,Q7,2.5,3,tense,King went to hermit because learned men [[give]] different answers. Hermit only met common people so king [[wear]] simple clothes and went alone.,King went to hermit because learned men give different answers. Hermit only met common people so king wear simple clothes and went alone.,True
+S08,Sneha Patil,7,Half-Yearly,English,Q8,2.5,3,missing articles,Giant saw that children came through hole in wall and they were sitting on trees. Trees had flowers and birds were singing. In one corner there was still winter and small boy was crying.,Giant saw that children came through hole in wall and they were sitting on trees. Trees had flowers and birds were singing. In one corner there was still winter and small boy was crying.,True
+S08,Sneha Patil,7,Half-Yearly,English,Q9,2.5,3,tense; missing articles,When Prince was alive he lived in palace where there was no sadness. Now he can see poor people of city so he [[cry]].,When Prince was alive he lived in palace where there was no sadness. Now he can see poor people of city so he cry.,True
+S08,Sneha Patil,7,Half-Yearly,English,Q10,2.5,5,incomplete - gold leaf and death missing; below word limit,Swallow stayed with Prince and did not go to Egypt. He took ruby to poor seamstress. He gave sapphire eyes to writer and match girl.,Swallow stayed with Prince and did not go to Egypt. He took ruby to poor seamstress. He gave sapphire eyes to writer and match girl.,True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q1,2.5,6,spelling; blanks; incomplete,"(a) no [[lite]]
+(b) [[smok]]
+(c) [[enginers]]
+(d)
+(e) 50
+(f)","(a) no lite
+(b) smok
+(c) enginers
+(d)
+(e) 50
+(f)",True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q2,1,2,blank,"(a) weak
+(b)","(a) weak
+(b)",True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q3,1,4,verb forms; spelling,"(a) [[rain]]
+(b) [[finsh]]
+(c) [[visit]]
+(d) rises","(a) rain
+(b) finsh
+(c) visit
+(d) rises",True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q4,2,4,blanks,"(a)
+(b) taller
+(c)
+(d) an","(a)
+(b) taller
+(c)
+(d) an",True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q5,0.5,4,b/d reversal; spelling; no format,"[[notis]]
+quiz on 25 [[ocbober]]","notis
+quiz on 25 ocbober",True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q6,0.5,6,b/d reversal; far below word limit,[[bear]] [[biary]] i help my mom,bear biary i help my mom,True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,English,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,English,Q9,0.5,3,b/d reversal; incomplete,he is [[sab]],he is sab,True
+S09,Vihaan Gupta,7,Half-Yearly,English,Q10,0,5,not attempted,,,False
+S10,Ishita Banerjee,7,Half-Yearly,English,Q1,6,6,,"(a) The electricity in her hilly village failed almost every evening after sunset, plunging her home into darkness.
+(b) The kerosene lamp gave a feeble light, filled the room with smoke and made her eyes water.
+(c) A group of engineers came to teach the students how to make solar lamps.
+(d) She ingeniously used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made within a year.
+(f) It is a beautiful metaphor: she captured the sun's energy in a lamp and brought its light into people's homes.","(a) The electricity in her hilly village failed almost every evening after sunset, plunging her home into darkness.
+(b) The kerosene lamp gave a feeble light, filled the room with smoke and made her eyes water.
+(c) A group of engineers came to teach the students how to make solar lamps.
+(d) She ingeniously used an old plastic bottle, a small solar panel and a battery.
+(e) More than fifty lamps were made within a year.
+(f) It is a beautiful metaphor: she captured the sun's energy in a lamp and brought its light into people's homes.",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q2,2,2,,"(a) weak
+(b) neighbours","(a) weak
+(b) neighbours",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q3,4,4,,"(a) is raining
+(b) has finished
+(c) visited
+(d) rises","(a) is raining
+(b) has finished
+(c) visited
+(d) rises",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q4,4,4,,"(a) Collective noun
+(b) taller
+(c) me
+(d) an","(a) Collective noun
+(b) taller
+(c) me
+(d) an",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q5,3,4,over word limit; unnecessary details,"SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ COMPETITION
+Calling all quiz enthusiasts! An Inter-House Quiz Competition will be held on 25 October 2024 at 10 a.m. in the auditorium. Each house will send a team of three students. [[Exciting prizes await the winners, and delicious snacks will be served to all participants. The quiz will cover science, history, sports and current affairs.]] Register with your House Captain by 20 October.
+ABC
+Head Girl","SAMPLE PUBLIC SCHOOL, KOLKATA
+NOTICE
+15 October 2024
+INTER-HOUSE QUIZ COMPETITION
+Calling all quiz enthusiasts! An Inter-House Quiz Competition will be held on 25 October 2024 at 10 a.m. in the auditorium. Each house will send a team of three students. Exciting prizes await the winners, and delicious snacks will be served to all participants. The quiz will cover science, history, sports and current affairs. Register with your House Captain by 20 October.
+ABC
+Head Girl",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q6,4,6,over word limit; drifts off-topic,"Saturday, 12 October 2024
+10 p.m.
+Dear Diary,
+What an extraordinary day! During the Puja holidays, our maid Shanti-di's daughter Rumki came to our house. She is in Class 4 and was struggling with English. I spent the whole afternoon teaching her the difference between 'is' and 'are' using my old picture books. At first she was shy, but by evening she was reading sentences aloud! [[Teaching is such a noble profession; I think teachers should be paid as much as doctors. Maybe I will become a teacher, or perhaps an astronaut, I haven't decided.]] Rumki hugged me before leaving, and I felt a warmth I cannot describe.
+Good night!","Saturday, 12 October 2024
+10 p.m.
+Dear Diary,
+What an extraordinary day! During the Puja holidays, our maid Shanti-di's daughter Rumki came to our house. She is in Class 4 and was struggling with English. I spent the whole afternoon teaching her the difference between 'is' and 'are' using my old picture books. At first she was shy, but by evening she was reading sentences aloud! Teaching is such a noble profession; I think teachers should be paid as much as doctors. Maybe I will become a teacher, or perhaps an astronaut, I haven't decided. Rumki hugged me before leaving, and I felt a warmth I cannot describe.
+Good night!",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q7,2.5,3,off-topic sentence,"The king was not satisfied with the different answers of the learned men, so he decided to consult a hermit renowned for his wisdom. [[Hermits in those days often lived in forests to meditate, away from worldly pleasures.]] As this hermit met only simple folk, the king put on simple clothes and left his bodyguard behind.","The king was not satisfied with the different answers of the learned men, so he decided to consult a hermit renowned for his wisdom. Hermits in those days often lived in forests to meditate, away from worldly pleasures. As this hermit met only simple folk, the king put on simple clothes and left his bodyguard behind.",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q8,3,3,,"Through a little hole in the wall, the children had crept in and were sitting in the branches of the trees. The trees were so glad that they had covered themselves with blossoms and the birds were twittering with delight. But in one corner it was still winter, where a little boy stood weeping because he was too small to reach the branches.","Through a little hole in the wall, the children had crept in and were sitting in the branches of the trees. The trees were so glad that they had covered themselves with blossoms and the birds were twittering with delight. But in one corner it was still winter, where a little boy stood weeping because he was too small to reach the branches.",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q9,2.5,3,unclear comparison,"When he was alive, the Prince lived in the Palace of Sans-Souci where sorrow could not enter, so he thought he was happy. Now, as a statue, he could see all the ugliness of his city. [[It is quite ironic, like a rich man who only realises the value of money after losing it.]]","When he was alive, the Prince lived in the Palace of Sans-Souci where sorrow could not enter, so he thought he was happy. Now, as a statue, he could see all the ugliness of his city. It is quite ironic, like a rich man who only realises the value of money after losing it.",True
+S10,Ishita Banerjee,7,Half-Yearly,English,Q10,3.5,5,incomplete - ran out of time,"The Swallow was supposed to fly to Egypt with his friends, but the Happy Prince begged him to stay and be his messenger. First, he carried the ruby from the sword-hilt to a poor seamstress whose son was ill with fever. Next, he took one sapphire eye to a young playwright freezing in his attic, and the other to a little match girl whose matches had fallen into the gutter. Since the Prince was now blind, the loyal Swallow","The Swallow was supposed to fly to Egypt with his friends, but the Happy Prince begged him to stay and be his messenger. First, he carried the ruby from the sword-hilt to a poor seamstress whose son was ill with fever. Next, he took one sapphire eye to a young playwright freezing in his attic, and the other to a little match girl whose matches had fallen into the gutter. Since the Prince was now blind, the loyal Swallow",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q1,6,6,,"(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs","(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base","(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q3,3,3,,"Physical change: No new substance is formed and the change can usually be reversed. Example: melting of ice.
+Chemical change: One or more new substances are formed. Example: rusting of iron.","Physical change: No new substance is formed and the change can usually be reversed. Example: melting of ice.
+Chemical change: One or more new substances are formed. Example: rusting of iron.",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q4,3,3,,"During heavy exercise our muscles need more energy, but enough oxygen cannot reach them. So the muscle cells respire anaerobically and lactic acid is formed. The build-up of lactic acid causes cramps.","During heavy exercise our muscles need more energy, but enough oxygen cannot reach them. So the muscle cells respire anaerobically and lactic acid is formed. The build-up of lactic acid causes cramps.",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q5,3,3,,"(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy","(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q6,3,3,,"Rusting needs both oxygen (air) and water (moisture).
+Prevention: 1. Painting or greasing the iron. 2. Galvanisation (coating with zinc).","Rusting needs both oxygen (air) and water (moisture).
+Prevention: 1. Painting or greasing the iron. 2. Galvanisation (coating with zinc).",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q7,2.5,3,pancreatic juice not named,"In the small intestine, food mixes with bile from the liver and digestive juices, and its digestion is completed. The inner walls have finger-like villi which increase the surface area and absorb digested food into the blood.","In the small intestine, food mixes with bile from the liver and digestive juices, and its digestion is completed. The inner walls have finger-like villi which increase the surface area and absorb digested food into the blood.",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q8,3,3,,"During the day, land heats up faster than water. The warm air over the land rises and cool air from the sea moves in to take its place. This is the sea breeze.
+At night, land cools faster than water, so the air above the sea is warmer and rises. Cool air from the land moves towards the sea. This is the land breeze.","During the day, land heats up faster than water. The warm air over the land rises and cool air from the sea moves in to take its place. This is the sea breeze.
+At night, land cools faster than water, so the air above the sea is warmer and rises. Cool air from the land moves towards the sea. This is the land breeze.",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q9,5.5,6,heat released not observed,"Aim: To show neutralisation.
+1. Take some dilute hydrochloric acid in a test tube.
+2. Add 2-3 drops of phenolphthalein. The solution stays colourless.
+3. Add sodium hydroxide solution drop by drop while shaking. The solution turns pink.
+4. Now add one drop of acid again. The pink colour disappears.
+Conclusion: The acid and base neutralise each other to form salt and water.","Aim: To show neutralisation.
+1. Take some dilute hydrochloric acid in a test tube.
+2. Add 2-3 drops of phenolphthalein. The solution stays colourless.
+3. Add sodium hydroxide solution drop by drop while shaking. The solution turns pink.
+4. Now add one drop of acid again. The pink colour disappears.
+Conclusion: The acid and base neutralise each other to form salt and water.",True
+S01,Aarav Sharma,7,Half-Yearly,Science,Q10,5.5,6,drops of dilute sulphuric acid not added,"Crystallisation is the process of getting large crystals of a pure substance from its solution. It is a physical change because no new substance is formed.
+Method: Take a cupful of water in a beaker and heat it. Add copper sulphate powder and keep stirring until no more dissolves. Filter the solution and leave it to cool without disturbing it. After some time, blue crystals of copper sulphate appear.","Crystallisation is the process of getting large crystals of a pure substance from its solution. It is a physical change because no new substance is formed.
+Method: Take a cupful of water in a beaker and heat it. Add copper sulphate powder and keep stirring until no more dissolves. Filter the solution and leave it to cool without disturbing it. After some time, blue crystals of copper sulphate appear.",True
+S02,Priya Nair,7,Half-Yearly,Science,Q1,5,6,careless MCQ,"(a) i
+(b) iv
+(c) ii
+(d) [[i]]
+(e) i
+(f) iv","(a) i
+(b) iv
+(c) ii
+(d) i
+(e) i
+(f) iv",True
+S02,Priya Nair,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) CO2
+(c) liver
+(d) base","(a) zinc
+(b) CO2
+(c) liver
+(d) base",True
+S02,Priya Nair,7,Half-Yearly,Science,Q3,3,3,,"Physical - no new substance, e.g. melting ice.
+Chemical - new substance, e.g. burning paper.","Physical - no new substance, e.g. melting ice.
+Chemical - new substance, e.g. burning paper.",True
+S02,Priya Nair,7,Half-Yearly,Science,Q4,1.5,3,reason for lactic acid not explained,Due to lactic acid in muscles.,Due to lactic acid in muscles.,True
+S02,Priya Nair,7,Half-Yearly,Science,Q5,2.5,3,energy missing in (b),"(a) Glucose + oxygen -> CO2 + water + energy
+(b) Glucose -> alcohol + CO2","(a) Glucose + oxygen -> CO2 + water + energy
+(b) Glucose -> alcohol + CO2",True
+S02,Priya Nair,7,Half-Yearly,Science,Q6,3,3,,Oxygen and water. Prevent by painting and galvanisation.,Oxygen and water. Prevent by painting and galvanisation.,True
+S02,Priya Nair,7,Half-Yearly,Science,Q7,1.5,3,digestion in small intestine not explained,Villi absorb digested food.,Villi absorb digested food.,True
+S02,Priya Nair,7,Half-Yearly,Science,Q8,1.5,3,reason (heating of land) missing,"Day: sea breeze from sea to land.
+Night: land breeze from land to sea.","Day: sea breeze from sea to land.
+Night: land breeze from land to sea.",True
+S02,Priya Nair,7,Half-Yearly,Science,Q9,3.5,6,observations incomplete; conclusion missing,"Take HCl, add phenolphthalein, add NaOH drop by drop. It turns pink.","Take HCl, add phenolphthalein, add NaOH drop by drop. It turns pink.",True
+S02,Priya Nair,7,Half-Yearly,Science,Q10,4,6,steps too brief; saturated solution not mentioned,"Crystallisation is getting pure crystals from a solution. It is a physical change. Dissolve copper sulphate in hot water, filter and cool. Crystals form.","Crystallisation is getting pure crystals from a solution. It is a physical change. Dissolve copper sulphate in hot water, filter and cool. Crystals form.",True
+S03,Rohan Verma,7,Half-Yearly,Science,Q1,5,6,lactic acid vs alcohol,"(a) i
+(b) [[i]]
+(c) ii
+(d) iii
+(e) i
+(f) iv","(a) i
+(b) i
+(c) ii
+(d) iii
+(e) i
+(f) iv",True
+S03,Rohan Verma,7,Half-Yearly,Science,Q2,3,4,spelling; milk of magnesia is a base,"(a) [[zink]]
+(b) carbon dioxide
+(c) liver
+(d) [[acid]]","(a) zink
+(b) carbon dioxide
+(c) liver
+(d) acid",True
+S03,Rohan Verma,7,Half-Yearly,Science,Q3,2.5,3,run-on sentence; spelling,in physical change no new thing is made like ice melts to water and in chemical change new thing is made like [[burnning]] of paper,in physical change no new thing is made like ice melts to water and in chemical change new thing is made like burnning of paper,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q4,2.5,3,spelling; anaerobic not named,[[becoz]] when we run fast our muscles dont get oxygen and they make lactic acid and it gives pain,becoz when we run fast our muscles dont get oxygen and they make lactic acid and it gives pain,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q5,2,3,arrow not used; energy missing in (b),"glucose + oxygen = carbon dioxide + water + energy
+glucose = alcohol + carbon dioxide","glucose + oxygen = carbon dioxide + water + energy
+glucose = alcohol + carbon dioxide",True
+S03,Rohan Verma,7,Half-Yearly,Science,Q6,2,3,only one prevention method,iron rusts when it gets water and air. we can paint it to stop it,iron rusts when it gets water and air. we can paint it to stop it,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q7,2,3,spelling; juices not named,in small [[intestin]] the food is digested fully and villi take the food into blood,in small intestin the food is digested fully and villi take the food into blood,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q8,2.5,3,run-on sentence; land breeze not explained,in the day the land gets hot fast and the air goes up and cool air from sea comes and it is called sea breeze and in night it is opposite,in the day the land gets hot fast and the air goes up and cool air from sea comes and it is called sea breeze and in night it is opposite,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q9,3,6,spelling; observations incomplete; no conclusion,take acid in test tube and put [[phenolpthalein]] and then put base slowly and colour becomes pink,take acid in test tube and put phenolpthalein and then put base slowly and colour becomes pink,True
+S03,Rohan Verma,7,Half-Yearly,Science,Q10,2.5,6,spelling; physical change not explained; steps incomplete,[[cristallisation]] is making crystals. take water and put copper sulphate and heat it then let it cool and crystals come,cristallisation is making crystals. take water and put copper sulphate and heat it then let it cool and crystals come,True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q1,5,6,anaerobic product in yeast,"(a) (i) chemical change
+(b) [[(i) lactic acid]]
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs","(a) (i) chemical change
+(b) (i) lactic acid
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base","(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q3,3,3,,"In a physical change, only the shape, size or state of a substance changes and no new substance is formed, e.g. melting of wax. In a chemical change, a new substance with new properties is formed, e.g. burning of paper.","In a physical change, only the shape, size or state of a substance changes and no new substance is formed, e.g. melting of wax. In a chemical change, a new substance with new properties is formed, e.g. burning of paper.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q4,3,3,,"When we exercise hard, our muscles need energy faster than oxygen can be supplied. So they break down glucose without oxygen, producing lactic acid. This lactic acid collects in the muscles and causes cramps.","When we exercise hard, our muscles need energy faster than oxygen can be supplied. So they break down glucose without oxygen, producing lactic acid. This lactic acid collects in the muscles and causes cramps.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q5,1.5,3,yeast produces alcohol,"(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> [[Lactic acid]] + Carbon dioxide + Energy (in yeast)","(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Lactic acid + Carbon dioxide + Energy (in yeast)",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q6,3,3,,"Iron rusts in the presence of both oxygen and moisture. It can be prevented by painting or greasing, and by galvanisation, i.e. depositing a layer of zinc.","Iron rusts in the presence of both oxygen and moisture. It can be prevented by painting or greasing, and by galvanisation, i.e. depositing a layer of zinc.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q7,3,3,,"The small intestine receives bile from the liver, which digests fats, and pancreatic juice. Here the digestion of carbohydrates, proteins and fats is completed. The villi increase the surface area for absorbing the digested food into the blood.","The small intestine receives bile from the liver, which digests fats, and pancreatic juice. Here the digestion of carbohydrates, proteins and fats is completed. The villi increase the surface area for absorbing the digested food into the blood.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q8,1,3,concept: land heats faster; direction reversed,"During the day, [[the sea heats up faster than the land]], so the air above the sea rises and air from the land blows towards the sea. This is the sea breeze. At night the opposite happens.","During the day, the sea heats up faster than the land, so the air above the sea rises and air from the land blows towards the sea. This is the sea breeze. At night the opposite happens.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q9,5,6,heat released not mentioned,"1. Take dilute hydrochloric acid in a test tube.
+2. Add two drops of phenolphthalein; the solution remains colourless.
+3. Add sodium hydroxide drop by drop and shake. The solution turns pink.
+4. Add a drop of acid; it becomes colourless again.
+Conclusion: An acid and a base cancel each other's effect. This is called neutralisation.","1. Take dilute hydrochloric acid in a test tube.
+2. Add two drops of phenolphthalein; the solution remains colourless.
+3. Add sodium hydroxide drop by drop and shake. The solution turns pink.
+4. Add a drop of acid; it becomes colourless again.
+Conclusion: An acid and a base cancel each other's effect. This is called neutralisation.",True
+S04,Ananya Iyer,7,Half-Yearly,Science,Q10,3.5,6,concept: crystallisation is a physical change,"Crystallisation is a method to obtain pure, large crystals of a substance from its solution. [[It is a chemical change because the powder turns into crystals which look different.]]
+Take water in a beaker, add a few drops of dilute sulphuric acid and heat it. Add copper sulphate powder while stirring until no more dissolves. Filter and allow to cool slowly. Crystals appear.","Crystallisation is a method to obtain pure, large crystals of a substance from its solution. It is a chemical change because the powder turns into crystals which look different.
+Take water in a beaker, add a few drops of dilute sulphuric acid and heat it. Add copper sulphate powder while stirring until no more dissolves. Filter and allow to cool slowly. Crystals appear.",True
+S05,Kabir Singh,7,Half-Yearly,Science,Q1,3,6,MCQ errors,"(a) i
+(b) [[i]]
+(c) ii
+(d) [[i]]
+(e) i
+(f) [[i]]","(a) i
+(b) i
+(c) ii
+(d) i
+(e) i
+(f) i",True
+S05,Kabir Singh,7,Half-Yearly,Science,Q2,3,4,we breathe out carbon dioxide,"(a) zinc
+(b) [[oxygen]]
+(c) liver
+(d) base","(a) zinc
+(b) oxygen
+(c) liver
+(d) base",True
+S05,Kabir Singh,7,Half-Yearly,Science,Q3,1.5,3,no explanation,Physical change is ice. Chemical change is burning.,Physical change is ice. Chemical change is burning.,True
+S05,Kabir Singh,7,Half-Yearly,Science,Q4,1,3,grammar; lactic acid not mentioned,Muscles [[is paining]] due to more running.,Muscles is paining due to more running.,True
+S05,Kabir Singh,7,Half-Yearly,Science,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,Half-Yearly,Science,Q6,2,3,oxygen not mentioned; only one method; grammar,Iron [[is getting]] rust due to water. We are doing paint.,Iron is getting rust due to water. We are doing paint.,True
+S05,Kabir Singh,7,Half-Yearly,Science,Q7,0,3,not attempted,,,False
+S05,Kabir Singh,7,Half-Yearly,Science,Q8,0.5,3,no explanation,Sea breeze [[is coming]] from sea.,Sea breeze is coming from sea.,True
+S05,Kabir Singh,7,Half-Yearly,Science,Q9,1.5,6,steps missing; no conclusion,Acid and base [[is mixing]] and colour is pink.,Acid and base is mixing and colour is pink.,True
+S05,Kabir Singh,7,Half-Yearly,Science,Q10,0.5,6,definition and method missing,Copper sulphate is blue crystal.,Copper sulphate is blue crystal.,True
+S06,Meera Joshi,7,Half-Yearly,Science,Q1,5,6,MCQ error,"(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) (iii) pink
+(e) [[(iv) all of these]]
+(f) (iv) autotrophs","(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (iv) all of these
+(f) (iv) autotrophs",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base","(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q3,3,3,,"Physical change: A change in which a substance undergoes a change in its physical properties is called a physical change. No new substance is formed. Example: tearing of paper.
+Chemical change: A change in which one or more new substances are formed is called a chemical change. Example: burning of magnesium ribbon.","Physical change: A change in which a substance undergoes a change in its physical properties is called a physical change. No new substance is formed. Example: tearing of paper.
+Chemical change: A change in which one or more new substances are formed is called a chemical change. Example: burning of magnesium ribbon.",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q4,1,3,"answered about yeast, not muscles","[[In the absence of oxygen, yeast breaks down glucose into alcohol and carbon dioxide. This is called anaerobic respiration.]]","In the absence of oxygen, yeast breaks down glucose into alcohol and carbon dioxide. This is called anaerobic respiration.",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q5,3,3,,"(a) Glucose --(in the presence of oxygen)--> Carbon dioxide + Water + Energy
+(b) Glucose --(in the absence of oxygen)--> Alcohol + Carbon dioxide + Energy","(a) Glucose --(in the presence of oxygen)--> Carbon dioxide + Water + Energy
+(b) Glucose --(in the absence of oxygen)--> Alcohol + Carbon dioxide + Energy",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q6,1,3,prevention methods not given,"For rusting, the presence of both oxygen and water (or water vapour) is essential.","For rusting, the presence of both oxygen and water (or water vapour) is essential.",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q7,2,3,digestion in small intestine not explained,The inner walls of the small intestine have thousands of finger-like outgrowths called villi. The villi increase the surface area for absorption of digested food.,The inner walls of the small intestine have thousands of finger-like outgrowths called villi. The villi increase the surface area for absorption of digested food.,True
+S06,Meera Joshi,7,Half-Yearly,Science,Q8,1.5,3,formation (reason) not explained,The breeze that blows from the sea towards the land during the day is called sea breeze. The breeze that blows from the land towards the sea at night is called land breeze.,The breeze that blows from the sea towards the land during the day is called sea breeze. The breeze that blows from the land towards the sea at night is called land breeze.,True
+S06,Meera Joshi,7,Half-Yearly,Science,Q9,5,6,heat not mentioned,"Take dilute hydrochloric acid in a test tube. Add 2-3 drops of phenolphthalein. Add sodium hydroxide solution drop by drop. The colour changes to pink. When acid is added again, the solution becomes colourless. The reaction between an acid and a base is known as neutralisation.","Take dilute hydrochloric acid in a test tube. Add 2-3 drops of phenolphthalein. Add sodium hydroxide solution drop by drop. The colour changes to pink. When acid is added again, the solution becomes colourless. The reaction between an acid and a base is known as neutralisation.",True
+S06,Meera Joshi,7,Half-Yearly,Science,Q10,4,6,why it is physical not explained,"Large crystals of pure substances can be obtained from their solutions. This process is called crystallisation. It is an example of a physical change.
+Take a cupful of water in a beaker and add a few drops of dilute sulphuric acid. Heat the water. When it starts boiling, add copper sulphate powder slowly while stirring continuously. Continue adding powder till no more can be dissolved. Filter the solution. Allow it to cool. Look at it after some time. Crystals of copper sulphate can be seen.","Large crystals of pure substances can be obtained from their solutions. This process is called crystallisation. It is an example of a physical change.
+Take a cupful of water in a beaker and add a few drops of dilute sulphuric acid. Heat the water. When it starts boiling, add copper sulphate powder slowly while stirring continuously. Continue adding powder till no more can be dissolved. Filter the solution. Allow it to cool. Look at it after some time. Crystals of copper sulphate can be seen.",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q1,6,6,,(a) i (b) iv (c) ii (d) ~~i~~ iii (e) i (f) iv,(a) i (b) iv (c) ii (d) i iii (e) i (f) iv,True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q2,3.5,4,"write the name, not the symbol","(a) [[Zn]]
+(b) CO2
+(c) liver
+(d) base","(a) Zn
+(b) CO2
+(c) liver
+(d) base",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q3,2.5,3,short forms,"phy - no new [[subs]], eg ice melt
+chem - new [[subs]], eg rust","phy - no new subs, eg ice melt
+chem - new subs, eg rust",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q4,2,3,not explained,"lactic acid formed, anaerobic","lactic acid formed, anaerobic",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q5,2.5,3,energy missing in (b),"glucose + O2 -> CO2 + H2O + energy
+glucose -> alcohol + CO2","glucose + O2 -> CO2 + H2O + energy
+glucose -> alcohol + CO2",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q6,3,3,,"O2 + water
+paint, grease","O2 + water
+paint, grease",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q7,1.5,3,incomplete,villi absorb ~~food~~ digested food,villi absorb food digested food,True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q8,1.5,3,land breeze not explained,"day - land hot, air rises, sea breeze","day - land hot, air rises, sea breeze",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q9,2,6,incomplete - ran out of time,"HCl + phenol~~ph~~phthalein, add NaOH ->","HCl + phenolphphthalein, add NaOH ->",True
+S07,Arjun Reddy,7,Half-Yearly,Science,Q10,0,6,not attempted - ran out of time,,,False
+S08,Sneha Patil,7,Half-Yearly,Science,Q1,5,6,phenolphthalein colour,"(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) [[(i) red]]
+(e) (i) radiation
+(f) (iv) autotrophs","(a) (i) chemical change
+(b) (iv) alcohol
+(c) (ii) small intestine
+(d) (i) red
+(e) (i) radiation
+(f) (iv) autotrophs",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base","(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q3,3,3,grammar,"Physical change - no new substance is formed and it [[can reversed]]. Example: melting of ice.
+Chemical change - new substance is formed. Example: rusting of iron.","Physical change - no new substance is formed and it can reversed. Example: melting of ice.
+Chemical change - new substance is formed. Example: rusting of iron.",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q4,2.5,3,tense; subject-verb agreement,During heavy exercise muscles [[needed]] more energy but oxygen is less. So muscles do anaerobic respiration and lactic acid [[form]] which [[give]] cramps.,During heavy exercise muscles needed more energy but oxygen is less. So muscles do anaerobic respiration and lactic acid form which give cramps.,True
+S08,Sneha Patil,7,Half-Yearly,Science,Q5,3,3,,"(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy","(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q6,2.5,3,only one prevention method,Oxygen and water both are needed for rusting. We can prevent rusting by painting. ,Oxygen and water both are needed for rusting. We can prevent rusting by painting. ,True
+S08,Sneha Patil,7,Half-Yearly,Science,Q7,2.5,3,subject-verb agreement; role of surface area not explained,Small intestine [[receive]] bile juice from liver and pancreatic juice. Digestion of food is completed here. Villi [[absorbs]] digested food into blood.,Small intestine receive bile juice from liver and pancreatic juice. Digestion of food is completed here. Villi absorbs digested food into blood.,True
+S08,Sneha Patil,7,Half-Yearly,Science,Q8,3,3,grammar,"In day land heats faster than water. Air above land [[become]] hot and rises. Cool air from sea comes to land. This is sea breeze.
+At night land cools faster. Air above sea is warm and rises. Cool air from land goes to sea. This is land breeze.","In day land heats faster than water. Air above land become hot and rises. Cool air from sea comes to land. This is sea breeze.
+At night land cools faster. Air above sea is warm and rises. Cool air from land goes to sea. This is land breeze.",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q9,4.5,6,adding acid again not shown; grammar,"1. Take dilute hydrochloric acid in test tube.
+2. Add 2 drops phenolphthalein. Solution is colourless.
+3. Add sodium hydroxide drop by drop. Solution [[become]] pink.
+4. Touch test tube, it is warm.
+Conclusion: Acid and base neutralise each other.","1. Take dilute hydrochloric acid in test tube.
+2. Add 2 drops phenolphthalein. Solution is colourless.
+3. Add sodium hydroxide drop by drop. Solution become pink.
+4. Touch test tube, it is warm.
+Conclusion: Acid and base neutralise each other.",True
+S08,Sneha Patil,7,Half-Yearly,Science,Q10,3,6,incomplete - ran out of time,"Crystallisation is process of getting large pure crystals from solution. It is physical change because no new substance is formed.
+Take water in beaker, add few drops dilute sulphuric acid and heat.","Crystallisation is process of getting large pure crystals from solution. It is physical change because no new substance is formed.
+Take water in beaker, add few drops dilute sulphuric acid and heat.",True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q1,3,6,MCQ errors,"(a) i
+(b) [[i]]
+(c) ii
+(d) [[i]]
+(e) i
+(f) [[i]]","(a) i
+(b) i
+(c) ii
+(d) i
+(e) i
+(f) i",True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q2,1,4,spelling; wrong answer (b),"(a) zink
+(b) [[oxyjen]]
+(c) [[liber]]
+(d) [[bace]]","(a) zink
+(b) oxyjen
+(c) liber
+(d) bace",True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q3,0.5,3,incomplete,ice melt,ice melt,True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q4,0.5,3,spelling; incomplete,[[musles]] pain,musles pain,True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q6,0,3,b/d reversal; irrelevant,rust is [[reb]],rust is reb,True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q8,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q9,0,6,b/d reversal; incomplete,[[acib]],acib,True
+S09,Vihaan Gupta,7,Half-Yearly,Science,Q10,0,6,not attempted,,,False
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q1,5,6,anaerobic product in yeast,"(a) (i) chemical change
+(b) [[(i) lactic acid]]
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs","(a) (i) chemical change
+(b) (i) lactic acid
+(c) (ii) small intestine
+(d) (iii) pink
+(e) (i) radiation
+(f) (iv) autotrophs",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q2,4,4,,"(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base","(a) zinc
+(b) carbon dioxide
+(c) liver
+(d) base",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q3,3,3,,"A physical change is a temporary change in shape, size or state where no new substance is formed, like ice melting into water. A chemical change is a permanent change where a completely new substance is formed, like milk turning into curd, which is my favourite!","A physical change is a temporary change in shape, size or state where no new substance is formed, like ice melting into water. A chemical change is a permanent change where a completely new substance is formed, like milk turning into curd, which is my favourite!",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q4,3,3,unnecessary anecdote,"When we exercise vigorously, our muscles demand more oxygen than our lungs can supply. So the muscle cells switch to anaerobic respiration, producing lactic acid. This lactic acid accumulates and causes painful cramps. [[My cousin got terrible cramps after running the Kolkata marathon last year.]]","When we exercise vigorously, our muscles demand more oxygen than our lungs can supply. So the muscle cells switch to anaerobic respiration, producing lactic acid. This lactic acid accumulates and causes painful cramps. My cousin got terrible cramps after running the Kolkata marathon last year.",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q5,3,3,,"(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy","(a) Glucose + Oxygen --> Carbon dioxide + Water + Energy
+(b) Glucose --> Alcohol + Carbon dioxide + Energy",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q6,2.5,3,only one prevention method clearly given,"Rusting is the arch-enemy of iron and needs both oxygen and moisture. That is why iron gates in coastal cities rust so quickly. The best way to prevent it is galvanisation, in which iron is coated with zinc.","Rusting is the arch-enemy of iron and needs both oxygen and moisture. That is why iron gates in coastal cities rust so quickly. The best way to prevent it is galvanisation, in which iron is coated with zinc.",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q7,3,3,,"The small intestine is the longest part of the alimentary canal, about 7.5 metres long! Here bile from the liver and pancreatic juice complete the digestion of food. Its walls have millions of villi, which increase the surface area for absorbing digested food into the blood.","The small intestine is the longest part of the alimentary canal, about 7.5 metres long! Here bile from the liver and pancreatic juice complete the digestion of food. Its walls have millions of villi, which increase the surface area for absorbing digested food into the blood.",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q8,2.5,3,off-topic; land breeze reason incomplete,"During the day land heats up faster than water, so the warm air above land rises and cool air from the sea rushes in: the sea breeze. [[That is why the beach at Digha feels so pleasant in the afternoon!]] At night, the land cools faster, so the breeze blows from land to sea: the land breeze.","During the day land heats up faster than water, so the warm air above land rises and cool air from the sea rushes in: the sea breeze. That is why the beach at Digha feels so pleasant in the afternoon! At night, the land cools faster, so the breeze blows from land to sea: the land breeze.",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q9,5,6,salt and water not mentioned in conclusion,"1. Take 2 mL of dilute hydrochloric acid in a test tube.
+2. Add 2-3 drops of phenolphthalein. The solution remains colourless.
+3. Add sodium hydroxide drop by drop with shaking. The solution suddenly turns a beautiful pink.
+4. Add one drop of acid again; the pink colour vanishes like magic.
+5. Touch the test tube: it feels warm, so heat is released.
+Conclusion: Acids and bases neutralise each other.","1. Take 2 mL of dilute hydrochloric acid in a test tube.
+2. Add 2-3 drops of phenolphthalein. The solution remains colourless.
+3. Add sodium hydroxide drop by drop with shaking. The solution suddenly turns a beautiful pink.
+4. Add one drop of acid again; the pink colour vanishes like magic.
+5. Touch the test tube: it feels warm, so heat is released.
+Conclusion: Acids and bases neutralise each other.",True
+S10,Ishita Banerjee,7,Half-Yearly,Science,Q10,2.5,6,incomplete - ran out of time,"Crystallisation is the process of obtaining large crystals of a pure substance from its solution, like how sugar crystals are made. It is a physical change because no new substance is formed. To make copper sulphate crystals, take","Crystallisation is the process of obtaining large crystals of a pure substance from its solution, like how sugar crystals are made. It is a physical change because no new substance is formed. To make copper sulphate crystals, take",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q1,6,6,,"(a) (iii) -6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12","(a) (iii) -6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q3,3,3,,"(-15) x 4 ÷ (-6)
+= (-60) ÷ (-6)
+= 10","(-15) x 4 ÷ (-6)
+= (-60) ÷ (-6)
+= 10",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q4,3,3,,"(a) Complement = 90° - 35° = 55°
+(b) Supplement = 180° - 110° = 70°","(a) Complement = 90° - 35° = 55°
+(b) Supplement = 180° - 110° = 70°",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q5,3,3,,"2.5 x 0.4 = 1.00 = 1
+3/4 of 8 = 3/4 x 8 = 6
+1 + 6 = 7","2.5 x 0.4 = 1.00 = 1
+3/4 of 8 = 3/4 x 8 = 6
+1 + 6 = 7",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q6,3,3,,"Third angle = 180° - (50° + 65°)
+= 180° - 115°
+= 65°
+Two angles are equal (65°), so the triangle is isosceles.","Third angle = 180° - (50° + 65°)
+= 180° - 115°
+= 65°
+Two angles are equal (65°), so the triangle is isosceles.",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q7,3,3,,"5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 6","5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 6",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q8,3,3,,"Sum = 12 + 18 + 9 + 25 + 16 = 80
+Mean = 80/5 = 16
+Range = 25 - 9 = 16","Sum = 12 + 18 + 9 + 25 + 16 = 80
+Mean = 80/5 = 16
+Range = 25 - 9 = 16",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q9,5.5,6,final statement missing,"Number of pieces = 12 3/4 ÷ 2 1/8
+= 51/4 ÷ 17/8
+= 51/4 x 8/17
+= (3 x 2)/1
+= 6","Number of pieces = 12 3/4 ÷ 2 1/8
+= 51/4 ÷ 17/8
+= 51/4 x 8/17
+= (3 x 2)/1
+= 6",True
+S01,Aarav Sharma,7,Half-Yearly,Maths,Q10,6,6,,"Let the three consecutive integers be x, x + 1 and x + 2.
+x + (x + 1) + (x + 2) = 54
+3x + 3 = 54
+3x = 51
+x = 17
+The integers are 17, 18 and 19.","Let the three consecutive integers be x, x + 1 and x + 2.
+x + (x + 1) + (x + 2) = 54
+3x + 3 = 54
+3x = 51
+x = 17
+The integers are 17, 18 and 19.",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q1,5,6,careless MCQ,"(a) iii
+(b) i
+(c) iv
+(d) ii
+(e) iii
+(f) [[ii]]","(a) iii
+(b) i
+(c) iv
+(d) ii
+(e) iii
+(f) ii",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q3,1.5,3,sign: negative ÷ negative,(-60) ÷ (-6) = [[-10]],(-60) ÷ (-6) = -10,True
+S02,Priya Nair,7,Half-Yearly,Maths,Q4,1.5,3,careless subtraction,"(a) 55°
+(b) [[80°]]","(a) 55°
+(b) 80°",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q5,2.5,3,working not shown,1 + 6 = 7,1 + 6 = 7,True
+S02,Priya Nair,7,Half-Yearly,Maths,Q6,2,3,type of triangle missing,180 - 115 = 65°,180 - 115 = 65°,True
+S02,Priya Nair,7,Half-Yearly,Maths,Q7,3,3,,"2x = 12
+x = 6","2x = 12
+x = 6",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q8,3,3,,"Mean = 80/5 = 16
+Range = 16","Mean = 80/5 = 16
+Range = 16",True
+S02,Priya Nair,7,Half-Yearly,Maths,Q9,3.5,6,careless division; no statement,51/4 ÷ 17/8 = 51/4 x 8/17 = 408/68 = [[7]],51/4 ÷ 17/8 = 51/4 x 8/17 = 408/68 = 7,True
+S02,Priya Nair,7,Half-Yearly,Maths,Q10,5,6,'let' missing; step 3x + 3 skipped,"x + x+1 + x+2 = 54
+3x = 51
+x = 17
+Numbers: 17, 18, 19","x + x+1 + x+2 = 54
+3x = 51
+x = 17
+Numbers: 17, 18, 19",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q1,5,6,supplement of 90°,"(a) iii
+(b) i
+(c) [[ii]]
+(d) ii
+(e) iii
+(f) iv","(a) iii
+(b) i
+(c) ii
+(d) ii
+(e) iii
+(f) iv",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q2,3,4,interior opposite angles,"(a) 25
+(b) equilateral
+(c) [[exterior]]
+(d) 0","(a) 25
+(b) equilateral
+(c) exterior
+(d) 0",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q3,3,3,,"-15 x 4 = -60
+-60 ÷ -6 = 10","-15 x 4 = -60
+-60 ÷ -6 = 10",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q4,2.5,3,degree symbol missing,"complement = 90 - 35 = 55
+supplement = 180 - 110 = 70","complement = 90 - 35 = 55
+supplement = 180 - 110 = 70",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q5,1.5,3,decimal placement,"2.5 x 0.4 = [[10]]
+3/4 of 8 = 6
+10 + 6 = 16","2.5 x 0.4 = 10
+3/4 of 8 = 6
+10 + 6 = 16",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q6,2,3,two equal angles means isosceles,"180 - 50 - 65 = 65
+it is [[scalene]]","180 - 50 - 65 = 65
+it is scalene",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q7,1,3,transposition sign error,"5x - 3x = 19 [[+ 7]]
+2x = 26
+x = 13","5x - 3x = 19 + 7
+2x = 26
+x = 13",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q8,1.5,3,range not found; sum not shown,mean = 80/5 = 16,mean = 80/5 = 16,True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q9,5,6,not simplified before multiplying,"12 3/4 ÷ 2 1/8
+= 51/4 ÷ 17/8
+= 51/4 x 8/17
+= 408/68
+= 6 pieces","12 3/4 ÷ 2 1/8
+= 51/4 ÷ 17/8
+= 51/4 x 8/17
+= 408/68
+= 6 pieces",True
+S03,Rohan Verma,7,Half-Yearly,Maths,Q10,3,6,"trial method, no equation","17 + 18 + 19 = 54
+so the numbers are 17, 18, 19","17 + 18 + 19 = 54
+so the numbers are 17, 18, 19",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q1,5,6,sign of product of three negatives,"(a) [[(i) 6]]
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12","(a) (i) 6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q3,1.5,3,sign: negative ÷ negative,"(-15) x 4 = -60
+(-60) ÷ (-6) = [[-10]]","(-15) x 4 = -60
+(-60) ÷ (-6) = -10",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q4,3,3,,"(a) Complement of 35° = 90° - 35° = 55°
+(b) Supplement of 110° = 180° - 110° = 70°","(a) Complement of 35° = 90° - 35° = 55°
+(b) Supplement of 110° = 180° - 110° = 70°",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q5,1.5,3,decimal placement,"2.5 x 0.4 = [[10]]
+3/4 of 8 = 6
+Total = 10 + 6 = 16","2.5 x 0.4 = 10
+3/4 of 8 = 6
+Total = 10 + 6 = 16",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q6,3,3,,"Third angle = 180° - (50° + 65°) = 180° - 115° = 65°
+Since two angles are equal, two sides are also equal. So it is an isosceles triangle.","Third angle = 180° - (50° + 65°) = 180° - 115° = 65°
+Since two angles are equal, two sides are also equal. So it is an isosceles triangle.",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q7,1,3,transposition sign error,"5x + 7 = 3x + 19
+5x - 3x = 19 [[+ 7]]
+2x = 26
+x = 13","5x + 7 = 3x + 19
+5x - 3x = 19 + 7
+2x = 26
+x = 13",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q8,2,3,range = highest - lowest,"Mean = (12 + 18 + 9 + 25 + 16) / 5 = 80 / 5 = 16
+Range = 25 [[+ 9 = 34]]","Mean = (12 + 18 + 9 + 25 + 16) / 5 = 80 / 5 = 16
+Range = 25 + 9 = 34",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q9,2,6,mixed fraction conversion (12 3/4 = 51/4),"Number of pieces = 12 3/4 ÷ 2 1/8
+12 3/4 = [[39/4]], 2 1/8 = 17/8
+39/4 x 8/17 = 312/68 = 4 40/68
+About 4 pieces.","Number of pieces = 12 3/4 ÷ 2 1/8
+12 3/4 = 39/4, 2 1/8 = 17/8
+39/4 x 8/17 = 312/68 = 4 40/68
+About 4 pieces.",True
+S04,Ananya Iyer,7,Half-Yearly,Maths,Q10,3,6,transposition sign error,"Let the integers be x, x + 1, x + 2.
+x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 54 [[+ 3]] = 57
+x = 19
+The integers are 19, 20 and 21.","Let the integers be x, x + 1, x + 2.
+x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 54 + 3 = 57
+x = 19
+The integers are 19, 20 and 21.",True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q1,4,6,division of fraction; mode,"(a) iii
+(b) [[ii]]
+(c) iv
+(d) ii
+(e) [[iv]]
+(f) iv","(a) iii
+(b) ii
+(c) iv
+(d) ii
+(e) iv
+(f) iv",True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q2,2,4,term 'equilateral'; blank,"(a) 25
+(b) [[equal]]
+(c)
+(d) 0","(a) 25
+(b) equal
+(c)
+(d) 0",True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q3,1.5,3,sign: negative ÷ negative,"-15 x 4 = -60
+-60 ÷ -6 = [[-10]]","-15 x 4 = -60
+-60 ÷ -6 = -10",True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q4,1.5,3,(b) not attempted; no working,55,55,True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q5,0.5,3,decimal placement; incomplete,2.5 x 0.4 = [[10]],2.5 x 0.4 = 10,True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q6,2,3,type of triangle missing,180 - 115 = 65,180 - 115 = 65,True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q7,1,3,no working,x = 6,x = 6,True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q8,1,3,did not divide; range missing,12 + 18 + 9 + 25 + 16 = 80,12 + 18 + 9 + 25 + 16 = 80,True
+S05,Kabir Singh,7,Half-Yearly,Maths,Q9,0,6,not attempted,,,False
+S05,Kabir Singh,7,Half-Yearly,Maths,Q10,0,6,not attempted,,,False
+S06,Meera Joshi,7,Half-Yearly,Maths,Q1,5,6,mode,"(a) (iii) -6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) [[(i) 4]]
+(f) (iv) 12","(a) (iii) -6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (i) 4
+(f) (iv) 12",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q3,3,3,,"(-15) x 4 ÷ (-6)
+= (-60) ÷ (-6)
+= 10","(-15) x 4 ÷ (-6)
+= (-60) ÷ (-6)
+= 10",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q4,3,3,,"(a) Complement = 90° - 35° = 55°
+(b) Supplement = 180° - 110° = 70°","(a) Complement = 90° - 35° = 55°
+(b) Supplement = 180° - 110° = 70°",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q5,3,3,,"2.5 x 0.4 = 1.0
+3/4 x 8 = 6
+1 + 6 = 7","2.5 x 0.4 = 1.0
+3/4 x 8 = 6
+1 + 6 = 7",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q6,3,3,,"Third angle = 180° - (50° + 65°) = 65°
+It is an isosceles triangle.","Third angle = 180° - (50° + 65°) = 65°
+It is an isosceles triangle.",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q7,3,3,,"5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 6","5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 6",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q8,2,3,"range: used first value, not lowest","Mean = Sum of observations / Number of observations = 80/5 = 16
+Range = [[25 - 12 = 13]]","Mean = Sum of observations / Number of observations = 80/5 = 16
+Range = 25 - 12 = 13",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q9,1,6,wrong operation: should divide,"12 3/4 [[x]] 2 1/8
+= 51/4 x 17/8
+= 867/32
+= 27 3/32","12 3/4 x 2 1/8
+= 51/4 x 17/8
+= 867/32
+= 27 3/32",True
+S06,Meera Joshi,7,Half-Yearly,Maths,Q10,1,6,consecutive integers not understood,"54 ÷ 3 = 18
+The integers are [[18, 18, 18]].","54 ÷ 3 = 18
+The integers are 18, 18, 18.",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q1,6,6,,"iii, i, iv, ii, iii, ~~ii~~ iv","iii, i, iv, ii, iii, ii iv",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q2,4,4,,"25, equilateral, interior, 0","25, equilateral, interior, 0",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q3,1.5,3,no working,= 10,= 10,True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q4,2,3,no working,"55°, 70°","55°, 70°",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q5,1.5,3,no working,= 7,= 7,True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q6,2,3,no working,"65°, isosceles","65°, isosceles",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q7,1.5,3,no working,x = 6,x = 6,True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q8,2,3,no working,"mean 16, range 16","mean 16, range 16",True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q9,4,6,steps skipped; no statement,51/4 x 8/17 = 6,51/4 x 8/17 = 6,True
+S07,Arjun Reddy,7,Half-Yearly,Maths,Q10,1.5,6,incomplete - ran out of time,3x+3 = 54,3x+3 = 54,True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q1,5,6,supplement of 90°,"(a) (iii) -6
+(b) (i) 1/6
+(c) [[(ii) 180°]]
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12","(a) (iii) -6
+(b) (i) 1/6
+(c) (ii) 180°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (iv) 12",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q3,3,3,,"(-15) x 4 = -60
+(-60) ÷ (-6) = 10","(-15) x 4 = -60
+(-60) ÷ (-6) = 10",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q4,3,3,,"(a) Complement of 35° = 90° - 35° = 55°
+(b) Supplement of 110° = 180° - 110° = 70°","(a) Complement of 35° = 90° - 35° = 55°
+(b) Supplement of 110° = 180° - 110° = 70°",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q5,3,3,,"2.5 x 0.4
+= 25/10 x 4/10
+= 100/100 = 1
+3/4 of 8 = 3/4 x 8 = 6
+1 + 6 = 7","2.5 x 0.4
+= 25/10 x 4/10
+= 100/100 = 1
+3/4 of 8 = 3/4 x 8 = 6
+1 + 6 = 7",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q6,2,3,type of triangle missing,"Sum of angles = 180°
+Third angle = 180° - 50° - 65°
+= 65°","Sum of angles = 180°
+Third angle = 180° - 50° - 65°
+= 65°",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q7,3,3,,"5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 12 ÷ 2 = 6","5x + 7 = 3x + 19
+5x - 3x = 19 - 7
+2x = 12
+x = 12 ÷ 2 = 6",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q8,1.5,3,addition slip,"Sum = 12 + 18 + 9 + 25 + 16 = [[78]]
+Mean = 78 ÷ 5 = 15.6
+Range = 25 - 9 = 16","Sum = 12 + 18 + 9 + 25 + 16 = 78
+Mean = 78 ÷ 5 = 15.6
+Range = 25 - 9 = 16",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q9,6,6,,"Length of rope = 12 3/4 m = 51/4 m
+Length of one piece = 2 1/8 m = 17/8 m
+Number of pieces = 51/4 ÷ 17/8
+= 51/4 x 8/17
+= (51 x 8)/(4 x 17)
+= 408/68
+= 6
+So, 6 pieces are obtained.","Length of rope = 12 3/4 m = 51/4 m
+Length of one piece = 2 1/8 m = 17/8 m
+Number of pieces = 51/4 ÷ 17/8
+= 51/4 x 8/17
+= (51 x 8)/(4 x 17)
+= 408/68
+= 6
+So, 6 pieces are obtained.",True
+S08,Sneha Patil,7,Half-Yearly,Maths,Q10,3.5,6,final steps not written - ran out of time,"Let first integer = x
+Second = x + 1, Third = x + 2
+x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 51","Let first integer = x
+Second = x + 1, Third = x + 2
+x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 51",True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q1,2,6,MCQ errors,"(a) [[i]]
+(b) [[ii]]
+(c) iv
+(d) ii
+(e) [[i]]
+(f) [[i]]","(a) i
+(b) ii
+(c) iv
+(d) ii
+(e) i
+(f) i",True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q2,1,4,decimal; blanks,"(a) [[0.25]]
+(b)
+(c)
+(d) 0","(a) 0.25
+(b)
+(c)
+(d) 0",True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q3,0,3,mixed up operations,-15 + 4 - 6 = [[-17]],-15 + 4 - 6 = -17,True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q4,0,3,added instead of subtracting,35 + 90 = [[125]],35 + 90 = 125,True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q6,0.5,3,incomplete,50 + 65 = 115,50 + 65 = 115,True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q7,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q8,0.5,3,only sum found,[[80]],80,True
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q9,0,6,not attempted,,,False
+S09,Vihaan Gupta,7,Half-Yearly,Maths,Q10,0,6,not attempted,,,False
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q1,4,6,sign of product; x/4 = 3 means multiply,"(a) [[(i) 6]]
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) [[(i) 7]]","(a) (i) 6
+(b) (i) 1/6
+(c) (iv) 90°
+(d) (ii) 180°
+(e) (iii) 6
+(f) (i) 7",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q2,4,4,,"(a) 25
+(b) equilateral
+(c) interior
+(d) 0","(a) 25
+(b) equilateral
+(c) interior
+(d) 0",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q3,3,3,,"First, multiply: (-15) x 4 = -60.
+Then divide: (-60) ÷ (-6) = 10, because a negative divided by a negative is positive.","First, multiply: (-15) x 4 = -60.
+Then divide: (-60) ÷ (-6) = 10, because a negative divided by a negative is positive.",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q4,2,3,wrote + instead of -,"(a) Complementary angles add up to 90°, so the complement is 90° - 35° = 55°.
+(b) Supplementary angles add up to 180°, so the supplement is [[180° + 110°]] = 70°.","(a) Complementary angles add up to 90°, so the complement is 90° - 35° = 55°.
+(b) Supplementary angles add up to 180°, so the supplement is 180° + 110° = 70°.",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q5,3,3,,"2.5 x 0.4 = 1 (since 25 x 4 = 100 and there are two decimal places)
+3/4 of 8 = 6
+So the answer is 1 + 6 = 7.","2.5 x 0.4 = 1 (since 25 x 4 = 100 and there are two decimal places)
+3/4 of 8 = 6
+So the answer is 1 + 6 = 7.",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q6,3,3,,"Third angle = 180° - (50° + 65°) = 65°
+Since two angles are equal (65° and 65°), the triangle is isosceles. It is also an acute-angled triangle!","Third angle = 180° - (50° + 65°) = 65°
+Since two angles are equal (65° and 65°), the triangle is isosceles. It is also an acute-angled triangle!",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q7,3,3,,"Bring x terms to one side and numbers to the other:
+5x - 3x = 19 - 7
+2x = 12
+x = 6","Bring x terms to one side and numbers to the other:
+5x - 3x = 19 - 7
+2x = 12
+x = 6",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q8,3,3,,"Sum = 12 + 18 + 9 + 25 + 16 = 80
+Mean = 80 ÷ 5 = 16
+Range = 25 - 9 = 16
+Interestingly, the mean and range are both 16!","Sum = 12 + 18 + 9 + 25 + 16 = 80
+Mean = 80 ÷ 5 = 16
+Range = 25 - 9 = 16
+Interestingly, the mean and range are both 16!",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q9,6,6,,"We need to find how many 2 1/8 m pieces fit in 12 3/4 m, so we divide.
+12 3/4 = 51/4 and 2 1/8 = 17/8
+51/4 ÷ 17/8 = 51/4 x 8/17
+Cancelling 51 and 17 by 17, and 8 and 4 by 4:
+= 3 x 2 = 6
+So 6 pieces of rope are obtained.","We need to find how many 2 1/8 m pieces fit in 12 3/4 m, so we divide.
+12 3/4 = 51/4 and 2 1/8 = 17/8
+51/4 ÷ 17/8 = 51/4 x 8/17
+Cancelling 51 and 17 by 17, and 8 and 4 by 4:
+= 3 x 2 = 6
+So 6 pieces of rope are obtained.",True
+S10,Ishita Banerjee,7,Half-Yearly,Maths,Q10,3,6,transposition sign error,"Let the three consecutive integers be x, x + 1 and x + 2.
+Their sum is x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 54 [[+ 3]] = 57
+x = 19
+So the integers are 19, 20 and 21.","Let the three consecutive integers be x, x + 1 and x + 2.
+Their sum is x + x + 1 + x + 2 = 54
+3x + 3 = 54
+3x = 54 + 3 = 57
+x = 19
+So the integers are 19, 20 and 21.",True

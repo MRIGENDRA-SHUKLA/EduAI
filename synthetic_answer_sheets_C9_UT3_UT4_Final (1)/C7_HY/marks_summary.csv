@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,7,Half-Yearly,English,38.5,40,3,Outstanding paper. Add a little more detail in long answers.
+S02,Priya Nair,7,Half-Yearly,English,30.5,40,2,"Good, but answers are too short. Write complete sentences and follow word limits."
+S03,Rohan Verma,7,Half-Yearly,English,27.0,40,2,Good ideas. Use full stops and capital letters. Spelling is improving.
+S04,Ananya Iyer,7,Half-Yearly,English,38,40,4,A delight to read. Watch the word limit in the diary.
+S05,Kabir Singh,7,Half-Yearly,English,14.5,40,2,"You are trying, keep it up. Learn the notice and diary formats. Attempt all questions."
+S06,Meera Joshi,7,Half-Yearly,English,28.0,40,3,Neat and correct grammar. Read literature questions carefully; don't write everything you know.
+S07,Arjun Reddy,7,Half-Yearly,English,26.5,40,2,You know the answers but could not finish the paper. Plan your time: long answers first?
+S08,Sneha Patil,7,Half-Yearly,English,31.0,40,3,Good effort. Revise the present perfect tense and use articles.
+S09,Vihaan Gupta,7,Half-Yearly,English,8.0,40,2,Try to write full answers. We will practise in the remedial class.
+S10,Ishita Banerjee,7,Half-Yearly,English,34.5,40,3,Rich language! But stick to word limits and manage your time.
+S01,Aarav Sharma,7,Half-Yearly,Science,38.5,40,3,Excellent! Mention all observations in activities.
+S02,Priya Nair,7,Half-Yearly,Science,29.5,40,2,"You know the concepts, but explain WHY. Long answers need detail."
+S03,Rohan Verma,7,Half-Yearly,Science,27.0,40,2,Good understanding! Write in proper sentences and learn spellings of terms.
+S04,Ananya Iyer,7,Half-Yearly,Science,32.0,40,3,Good. Revise sea and land breeze and anaerobic respiration in yeast.
+S05,Kabir Singh,7,Half-Yearly,Science,13.0,40,1,Learn the important terms. Write full sentences in correct grammar.
+S06,Meera Joshi,7,Half-Yearly,Science,29.5,40,3,Definitions are excellent. Practise 'why' questions: explain the reason.
+S07,Arjun Reddy,7,Half-Yearly,Science,24.5,40,1,Good knowledge but incomplete paper. Avoid symbols and short forms in answers.
+S08,Sneha Patil,7,Half-Yearly,Science,33.0,40,3,Very good science. Finish the last answer and check grammar.
+S09,Vihaan Gupta,7,Half-Yearly,Science,5.0,40,1,Learn the key words. Come to the remedial class.
+S10,Ishita Banerjee,7,Half-Yearly,Science,33.5,40,3,Very good concepts. Cut the stories and finish all questions.
+S01,Aarav Sharma,7,Half-Yearly,Maths,39.5,40,2,Excellent paper! Write the final statement in word problems.
+S02,Priya Nair,7,Half-Yearly,Maths,31.0,40,2,"Good method, careless slips. Check your answers before submitting."
+S03,Rohan Verma,7,Half-Yearly,Maths,27.5,40,2,"Remember: when a term moves across '=', its sign changes. Check decimal places."
+S04,Ananya Iyer,7,Half-Yearly,Maths,26.0,40,2,Geometry is excellent! Still revise signs and converting mixed fractions.
+S05,Kabir Singh,7,Half-Yearly,Maths,13.5,40,1,Practise decimals and show every step.
+S06,Meera Joshi,7,Half-Yearly,Maths,28,40,2,Very good with sums. Read word problems carefully to choose the operation.
+S07,Arjun Reddy,7,Half-Yearly,Maths,26.0,40,1,Mostly correct answers but steps missing. You lose marks for that.
+S08,Sneha Patil,7,Half-Yearly,Maths,34.0,40,2,"Careful and neat. Check addition, and speed up to finish."
+S09,Vihaan Gupta,7,Half-Yearly,Maths,4.0,40,1,Learn your tables and signs. Remedial class every Thursday.
+S10,Ishita Banerjee,7,Half-Yearly,Maths,34,40,2,Well explained. Same sign mistake again in transposing; please practise.

@@ -1,0 +1,3 @@
+# EduAI — Google Cloud Run & AlloyDB Requirements
+pg8000>=1.30.0
+psycopg2-binary>=2.9.9

@@ -1,0 +1,663 @@
+student_id,name,class,exam,subject,question,marks,max_marks,error_tags,answer_text_marked,answer_text_plain,attempted
+S01,Aarav Sharma,7,UT-4,English,Q1,5,5,,"(a) The library was in Shillong.
+(b) He found her sleeping on the history shelf.
+(c) While waiting for Pages to wake up, they picked up books and started reading.
+(d) 'Assistant Librarian' was written on it.
+(e) She only wanted a warm corner and a quiet afternoon.","(a) The library was in Shillong.
+(b) He found her sleeping on the history shelf.
+(c) While waiting for Pages to wake up, they picked up books and started reading.
+(d) 'Assistant Librarian' was written on it.
+(e) She only wanted a warm corner and a quiet afternoon.",True
+S01,Aarav Sharma,7,UT-4,English,Q2,3,3,,"(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.","(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.",True
+S01,Aarav Sharma,7,UT-4,English,Q3,2,2,,"(a) has
+(b) is","(a) has
+(b) is",True
+S01,Aarav Sharma,7,UT-4,English,Q4,5,5,,"MESSAGE
+15 January 2025, 11:30 a.m.
+Maa,
+Mrs. Sen called while you were out. She said that the kitty party has been shifted from Saturday to Sunday. It will be held at 5 p.m. at her house.
+Aarav","MESSAGE
+15 January 2025, 11:30 a.m.
+Maa,
+Mrs. Sen called while you were out. She said that the kitty party has been shifted from Saturday to Sunday. It will be held at 5 p.m. at her house.
+Aarav",True
+S01,Aarav Sharma,7,UT-4,English,Q5,2,2,,"The Kabuliwala was Rahmun, a fruit-seller from Kabul in Afghanistan. He sold dry fruits like raisins and almonds.","The Kabuliwala was Rahmun, a fruit-seller from Kabul in Afghanistan. He sold dry fruits like raisins and almonds.",True
+S01,Aarav Sharma,7,UT-4,English,Q6,3,3,,"Rahmun was sent to prison because he stabbed a man who owed him money and refused to pay. When he returned after many years, Mini had grown up into a young woman and was about to be married. She did not recognise him.","Rahmun was sent to prison because he stabbed a man who owed him money and refused to pay. When he returned after many years, Mini had grown up into a young woman and was about to be married. She did not recognise him.",True
+S02,Priya Nair,7,UT-4,English,Q1,4.5,5,(e) incomplete,"(a) Shillong
+(b) On history shelf
+(c) They read while waiting for cat
+(d) Assistant Librarian
+(e) Warm corner","(a) Shillong
+(b) On history shelf
+(c) They read while waiting for cat
+(d) Assistant Librarian
+(e) Warm corner",True
+S02,Priya Nair,7,UT-4,English,Q2,3,3,,"(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.","(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.",True
+S02,Priya Nair,7,UT-4,English,Q3,1,2,'news' is singular,"(a) has
+(b) [[are]]","(a) has
+(b) are",True
+S02,Priya Nair,7,UT-4,English,Q4,3.5,5,date and time missing; 'shifted from Saturday' not mentioned,"MESSAGE
+Mom,
+Mrs. Sen called. Kitty party is on Sunday 5 pm at her house.
+Priya","MESSAGE
+Mom,
+Mrs. Sen called. Kitty party is on Sunday 5 pm at her house.
+Priya",True
+S02,Priya Nair,7,UT-4,English,Q5,2,2,,Rahmun from Kabul. Sold dry fruits.,Rahmun from Kabul. Sold dry fruits.,True
+S02,Priya Nair,7,UT-4,English,Q6,2,3,reason for stabbing missing; too brief,He stabbed a man. Mini grew up and was getting married.,He stabbed a man. Mini grew up and was getting married.,True
+S03,Rohan Verma,7,UT-4,English,Q1,5,5,no capital letters,"(a) in shillong
+(b) on the history shelf
+(c) they wait for the cat to wake up so they read books
+(d) assistant librarian
+(e) a warm corner and a quiet afternoon","(a) in shillong
+(b) on the history shelf
+(c) they wait for the cat to wake up so they read books
+(d) assistant librarian
+(e) a warm corner and a quiet afternoon",True
+S03,Rohan Verma,7,UT-4,English,Q2,3,3,,"(a) I was tired but I finished my homework.
+(b) she stayed at home because she was ill.
+(c) ravi likes cricket and he plays it every day.","(a) I was tired but I finished my homework.
+(b) she stayed at home because she was ill.
+(c) ravi likes cricket and he plays it every day.",True
+S03,Rohan Verma,7,UT-4,English,Q3,1,2,'each' takes singular verb,"(a) [[have]]
+(b) is","(a) have
+(b) is",True
+S03,Rohan Verma,7,UT-4,English,Q4,2.5,5,date and time missing; run-on sentence; no capital letters,"message
+mom mrs sen called and she said the kitty party is not on saturday and it is on sunday at 5 and it is at her house
+Rohan","message
+mom mrs sen called and she said the kitty party is not on saturday and it is on sunday at 5 and it is at her house
+Rohan",True
+S03,Rohan Verma,7,UT-4,English,Q5,2,2,,he was Rahmun from kabul and he sold dry fruits,he was Rahmun from kabul and he sold dry fruits,True
+S03,Rohan Verma,7,UT-4,English,Q6,2.5,3,spelling; reason for stabbing missing,he went to [[jail]] because he [[stabed]] a man and when he came back mini was big and she was getting married,he went to jail because he stabed a man and when he came back mini was big and she was getting married,True
+S04,Ananya Iyer,7,UT-4,English,Q1,5,5,,"(a) The library was in Shillong.
+(b) Sleeping on the history shelf one rainy morning.
+(c) While waiting for Pages to wake up, they picked up books and began reading.
+(d) 'Assistant Librarian'
+(e) A warm corner and a quiet afternoon.","(a) The library was in Shillong.
+(b) Sleeping on the history shelf one rainy morning.
+(c) While waiting for Pages to wake up, they picked up books and began reading.
+(d) 'Assistant Librarian'
+(e) A warm corner and a quiet afternoon.",True
+S04,Ananya Iyer,7,UT-4,English,Q2,3,3,,"(a) I was tired, but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.","(a) I was tired, but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.",True
+S04,Ananya Iyer,7,UT-4,English,Q3,2,2,,"(a) has
+(b) is","(a) has
+(b) is",True
+S04,Ananya Iyer,7,UT-4,English,Q4,5,5,,"MESSAGE
+15 January 2025
+11:00 a.m.
+Amma,
+Mrs. Sen called while you were out. The kitty party has been shifted from Saturday to Sunday, 5 p.m., at her residence. She asked you to confirm.
+Ananya","MESSAGE
+15 January 2025
+11:00 a.m.
+Amma,
+Mrs. Sen called while you were out. The kitty party has been shifted from Saturday to Sunday, 5 p.m., at her residence. She asked you to confirm.
+Ananya",True
+S04,Ananya Iyer,7,UT-4,English,Q5,2,2,,"The Kabuliwala was Rahmun, a tall Afghan pedlar from Kabul, who sold raisins, almonds and other dry fruits.","The Kabuliwala was Rahmun, a tall Afghan pedlar from Kabul, who sold raisins, almonds and other dry fruits.",True
+S04,Ananya Iyer,7,UT-4,English,Q6,3,3,,"Rahmun stabbed a customer who had denied owing him money, so he was imprisoned for many years. When he came back, Mini was no longer the chatty little girl; she was a bride on her wedding day and did not recognise him.","Rahmun stabbed a customer who had denied owing him money, so he was imprisoned for many years. When he came back, Mini was no longer the chatty little girl; she was a bride on her wedding day and did not recognise him.",True
+S05,Kabir Singh,7,UT-4,English,Q1,3,5,incomplete answers; blank,"(a) Shillong
+(b) shelf
+(c) for cat
+(d) Assistant Librarian
+(e)","(a) Shillong
+(b) shelf
+(c) for cat
+(d) Assistant Librarian
+(e)",True
+S05,Kabir Singh,7,UT-4,English,Q2,2,3,(a) 'but' needed,"(a) I was tired and I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.","(a) I was tired and I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.",True
+S05,Kabir Singh,7,UT-4,English,Q3,0,2,subject-verb agreement,"(a) [[have]]
+(b) [[are]]","(a) have
+(b) are",True
+S05,Kabir Singh,7,UT-4,English,Q4,1.5,5,format incomplete; time and place missing; tense,"Mummy
+Sen aunty [[is calling]]. Party [[is going]] on Sunday.
+Kabir","Mummy
+Sen aunty is calling. Party is going on Sunday.
+Kabir",True
+S05,Kabir Singh,7,UT-4,English,Q5,1.5,2,tense; 'dry fruits' and Kabul missing,Rahmun. He [[is selling]] fruits.,Rahmun. He is selling fruits.,True
+S05,Kabir Singh,7,UT-4,English,Q6,0.5,3,incomplete,He [[is doing]] fight.,He is doing fight.,True
+S06,Meera Joshi,7,UT-4,English,Q1,4,5,(c) does not explain why they read,"(a) The library was in Shillong.
+(b) Mr. Lyngdoh found her sleeping on the history shelf.
+(c) Children began visiting the library just to see Pages.
+(d) 'Assistant Librarian' was written on the badge.
+(e) She only wanted a warm corner and a quiet afternoon.","(a) The library was in Shillong.
+(b) Mr. Lyngdoh found her sleeping on the history shelf.
+(c) Children began visiting the library just to see Pages.
+(d) 'Assistant Librarian' was written on the badge.
+(e) She only wanted a warm corner and a quiet afternoon.",True
+S06,Meera Joshi,7,UT-4,English,Q2,3,3,,"(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.","(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.",True
+S06,Meera Joshi,7,UT-4,English,Q3,2,2,,"(a) has
+(b) is","(a) has
+(b) is",True
+S06,Meera Joshi,7,UT-4,English,Q4,5,5,,"MESSAGE
+15th January, 2025
+11:00 a.m.
+Mother,
+Mrs. Sen called. The kitty party has been shifted from Saturday to Sunday at 5 p.m. at her house.
+Meera","MESSAGE
+15th January, 2025
+11:00 a.m.
+Mother,
+Mrs. Sen called. The kitty party has been shifted from Saturday to Sunday at 5 p.m. at her house.
+Meera",True
+S06,Meera Joshi,7,UT-4,English,Q5,2,2,,The Kabuliwala's name was Rahmun. He was a fruit-seller from Kabul. He sold dry fruits.,The Kabuliwala's name was Rahmun. He was a fruit-seller from Kabul. He sold dry fruits.,True
+S06,Meera Joshi,7,UT-4,English,Q6,1.5,3,Mini's change not described,Rahmun was sent to prison because he stabbed a man who owed him money. [[Mini's father was a writer. He loved Mini very much.]],Rahmun was sent to prison because he stabbed a man who owed him money. Mini's father was a writer. He loved Mini very much.,True
+S07,Arjun Reddy,7,UT-4,English,Q1,4.5,5,abbreviation,"(a) Shillong
+(b) history shelf
+(c) read while waiting for cat
+(d) Asst. Librarian
+(e) warm corner, quiet afternoon","(a) Shillong
+(b) history shelf
+(c) read while waiting for cat
+(d) Asst. Librarian
+(e) warm corner, quiet afternoon",True
+S07,Arjun Reddy,7,UT-4,English,Q2,2.5,3,full sentences not written,"(a) ...tired but I finished...
+(b) ...at home because she was ill.
+(c) ...cricket and he plays...","(a) ...tired but I finished...
+(b) ...at home because she was ill.
+(c) ...cricket and he plays...",True
+S07,Arjun Reddy,7,UT-4,English,Q3,2,2,,(a) has (b) ~~are~~ is,(a) has (b) are is,True
+S07,Arjun Reddy,7,UT-4,English,Q4,3,5,abbreviations; time missing,"MESSAGE
+15/1
+Mom, Mrs Sen called. Kitty party ~~Sat~~ shifted to Sun 5pm, her house.
+Arjun","MESSAGE
+15/1
+Mom, Mrs Sen called. Kitty party Sat shifted to Sun 5pm, her house.
+Arjun",True
+S07,Arjun Reddy,7,UT-4,English,Q5,2,2,,"Rahmun, from Kabul, sold dry fruits","Rahmun, from Kabul, sold dry fruits",True
+S07,Arjun Reddy,7,UT-4,English,Q6,2,3,not in full sentences,"stabbed man who didn't pay. Mini grown up, getting ~~marr~~ married","stabbed man who didn't pay. Mini grown up, getting marr married",True
+S08,Sneha Patil,7,UT-4,English,Q1,4.5,5,tense; missing articles,"(a) Library was in Shillong.
+(b) He found her sleeping on history shelf.
+(c) Because they [[pick]] books while waiting for cat to wake up.
+(d) Assistant Librarian
+(e) She wanted warm corner and quiet afternoon.","(a) Library was in Shillong.
+(b) He found her sleeping on history shelf.
+(c) Because they pick books while waiting for cat to wake up.
+(d) Assistant Librarian
+(e) She wanted warm corner and quiet afternoon.",True
+S08,Sneha Patil,7,UT-4,English,Q2,3,3,,"(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.","(a) I was tired but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and he plays it every day.",True
+S08,Sneha Patil,7,UT-4,English,Q3,1,2,'each' takes singular verb,"(a) [[have]]
+(b) is","(a) have
+(b) is",True
+S08,Sneha Patil,7,UT-4,English,Q4,4,5,tense,"MESSAGE
+15 January 2025
+11 a.m.
+Mummy,
+Mrs. Sen [[call]] when you were out. Kitty party [[shift]] from Saturday to Sunday at 5 p.m. at her house.
+Sneha","MESSAGE
+15 January 2025
+11 a.m.
+Mummy,
+Mrs. Sen call when you were out. Kitty party shift from Saturday to Sunday at 5 p.m. at her house.
+Sneha",True
+S08,Sneha Patil,7,UT-4,English,Q5,2,2,,Kabuliwala was Rahmun from Kabul. He sold dry fruits.,Kabuliwala was Rahmun from Kabul. He sold dry fruits.,True
+S08,Sneha Patil,7,UT-4,English,Q6,2.5,3,tense,Rahmun stabbed a man who [[don't]] pay money. When he [[come]] back Mini was grown up and getting married.,Rahmun stabbed a man who don't pay money. When he come back Mini was grown up and getting married.,True
+S09,Vihaan Gupta,7,UT-4,English,Q1,2,5,spelling; blanks,"(a) [[shilong]]
+(b) shelf
+(c)
+(d) [[assistent]]
+(e)","(a) shilong
+(b) shelf
+(c)
+(d) assistent
+(e)",True
+S09,Vihaan Gupta,7,UT-4,English,Q2,2,3,(a) 'but' needed; sentences not written,"(a) and
+(b) because
+(c) and","(a) and
+(b) because
+(c) and",True
+S09,Vihaan Gupta,7,UT-4,English,Q3,1,2,blank,"(a) has
+(b)","(a) has
+(b)",True
+S09,Vihaan Gupta,7,UT-4,English,Q4,0.5,5,b/d reversal; no format; incomplete,mom party sunbay,mom party sunbay,True
+S09,Vihaan Gupta,7,UT-4,English,Q5,0.5,2,spelling; incomplete,fruts,fruts,True
+S09,Vihaan Gupta,7,UT-4,English,Q6,0,3,not attempted,,,False
+S10,Ishita Banerjee,7,UT-4,English,Q1,5,5,,"(a) The library was nestled in the misty town of Shillong.
+(b) Sleeping peacefully on the history shelf, one rainy morning.
+(c) While waiting for Pages to wake from her naps, the children picked up books and fell in love with reading.
+(d) 'Assistant Librarian'
+(e) Only a warm corner and a quiet afternoon; she was indifferent to fame.","(a) The library was nestled in the misty town of Shillong.
+(b) Sleeping peacefully on the history shelf, one rainy morning.
+(c) While waiting for Pages to wake from her naps, the children picked up books and fell in love with reading.
+(d) 'Assistant Librarian'
+(e) Only a warm corner and a quiet afternoon; she was indifferent to fame.",True
+S10,Ishita Banerjee,7,UT-4,English,Q2,3,3,,"(a) I was tired, but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.","(a) I was tired, but I finished my homework.
+(b) She stayed at home because she was ill.
+(c) Ravi likes cricket and plays it every day.",True
+S10,Ishita Banerjee,7,UT-4,English,Q3,2,2,,"(a) has
+(b) is","(a) has
+(b) is",True
+S10,Ishita Banerjee,7,UT-4,English,Q4,3.5,5,over word limit; unnecessary details,"MESSAGE
+15 January 2025, 11:30 a.m.
+Ma,
+Mrs. Sen called while you were at the market. She said the kitty party has been shifted from Saturday to Sunday at 5 p.m. at her house. [[She also mentioned that she is planning a Bollywood theme and everyone should dress up in retro outfits. She sounded very excited and asked about Baba's health too.]]
+Ishita","MESSAGE
+15 January 2025, 11:30 a.m.
+Ma,
+Mrs. Sen called while you were at the market. She said the kitty party has been shifted from Saturday to Sunday at 5 p.m. at her house. She also mentioned that she is planning a Bollywood theme and everyone should dress up in retro outfits. She sounded very excited and asked about Baba's health too.
+Ishita",True
+S10,Ishita Banerjee,7,UT-4,English,Q5,2,2,,"The Kabuliwala was Rahmun, a towering Afghan pedlar from Kabul who sold dry fruits such as raisins, almonds and pistachios.","The Kabuliwala was Rahmun, a towering Afghan pedlar from Kabul who sold dry fruits such as raisins, almonds and pistachios.",True
+S10,Ishita Banerjee,7,UT-4,English,Q6,3,3,,"Rahmun stabbed a customer who owed him money but shamelessly denied it, so he was imprisoned. Years later he returned to find that little Mini had blossomed into a bride, dressed in red, about to leave for her in-laws' home. She did not even recognise him.","Rahmun stabbed a customer who owed him money but shamelessly denied it, so he was imprisoned. Years later he returned to find that little Mini had blossomed into a bride, dressed in red, about to leave for her in-laws' home. She did not even recognise him.",True
+S01,Aarav Sharma,7,UT-4,Science,Q1,4,4,,"(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex","(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex",True
+S01,Aarav Sharma,7,UT-4,Science,Q2,2,2,,"(a) heater
+(b) seven","(a) heater
+(b) seven",True
+S01,Aarav Sharma,7,UT-4,Science,Q3,2,2,,An electromagnet is a coil of wire wound around an iron piece that behaves like a magnet when electric current passes through it. Use: in cranes to lift scrap iron.,An electromagnet is a coil of wire wound around an iron piece that behaves like a magnet when electric current passes through it. Use: in cranes to lift scrap iron.,True
+S01,Aarav Sharma,7,UT-4,Science,Q4,3,3,,"1. The image is virtual and erect.
+2. The image is of the same size as the object.
+3. The image is laterally inverted.","1. The image is virtual and erect.
+2. The image is of the same size as the object.
+3. The image is laterally inverted.",True
+S01,Aarav Sharma,7,UT-4,Science,Q5,3,3,,Lateral inversion means the left side of an object appears as the right side in the mirror and vice versa. AMBULANCE is written in reverse so that drivers ahead can read it correctly in their rear-view mirrors and give way.,Lateral inversion means the left side of an object appears as the right side in the mirror and vice versa. AMBULANCE is written in reverse so that drivers ahead can read it correctly in their rear-view mirrors and give way.,True
+S01,Aarav Sharma,7,UT-4,Science,Q6,3,3,,"1. A concave mirror curves inwards; a convex mirror curves outwards.
+2. A concave mirror can form real images; a convex mirror always forms virtual, smaller images.
+3. Concave mirrors are used in torches; convex mirrors are used as rear-view mirrors.","1. A concave mirror curves inwards; a convex mirror curves outwards.
+2. A concave mirror can form real images; a convex mirror always forms virtual, smaller images.
+3. Concave mirrors are used in torches; convex mirrors are used as rear-view mirrors.",True
+S01,Aarav Sharma,7,UT-4,Science,Q7,3,3,,"A fuse has a thin wire made of a material with a low melting point. When too much current flows, the wire heats up and melts. This breaks the circuit and stops the current, so the wires do not overheat and cause a fire.","A fuse has a thin wire made of a material with a low melting point. When too much current flows, the wire heats up and melts. This breaks the circuit and stops the current, so the wires do not overheat and cause a fire.",True
+S02,Priya Nair,7,UT-4,Science,Q1,3,4,careless MCQ,"(a) ii
+(b) ii
+(c) ii
+(d) [[i]]","(a) ii
+(b) ii
+(c) ii
+(d) i",True
+S02,Priya Nair,7,UT-4,Science,Q2,2,2,,"(a) iron
+(b) seven","(a) iron
+(b) seven",True
+S02,Priya Nair,7,UT-4,Science,Q3,2,2,,Magnet made by passing current in a coil. Used in cranes.,Magnet made by passing current in a coil. Used in cranes.,True
+S02,Priya Nair,7,UT-4,Science,Q4,2.5,3,not in sentences,"Virtual, erect, same size.","Virtual, erect, same size.",True
+S02,Priya Nair,7,UT-4,Science,Q5,2,3,mirror not mentioned,Left looks right. So drivers can read it.,Left looks right. So drivers can read it.,True
+S02,Priya Nair,7,UT-4,Science,Q6,2,3,only two differences,"Concave inwards, convex outwards. Convex used in cars.","Concave inwards, convex outwards. Convex used in cars.",True
+S02,Priya Nair,7,UT-4,Science,Q7,2.5,3,why it melts not explained,Fuse wire melts when current is high and circuit breaks.,Fuse wire melts when current is high and circuit breaks.,True
+S03,Rohan Verma,7,UT-4,Science,Q1,3,4,cell symbol,"(a) [[i]]
+(b) ii
+(c) ii
+(d) ii","(a) i
+(b) ii
+(c) ii
+(d) ii",True
+S03,Rohan Verma,7,UT-4,Science,Q2,2,2,,"(a) heater
+(b) seven","(a) heater
+(b) seven",True
+S03,Rohan Verma,7,UT-4,Science,Q3,2,2,,when current goes in a wire around iron it becomes a magnet. it is used in electric bell,when current goes in a wire around iron it becomes a magnet. it is used in electric bell,True
+S03,Rohan Verma,7,UT-4,Science,Q4,2.5,3,run-on sentence,the image is same size and it is behind the mirror and left and right are changed,the image is same size and it is behind the mirror and left and right are changed,True
+S03,Rohan Verma,7,UT-4,Science,Q5,2.5,3,non-English word; no capital letters,left becomes right in mirror. ambulance is written [[ulta]] so the car in front can read it in mirror,left becomes right in mirror. ambulance is written ulta so the car in front can read it in mirror,True
+S03,Rohan Verma,7,UT-4,Science,Q6,2,3,only two differences,concave is [[curved]] in and convex is curved out and convex is used in cars,concave is curved in and convex is curved out and convex is used in cars,True
+S03,Rohan Verma,7,UT-4,Science,Q7,2,3,low melting point not mentioned,fuse wire melts when too much current comes and then the light goes off so no fire,fuse wire melts when too much current comes and then the light goes off so no fire,True
+S04,Ananya Iyer,7,UT-4,Science,Q1,3,4,cell symbol,"(a) [[(i) negative terminal]]
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex","(a) (i) negative terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex",True
+S04,Ananya Iyer,7,UT-4,Science,Q2,2,2,,"(a) iron
+(b) seven","(a) iron
+(b) seven",True
+S04,Ananya Iyer,7,UT-4,Science,Q3,2,2,,"An electromagnet is a soft iron core with an insulated wire coiled around it, which becomes magnetic only while current flows. It is used in electric bells.","An electromagnet is a soft iron core with an insulated wire coiled around it, which becomes magnetic only while current flows. It is used in electric bells.",True
+S04,Ananya Iyer,7,UT-4,Science,Q4,3,3,,"The image in a plane mirror is virtual and erect, it is the same size as the object, and it is laterally inverted.","The image in a plane mirror is virtual and erect, it is the same size as the object, and it is laterally inverted.",True
+S04,Ananya Iyer,7,UT-4,Science,Q5,3,3,,Lateral inversion is the interchange of left and right in a mirror image. AMBULANCE is written in reverse so that drivers ahead see it correctly in their rear-view mirrors and make way.,Lateral inversion is the interchange of left and right in a mirror image. AMBULANCE is written in reverse so that drivers ahead see it correctly in their rear-view mirrors and make way.,True
+S04,Ananya Iyer,7,UT-4,Science,Q6,3,3,,"A concave mirror is curved inwards like a cave, while a convex mirror bulges outwards. A concave mirror can make enlarged images; a convex mirror always makes smaller images. Dentists use concave mirrors; vehicles use convex mirrors.","A concave mirror is curved inwards like a cave, while a convex mirror bulges outwards. A concave mirror can make enlarged images; a convex mirror always makes smaller images. Dentists use concave mirrors; vehicles use convex mirrors.",True
+S04,Ananya Iyer,7,UT-4,Science,Q7,3,3,,"A fuse contains a wire with a low melting point. If excess current flows due to a short circuit, the wire melts and breaks the circuit, preventing fire.","A fuse contains a wire with a low melting point. If excess current flows due to a short circuit, the wire melts and breaks the circuit, preventing fire.",True
+S05,Kabir Singh,7,UT-4,Science,Q1,2,4,MCQ errors,"(a) [[i]]
+(b) ii
+(c) [[i]]
+(d) ii","(a) i
+(b) ii
+(c) i
+(d) ii",True
+S05,Kabir Singh,7,UT-4,Science,Q2,1,2,seven colours,"(a) heater
+(b) [[six]]","(a) heater
+(b) six",True
+S05,Kabir Singh,7,UT-4,Science,Q3,1,2,use not given,Magnet by electricity.,Magnet by electricity.,True
+S05,Kabir Singh,7,UT-4,Science,Q4,1,3,only one characteristic; grammar,Image [[is coming]] same size.,Image is coming same size.,True
+S05,Kabir Singh,7,UT-4,Science,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-4,Science,Q6,1,3,only one difference,Concave is inside. Convex is outside.,Concave is inside. Convex is outside.,True
+S05,Kabir Singh,7,UT-4,Science,Q7,0.5,3,incomplete,Fuse [[is breaking]].,Fuse is breaking.,True
+S06,Meera Joshi,7,UT-4,Science,Q1,4,4,,"(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex","(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex",True
+S06,Meera Joshi,7,UT-4,Science,Q2,2,2,,"(a) heater
+(b) seven","(a) heater
+(b) seven",True
+S06,Meera Joshi,7,UT-4,Science,Q3,1,2,use not given,The current-carrying coil of an insulated wire wrapped around a piece of iron is called an electromagnet.,The current-carrying coil of an insulated wire wrapped around a piece of iron is called an electromagnet.,True
+S06,Meera Joshi,7,UT-4,Science,Q4,3,3,,"1. The image formed by a plane mirror is erect.
+2. It is of the same size as the object.
+3. It is formed at the same distance behind the mirror as the object is in front of it.","1. The image formed by a plane mirror is erect.
+2. It is of the same size as the object.
+3. It is formed at the same distance behind the mirror as the object is in front of it.",True
+S06,Meera Joshi,7,UT-4,Science,Q5,1,3,AMBULANCE reason not given,"In an image formed by a mirror, the left side of the object is seen on the right side and the right side on the left. This is called lateral inversion.","In an image formed by a mirror, the left side of the object is seen on the right side and the right side on the left. This is called lateral inversion.",True
+S06,Meera Joshi,7,UT-4,Science,Q6,1,3,definitions instead of differences,"If the reflecting surface of a spherical mirror is concave, it is called a concave mirror. If the reflecting surface is convex, it is called a convex mirror.","If the reflecting surface of a spherical mirror is concave, it is called a concave mirror. If the reflecting surface is convex, it is called a convex mirror.",True
+S06,Meera Joshi,7,UT-4,Science,Q7,1,3,how it works not explained,Electric fuse is a safety device which prevents damages to electrical circuits and possible fires.,Electric fuse is a safety device which prevents damages to electrical circuits and possible fires.,True
+S07,Arjun Reddy,7,UT-4,Science,Q1,4,4,,(a) ii (b) ii (c) ~~i~~ ii (d) ii,(a) ii (b) ii (c) i ii (d) ii,True
+S07,Arjun Reddy,7,UT-4,Science,Q2,2,2,,(a) heater (b) 7,(a) heater (b) 7,True
+S07,Arjun Reddy,7,UT-4,Science,Q3,1.5,2,not in sentences,coil + iron + current = magnet. cranes,coil + iron + current = magnet. cranes,True
+S07,Arjun Reddy,7,UT-4,Science,Q4,3,3,,"virtual, erect, same size, lat. inverted","virtual, erect, same size, lat. inverted",True
+S07,Arjun Reddy,7,UT-4,Science,Q5,2.5,3,not in sentences,left-right swap. drivers ahead read in mirror,left-right swap. drivers ahead read in mirror,True
+S07,Arjun Reddy,7,UT-4,Science,Q6,2.5,3,short forms,"concave - in, real img, torch
+convex - out, ~~real~~ virtual, cars","concave - in, real img, torch
+convex - out, real virtual, cars",True
+S07,Arjun Reddy,7,UT-4,Science,Q7,1.5,3,incomplete - ran out of time,"low melting wire melts, circuit ~~br~~","low melting wire melts, circuit br",True
+S08,Sneha Patil,7,UT-4,Science,Q1,4,4,,"(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex","(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex",True
+S08,Sneha Patil,7,UT-4,Science,Q2,2,2,,"(a) iron
+(b) seven","(a) iron
+(b) seven",True
+S08,Sneha Patil,7,UT-4,Science,Q3,2,2,grammar,Coil of wire around iron which [[become]] magnet when current flows is electromagnet. It is used in electric bell.,Coil of wire around iron which become magnet when current flows is electromagnet. It is used in electric bell.,True
+S08,Sneha Patil,7,UT-4,Science,Q4,3,3,,"1. Image is virtual and erect.
+2. Image is same size as object.
+3. Image is laterally inverted.","1. Image is virtual and erect.
+2. Image is same size as object.
+3. Image is laterally inverted.",True
+S08,Sneha Patil,7,UT-4,Science,Q5,3,3,,In mirror left side looks right and right side looks left. This is lateral inversion. AMBULANCE is written reverse so driver in front can read it correctly in rear-view mirror.,In mirror left side looks right and right side looks left. This is lateral inversion. AMBULANCE is written reverse so driver in front can read it correctly in rear-view mirror.,True
+S08,Sneha Patil,7,UT-4,Science,Q6,2,3,third difference missing; grammar,"Concave mirror is curved inward, convex is curved outward. Concave [[form]] real image, convex [[form]] virtual image.","Concave mirror is curved inward, convex is curved outward. Concave form real image, convex form virtual image.",True
+S08,Sneha Patil,7,UT-4,Science,Q7,3,3,grammar,"Fuse wire has low melting point. When high current flows, wire [[melt]] and circuit breaks. So no fire.","Fuse wire has low melting point. When high current flows, wire melt and circuit breaks. So no fire.",True
+S09,Vihaan Gupta,7,UT-4,Science,Q1,2,4,MCQ errors,"(a) ii
+(b) ii
+(c) [[i]]
+(d) [[i]]","(a) ii
+(b) ii
+(c) i
+(d) i",True
+S09,Vihaan Gupta,7,UT-4,Science,Q2,1,2,heating effect,"(a) [[fan]]
+(b) 7","(a) fan
+(b) 7",True
+S09,Vihaan Gupta,7,UT-4,Science,Q3,0,2,incomplete,magnet,magnet,True
+S09,Vihaan Gupta,7,UT-4,Science,Q4,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-4,Science,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-4,Science,Q6,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-4,Science,Q7,0,3,spelling; incomplete,fuse [[bun]],fuse bun,True
+S10,Ishita Banerjee,7,UT-4,Science,Q1,4,4,,"(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex","(a) (ii) positive terminal
+(b) (ii) fuse
+(c) (ii) virtual and erect
+(d) (ii) convex",True
+S10,Ishita Banerjee,7,UT-4,Science,Q2,2,2,,"(a) heater
+(b) seven (VIBGYOR)","(a) heater
+(b) seven (VIBGYOR)",True
+S10,Ishita Banerjee,7,UT-4,Science,Q3,2,2,,An electromagnet is a temporary magnet made by passing current through a coil wound around iron. Junkyard cranes use giant electromagnets to lift old cars!,An electromagnet is a temporary magnet made by passing current through a coil wound around iron. Junkyard cranes use giant electromagnets to lift old cars!,True
+S10,Ishita Banerjee,7,UT-4,Science,Q4,3,3,,"The image is virtual and erect, exactly the same size as the object, and laterally inverted, which is why my right hand looks like my left hand in the mirror.","The image is virtual and erect, exactly the same size as the object, and laterally inverted, which is why my right hand looks like my left hand in the mirror.",True
+S10,Ishita Banerjee,7,UT-4,Science,Q5,3,3,,Lateral inversion is the swapping of left and right in a mirror image. AMBULANCE is written backwards so that a driver ahead sees it correctly in the rear-view mirror and makes way. [[Leonardo da Vinci also wrote his notes in mirror writing!]],Lateral inversion is the swapping of left and right in a mirror image. AMBULANCE is written backwards so that a driver ahead sees it correctly in the rear-view mirror and makes way. Leonardo da Vinci also wrote his notes in mirror writing!,True
+S10,Ishita Banerjee,7,UT-4,Science,Q6,3,3,,"A concave mirror caves inward and can form real, enlarged images, so it is used by dentists and in torches. A convex mirror bulges outward and always forms diminished virtual images, giving a wider view, so it is used in vehicles.","A concave mirror caves inward and can form real, enlarged images, so it is used by dentists and in torches. A convex mirror bulges outward and always forms diminished virtual images, giving a wider view, so it is used in vehicles.",True
+S10,Ishita Banerjee,7,UT-4,Science,Q7,1,3,incomplete - ran out of time,"A fuse is like a brave soldier who sacrifices itself to protect the house! It contains a wire with a low melting point, so when","A fuse is like a brave soldier who sacrifices itself to protect the house! It contains a wire with a low melting point, so when",True
+S01,Aarav Sharma,7,UT-4,Maths,Q1,4,4,,"(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm","(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm",True
+S01,Aarav Sharma,7,UT-4,Maths,Q2,2,2,,"(a) -2/3
+(b) 36 cm","(a) -2/3
+(b) 36 cm",True
+S01,Aarav Sharma,7,UT-4,Maths,Q3,2,2,,-5/6 + 3/4 = -10/12 + 9/12 = -1/12,-5/6 + 3/4 = -10/12 + 9/12 = -1/12,True
+S01,Aarav Sharma,7,UT-4,Maths,Q4,2,2,,Area = 1/2 x base x height = 1/2 x 10 x 6 = 30 cm²,Area = 1/2 x base x height = 1/2 x 10 x 6 = 30 cm²,True
+S01,Aarav Sharma,7,UT-4,Maths,Q5,3,3,,Area = πr² = 22/7 x 14 x 14 = 22 x 2 x 14 = 616 cm²,Area = πr² = 22/7 x 14 x 14 = 22 x 2 x 14 = 616 cm²,True
+S01,Aarav Sharma,7,UT-4,Maths,Q6,3,3,,"Perimeter = 2(l + b) = 2(50 + 30) = 160 m
+Cost = 160 x 20 = Rs 3200","Perimeter = 2(l + b) = 2(50 + 30) = 160 m
+Cost = 160 x 20 = Rs 3200",True
+S01,Aarav Sharma,7,UT-4,Maths,Q7,4,4,,"Length of wire = perimeter of square = 4 x 11 = 44 cm
+Circumference of circle = 44 cm
+2πr = 44
+2 x 22/7 x r = 44
+r = 44 x 7/44 = 7 cm","Length of wire = perimeter of square = 4 x 11 = 44 cm
+Circumference of circle = 44 cm
+2πr = 44
+2 x 22/7 x r = 44
+r = 44 x 7/44 = 7 cm",True
+S02,Priya Nair,7,UT-4,Maths,Q1,4,4,,"(a) iii
+(b) iii
+(c) i
+(d) ii","(a) iii
+(b) iii
+(c) i
+(d) ii",True
+S02,Priya Nair,7,UT-4,Maths,Q2,1.5,2,unit missing,"(a) -2/3
+(b) [[36]]","(a) -2/3
+(b) 36",True
+S02,Priya Nair,7,UT-4,Maths,Q3,1,2,sign lost,-10/12 + 9/12 = [[1/12]],-10/12 + 9/12 = 1/12,True
+S02,Priya Nair,7,UT-4,Maths,Q4,1.5,2,area unit is cm²,1/2 x 10 x 6 = 30 [[cm]],1/2 x 10 x 6 = 30 cm,True
+S02,Priya Nair,7,UT-4,Maths,Q5,3,3,,22/7 x 14 x 14 = 616 cm²,22/7 x 14 x 14 = 616 cm²,True
+S02,Priya Nair,7,UT-4,Maths,Q6,2.5,3,units missing,"2(50 + 30) = 160
+160 x 20 = 3200","2(50 + 30) = 160
+160 x 20 = 3200",True
+S02,Priya Nair,7,UT-4,Maths,Q7,3.5,4,step not shown,"4 x 11 = 44
+2πr = 44
+r = 7 cm","4 x 11 = 44
+2πr = 44
+r = 7 cm",True
+S03,Rohan Verma,7,UT-4,Maths,Q1,3,4,unit of area,"(a) iii
+(b) [[iv]]
+(c) i
+(d) ii","(a) iii
+(b) iv
+(c) i
+(d) ii",True
+S03,Rohan Verma,7,UT-4,Maths,Q2,1,2,sign in standard form,"(a) [[2/3]]
+(b) 36 cm","(a) 2/3
+(b) 36 cm",True
+S03,Rohan Verma,7,UT-4,Maths,Q3,2,2,,-5/6 + 3/4 = -10/12 + 9/12 = -1/12,-5/6 + 3/4 = -10/12 + 9/12 = -1/12,True
+S03,Rohan Verma,7,UT-4,Maths,Q4,0.5,2,1/2 missing,[[10 x 6 = 60]] cm²,10 x 6 = 60 cm²,True
+S03,Rohan Verma,7,UT-4,Maths,Q5,2.5,3,unit missing,area = 22/7 x 14 x 14 = 616,area = 22/7 x 14 x 14 = 616,True
+S03,Rohan Verma,7,UT-4,Maths,Q6,3,3,,"perimeter = 2 x (50 + 30) = 160 m
+cost = 160 x 20 = 3200 rupees","perimeter = 2 x (50 + 30) = 160 m
+cost = 160 x 20 = 3200 rupees",True
+S03,Rohan Verma,7,UT-4,Maths,Q7,4,4,,"wire = 4 x 11 = 44 cm
+2 x 22/7 x r = 44
+r = 7 cm","wire = 4 x 11 = 44 cm
+2 x 22/7 x r = 44
+r = 7 cm",True
+S04,Ananya Iyer,7,UT-4,Maths,Q1,3,4,sign,"(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) [[(ii) 1/2]]
+(d) (ii) 44 cm","(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (ii) 1/2
+(d) (ii) 44 cm",True
+S04,Ananya Iyer,7,UT-4,Maths,Q2,1,2,sign in standard form,"(a) [[2/3]]
+(b) 36 cm","(a) 2/3
+(b) 36 cm",True
+S04,Ananya Iyer,7,UT-4,Maths,Q3,1,2,added numbers instead of finding difference,"-5/6 + 3/4
+= -10/12 + 9/12
+= [[-19/12]]","-5/6 + 3/4
+= -10/12 + 9/12
+= -19/12",True
+S04,Ananya Iyer,7,UT-4,Maths,Q4,2,2,,"Area of triangle = 1/2 x base x height
+= 1/2 x 10 x 6
+= 30 cm²","Area of triangle = 1/2 x base x height
+= 1/2 x 10 x 6
+= 30 cm²",True
+S04,Ananya Iyer,7,UT-4,Maths,Q5,3,3,,"Area of circle = πr²
+= 22/7 x 14 x 14
+= 616 cm²","Area of circle = πr²
+= 22/7 x 14 x 14
+= 616 cm²",True
+S04,Ananya Iyer,7,UT-4,Maths,Q6,3,3,,"Perimeter of park = 2(l + b) = 2(50 + 30) = 160 m
+Cost of fencing = 160 x Rs 20 = Rs 3200","Perimeter of park = 2(l + b) = 2(50 + 30) = 160 m
+Cost of fencing = 160 x Rs 20 = Rs 3200",True
+S04,Ananya Iyer,7,UT-4,Maths,Q7,4,4,,"Length of wire = 4 x 11 = 44 cm
+2πr = 44
+r = 44 x 7 / (2 x 22) = 7 cm","Length of wire = 4 x 11 = 44 cm
+2πr = 44
+r = 44 x 7 / (2 x 22) = 7 cm",True
+S05,Kabir Singh,7,UT-4,Maths,Q1,2,4,added instead of multiplying; fractions,"(a) iii
+(b) [[i]]
+(c) [[iii]]
+(d) ii","(a) iii
+(b) i
+(c) iii
+(d) ii",True
+S05,Kabir Singh,7,UT-4,Maths,Q2,0.5,2,blank; unit missing,"(a)
+(b) 36","(a)
+(b) 36",True
+S05,Kabir Singh,7,UT-4,Maths,Q3,0,2,added numerators and denominators,[[-2/10]],-2/10,True
+S05,Kabir Singh,7,UT-4,Maths,Q4,0.5,2,1/2 missing,[[10 x 6 = 60]],10 x 6 = 60,True
+S05,Kabir Singh,7,UT-4,Maths,Q5,0,3,not attempted,,,False
+S05,Kabir Singh,7,UT-4,Maths,Q6,2.5,3,units missing,"50 + 30 + 50 + 30 = 160
+160 x 20 = 3200","50 + 30 + 50 + 30 = 160
+160 x 20 = 3200",True
+S05,Kabir Singh,7,UT-4,Maths,Q7,0,4,not attempted,,,False
+S06,Meera Joshi,7,UT-4,Maths,Q1,4,4,,"(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm","(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm",True
+S06,Meera Joshi,7,UT-4,Maths,Q2,2,2,,"(a) -2/3
+(b) 36 cm","(a) -2/3
+(b) 36 cm",True
+S06,Meera Joshi,7,UT-4,Maths,Q3,2,2,,"-5/6 + 3/4
+LCM of 6 and 4 = 12
+= -10/12 + 9/12
+= -1/12","-5/6 + 3/4
+LCM of 6 and 4 = 12
+= -10/12 + 9/12
+= -1/12",True
+S06,Meera Joshi,7,UT-4,Maths,Q4,2,2,,Area of triangle = 1/2 x b x h = 1/2 x 10 x 6 = 30 cm²,Area of triangle = 1/2 x b x h = 1/2 x 10 x 6 = 30 cm²,True
+S06,Meera Joshi,7,UT-4,Maths,Q5,3,3,,Area of circle = πr² = 22/7 x 14 x 14 = 616 cm²,Area of circle = πr² = 22/7 x 14 x 14 = 616 cm²,True
+S06,Meera Joshi,7,UT-4,Maths,Q6,0.5,3,"fencing needs perimeter, not area","[[Area = l x b = 50 x 30 = 1500 m²
+Cost = 1500 x 20 = Rs 30000]]","Area = l x b = 50 x 30 = 1500 m²
+Cost = 1500 x 20 = Rs 30000",True
+S06,Meera Joshi,7,UT-4,Maths,Q7,0,4,wire length = perimeter,[[Area of square = 11 x 11 = 121 cm²]],Area of square = 11 x 11 = 121 cm²,True
+S07,Arjun Reddy,7,UT-4,Maths,Q1,4,4,,"iii, iii, i, ii","iii, iii, i, ii",True
+S07,Arjun Reddy,7,UT-4,Maths,Q2,2,2,,"-2/3, 36 cm","-2/3, 36 cm",True
+S07,Arjun Reddy,7,UT-4,Maths,Q3,1,2,no working,= -1/12,= -1/12,True
+S07,Arjun Reddy,7,UT-4,Maths,Q4,1,2,no working,30 cm²,30 cm²,True
+S07,Arjun Reddy,7,UT-4,Maths,Q5,1.5,3,no working,616 cm²,616 cm²,True
+S07,Arjun Reddy,7,UT-4,Maths,Q6,2,3,formula not shown,"P = 160 m, cost = Rs ~~320~~ 3200","P = 160 m, cost = Rs 320 3200",True
+S07,Arjun Reddy,7,UT-4,Maths,Q7,3,4,steps skipped,"44 = 2πr, r = 7 cm","44 = 2πr, r = 7 cm",True
+S08,Sneha Patil,7,UT-4,Maths,Q1,4,4,,"(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm","(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm",True
+S08,Sneha Patil,7,UT-4,Maths,Q2,2,2,,"(a) -2/3
+(b) 36 cm","(a) -2/3
+(b) 36 cm",True
+S08,Sneha Patil,7,UT-4,Maths,Q3,2,2,,"-5/6 + 3/4
+LCM = 12
+= (-10 + 9)/12
+= -1/12","-5/6 + 3/4
+LCM = 12
+= (-10 + 9)/12
+= -1/12",True
+S08,Sneha Patil,7,UT-4,Maths,Q4,2,2,,"Base = 10 cm, Height = 6 cm
+Area = 1/2 x 10 x 6
+= 30 cm²","Base = 10 cm, Height = 6 cm
+Area = 1/2 x 10 x 6
+= 30 cm²",True
+S08,Sneha Patil,7,UT-4,Maths,Q5,2,3,multiplication slip,"r = 14 cm
+Area = πr²
+= 22/7 x 14 x 14
+= 22 x 2 x 14
+= [[612]] cm²","r = 14 cm
+Area = πr²
+= 22/7 x 14 x 14
+= 22 x 2 x 14
+= 612 cm²",True
+S08,Sneha Patil,7,UT-4,Maths,Q6,3,3,,"Length = 50 m, Breadth = 30 m
+Perimeter = 2(l + b) = 2(50 + 30) = 2 x 80 = 160 m
+Cost of fencing = 160 x 20 = Rs 3200","Length = 50 m, Breadth = 30 m
+Perimeter = 2(l + b) = 2(50 + 30) = 2 x 80 = 160 m
+Cost of fencing = 160 x 20 = Rs 3200",True
+S08,Sneha Patil,7,UT-4,Maths,Q7,4,4,,"Side of square = 11 cm
+Length of wire = 4 x 11 = 44 cm
+Circumference = 2πr = 44
+2 x 22/7 x r = 44
+r = 44 x 7/44
+r = 7 cm","Side of square = 11 cm
+Length of wire = 4 x 11 = 44 cm
+Circumference = 2πr = 44
+2 x 22/7 x r = 44
+r = 44 x 7/44
+r = 7 cm",True
+S09,Vihaan Gupta,7,UT-4,Maths,Q1,2,4,MCQ errors,"(a) [[ii]]
+(b) [[i]]
+(c) i
+(d) ii","(a) ii
+(b) i
+(c) i
+(d) ii",True
+S09,Vihaan Gupta,7,UT-4,Maths,Q2,0,2,blank; added two sides,"(a)
+(b) [[18]]","(a)
+(b) 18",True
+S09,Vihaan Gupta,7,UT-4,Maths,Q3,0,2,not attempted,,,False
+S09,Vihaan Gupta,7,UT-4,Maths,Q4,0,2,wrong operation,10 + 6 = [[16]],10 + 6 = 16,True
+S09,Vihaan Gupta,7,UT-4,Maths,Q5,0,3,not attempted,,,False
+S09,Vihaan Gupta,7,UT-4,Maths,Q6,0.5,3,incomplete,50 + 30 = 80,50 + 30 = 80,True
+S09,Vihaan Gupta,7,UT-4,Maths,Q7,0,4,not attempted,,,False
+S10,Ishita Banerjee,7,UT-4,Maths,Q1,4,4,,"(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm","(a) (iii) 1/2
+(b) (iii) 40 cm²
+(c) (i) -1/2
+(d) (ii) 44 cm",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q2,1,2,standard form needs positive denominator,"(a) [[2/-3]]
+(b) 36 cm","(a) 2/-3
+(b) 36 cm",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q3,2,2,,"To add, we take the LCM of 6 and 4, which is 12.
+-5/6 = -10/12 and 3/4 = 9/12
+-10/12 + 9/12 = -1/12","To add, we take the LCM of 6 and 4, which is 12.
+-5/6 = -10/12 and 3/4 = 9/12
+-10/12 + 9/12 = -1/12",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q4,2,2,,"Area of a triangle is half of base times height:
+1/2 x 10 x 6 = 30 cm²","Area of a triangle is half of base times height:
+1/2 x 10 x 6 = 30 cm²",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q5,3,3,,"Area = πr² = 22/7 x 14 x 14. Since 14 ÷ 7 = 2, this becomes 22 x 2 x 14 = 616 cm²","Area = πr² = 22/7 x 14 x 14. Since 14 ÷ 7 = 2, this becomes 22 x 2 x 14 = 616 cm²",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q6,3,3,,"Fencing goes around the boundary, so we need the perimeter:
+2(50 + 30) = 160 m
+Cost = 160 x 20 = Rs 3200","Fencing goes around the boundary, so we need the perimeter:
+2(50 + 30) = 160 m
+Cost = 160 x 20 = Rs 3200",True
+S10,Ishita Banerjee,7,UT-4,Maths,Q7,4,4,,"The same wire forms both shapes, so the perimeter of the square equals the circumference of the circle.
+4 x 11 = 44 cm = 2πr
+r = 44 ÷ (2 x 22/7) = 7 cm","The same wire forms both shapes, so the perimeter of the square equals the circumference of the circle.
+4 x 11 = 44 cm = 2πr
+r = 44 ÷ (2 x 22/7) = 7 cm",True

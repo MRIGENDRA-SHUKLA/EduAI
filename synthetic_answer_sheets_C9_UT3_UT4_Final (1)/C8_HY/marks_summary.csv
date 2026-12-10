@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,8,Half-Yearly,English,40,40,4,"Excellent paper, Aarav."
+S02,Priya Nair,8,Half-Yearly,English,31.0,40,2,Good. Your letter needs more detail.
+S03,Rohan Verma,8,Half-Yearly,English,29.5,40,3,"Good effort, Rohan. Break long sentences with full stops."
+S04,Ananya Iyer,8,Half-Yearly,English,39.5,40,5,"Outstanding answers, Ananya."
+S05,Kabir Singh,8,Half-Yearly,English,13.0,40,2,"Better effort, Kabir. Learn the formats."
+S06,Meera Joshi,8,Half-Yearly,English,31.5,40,3,Good grammar and format. Answer the question that is asked.
+S07,Arjun Reddy,8,Half-Yearly,English,26.0,40,2,"You know the stories well, Arjun. Again you could not finish."
+S08,Sneha Patil,8,Half-Yearly,English,35.5,40,4,"Very good paper, Sneha. Your grammar has improved a lot."
+S09,Vihaan Gupta,8,Half-Yearly,English,7.5,40,2,"Vihaan, good to see you attempt more questions."
+S10,Ishita Banerjee,8,Half-Yearly,English,35.5,40,4,Rich writing! Try to be crisp and finish on time.
+S01,Aarav Sharma,8,Half-Yearly,Science,40,40,3,"Excellent, Aarav!"
+S02,Priya Nair,8,Half-Yearly,Science,32.5,40,2,Good. Develop answers with explanation.
+S03,Rohan Verma,8,Half-Yearly,Science,33.5,40,2,"Good knowledge, Rohan. Improve your sentences."
+S04,Ananya Iyer,8,Half-Yearly,Science,40,40,3,"Very good, Ananya."
+S05,Kabir Singh,8,Half-Yearly,Science,13.0,40,1,"Keep trying, Kabir. Learn definitions."
+S06,Meera Joshi,8,Half-Yearly,Science,32.5,40,2,"Excellent recall, Meera. Practise reasoning questions."
+S07,Arjun Reddy,8,Half-Yearly,Science,29,40,1,"Good knowledge, Arjun, but Q9 and Q10 are long answers worth 12 marks. Plan time!"
+S08,Sneha Patil,8,Half-Yearly,Science,38,40,2,"Excellent, Sneha!"
+S09,Vihaan Gupta,8,Half-Yearly,Science,5.0,40,1,"Keep trying, Vihaan."
+S10,Ishita Banerjee,8,Half-Yearly,Science,36,40,2,Very good. Time management needed for long answers.
+S01,Aarav Sharma,8,Half-Yearly,Maths,40,40,2,Excellent!
+S02,Priya Nair,8,Half-Yearly,Maths,35.5,40,2,"Very good, Priya. Carelessness is reducing!"
+S03,Rohan Verma,8,Half-Yearly,Maths,32.0,40,2,Good work. Practise word problems on digits.
+S04,Ananya Iyer,8,Half-Yearly,Maths,29.5,40,2,Geometry and data are excellent. Algebra needs practice: forming equations.
+S05,Kabir Singh,8,Half-Yearly,Maths,8.0,40,2,Good effort. Learn the basic formulas.
+S06,Meera Joshi,8,Half-Yearly,Maths,29,40,2,Strong in standard sums. Practise forming equations from words.
+S07,Arjun Reddy,8,Half-Yearly,Maths,28.0,40,1,"Correct answers, but you skipped steps and did not finish Q10."
+S08,Sneha Patil,8,Half-Yearly,Maths,36,40,3,"Excellent and very neat, Sneha!"
+S09,Vihaan Gupta,8,Half-Yearly,Maths,4.0,40,1,"We'll work on basics together, Vihaan."
+S10,Ishita Banerjee,8,Half-Yearly,Maths,37,40,2,"Very good reasoning, Ishita!"

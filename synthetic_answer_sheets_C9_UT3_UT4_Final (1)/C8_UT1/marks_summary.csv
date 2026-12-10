@@ -1,0 +1,31 @@
+student_id,name,class,exam,subject,total,max,pages,teacher_remark
+S01,Aarav Sharma,8,UT-1,English,20,20,2,Excellent start to Class VIII!
+S02,Priya Nair,8,UT-1,English,15.5,20,2,Good. Remember to change 'tomorrow' in reported speech.
+S03,Rohan Verma,8,UT-1,English,14.5,20,2,Good letter! Use full stops to break long sentences.
+S04,Ananya Iyer,8,UT-1,English,20,20,2,"Superb letter, Ananya."
+S05,Kabir Singh,8,UT-1,English,7.0,20,1,"Good try, Kabir. Learn the rules of reported speech."
+S06,Meera Joshi,8,UT-1,English,13.5,20,2,Good grammar. Make your letter personal and lively.
+S07,Arjun Reddy,8,UT-1,English,15.0,20,2,Good answers. Write full sentences and finish the paper.
+S08,Sneha Patil,8,UT-1,English,19.0,20,2,"Your grammar is improving well, Sneha. Lovely letter."
+S09,Vihaan Gupta,8,UT-1,English,4.0,20,1,"Vihaan, you wrote more this time. Well done! Keep practising."
+S10,Ishita Banerjee,8,UT-1,English,18.5,20,2,"Vivid letter, Ishita! Keep to the word limit."
+S01,Aarav Sharma,8,UT-1,Science,20,20,2,Excellent!
+S02,Priya Nair,8,UT-1,Science,16.5,20,1,Good. Write three points when asked.
+S03,Rohan Verma,8,UT-1,Science,15.0,20,1,Good! Learn spellings of scientific names.
+S04,Ananya Iyer,8,UT-1,Science,19,20,2,"Very good, Ananya."
+S05,Kabir Singh,8,UT-1,Science,6.5,20,1,Learn the textbook answers. Good try in MCQs.
+S06,Meera Joshi,8,UT-1,Science,17.0,20,2,Good knowledge. Remember the correct order of steps.
+S07,Arjun Reddy,8,UT-1,Science,14.0,20,1,"Good knowledge but finish the paper, Arjun."
+S08,Sneha Patil,8,UT-1,Science,19.5,20,2,"Very good, Sneha!"
+S09,Vihaan Gupta,8,UT-1,Science,4.0,20,1,Learn the key words with me.
+S10,Ishita Banerjee,8,UT-1,Science,19,20,2,Very good. Keep extra facts for the end.
+S01,Aarav Sharma,8,UT-1,Maths,20,20,2,Excellent!
+S02,Priya Nair,8,UT-1,Maths,18.0,20,1,Much more careful this time! Well done.
+S03,Rohan Verma,8,UT-1,Maths,15.5,20,1,Good! Careful when cross-multiplying.
+S04,Ananya Iyer,8,UT-1,Maths,15,20,2,Signs are much better now! Practise cross-multiplication.
+S05,Kabir Singh,8,UT-1,Maths,3.5,20,1,"Good attempt, Kabir. Practise equations daily."
+S06,Meera Joshi,8,UT-1,Maths,16.5,20,1,"Very good, Meera. Practise age problems."
+S07,Arjun Reddy,8,UT-1,Maths,15.5,20,1,Correct but show steps. Finish Q7!
+S08,Sneha Patil,8,UT-1,Maths,19,20,2,"Neat, careful work. Very good!"
+S09,Vihaan Gupta,8,UT-1,Maths,2,20,1,"Good try, Vihaan. Let's practise equations together."
+S10,Ishita Banerjee,8,UT-1,Maths,19,20,2,"Very good, Ishita. Check your rational numbers lie between the given values."
